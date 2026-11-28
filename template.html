@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gulf and Middle East AI Governance and Safety Tracker</title>
-<meta name="description" content="A public, sourced record of AI governance and AI safety in the Gulf and the wider Middle East: laws, strategies, institutions, computing infrastructure and incidents, across ten jurisdictions.">
+<title>MENAT AI Governance and Safety Tracker</title>
+<meta name="description" content="A public, sourced record of AI governance and AI safety in the Middle East, North Africa and Türkiye (MENAT): laws, strategies, institutions, computing infrastructure and incidents, across ten jurisdictions.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#1f3f73">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%231f3f73'/%3E%3Cg fill='none' stroke='%23e3a83b' stroke-width='3'%3E%3Crect x='13' y='13' width='22' height='22'/%3E%3Crect x='13' y='13' width='22' height='22' transform='rotate(45 24 24)'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#6b1d2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%236b1d2a'/%3E%3Cg fill='none' stroke='%23e3a83b' stroke-width='3'%3E%3Crect x='13' y='13' width='22' height='22'/%3E%3Crect x='13' y='13' width='22' height='22' transform='rotate(45 24 24)'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
-  --pearl:#f5f7fa; --surface:#ffffff; --band:#eef2f7;
-  --ink:#142033; --muted:#4c586b; --rule:#d9dfe8;
-  --lapis:#1f3f73; --link:#1d4f96; --lapis-soft:#e4ecf8;
+  --pearl:#faf6f5; --surface:#ffffff; --band:#f6eeee;
+  --ink:#24151a; --muted:#5f4a50; --rule:#e8dadc;
+  --lapis:#6b1d2a; --link:#8a1f33; --lapis-soft:#f6e5e8;
   --saffron:#8a5a0b; --saffron-bright:#e3a83b; --saffron-soft:#f8eed9;
   --force:#0d6152; --force-soft:#dff1ec;
   --draft:#8a5a0b; --draft-soft:#f8eed9;
@@ -28,26 +28,26 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     color-scheme:dark;
-    --pearl:#0c1320; --surface:#121b2b; --band:#0f1828;
-    --ink:#e8edf5; --muted:#a8b3c5; --rule:#243248;
-    --lapis:#9ab9ef; --link:#9ec0f5; --lapis-soft:#1a2942;
+    --pearl:#140a0d; --surface:#1f1115; --band:#190d11;
+    --ink:#f4e9eb; --muted:#c9aeb4; --rule:#40242b;
+    --lapis:#f0a4b0; --link:#f6b4be; --lapis-soft:#341820;
     --saffron:#e9bb5c; --saffron-bright:#e9bb5c; --saffron-soft:#2c2412;
     --force:#7fd3c0; --force-soft:#12302b;
     --draft:#e9bb5c; --draft-soft:#2c2412;
     --incident:#f0a39d; --incident-soft:#3a1c1b;
-    --announce:#b9c5da; --announce-soft:#1f2a3d;
+    --announce:#d8c3c8; --announce-soft:#2e1d22;
   }
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --pearl:#0c1320; --surface:#121b2b; --band:#0f1828;
-  --ink:#e8edf5; --muted:#a8b3c5; --rule:#243248;
-  --lapis:#9ab9ef; --link:#9ec0f5; --lapis-soft:#1a2942;
+  --pearl:#140a0d; --surface:#1f1115; --band:#190d11;
+  --ink:#f4e9eb; --muted:#c9aeb4; --rule:#40242b;
+  --lapis:#f0a4b0; --link:#f6b4be; --lapis-soft:#341820;
   --saffron:#e9bb5c; --saffron-bright:#e9bb5c; --saffron-soft:#2c2412;
   --force:#7fd3c0; --force-soft:#12302b;
   --draft:#e9bb5c; --draft-soft:#2c2412;
   --incident:#f0a39d; --incident-soft:#3a1c1b;
-  --announce:#b9c5da; --announce-soft:#1f2a3d;
+  --announce:#d8c3c8; --announce-soft:#2e1d22;
 }
 *,*::before,*::after{box-sizing:inherit}
 .filters,.filters *,input,select,button{box-sizing:border-box}
@@ -63,8 +63,8 @@ a:hover{text-decoration-thickness:2px}
 
 /* Masthead: the one bold place. Lapis band with a faint eight-point lattice. */
 .mast{background:var(--lapis);color:#f3f6fb;position:relative;overflow:hidden}
-:root[data-theme="dark"] .mast{background:#132644}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mast{background:#132644}}
+:root[data-theme="dark"] .mast{background:#3d1019}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mast{background:#3d1019}}
 .mast::before{content:"";position:absolute;inset:0;opacity:.11;pointer-events:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Cpath d='M0 28h11M45 28h11M28 0v11M28 45v11'/%3E%3C/g%3E%3C/svg%3E");
   background-size:56px 56px;
@@ -80,8 +80,8 @@ a:hover{text-decoration-thickness:2px}
 h1{font:600 clamp(1.6rem,4.2vw,2.75rem)/1.12 var(--serif);margin:0;letter-spacing:-.01em;max-width:32ch;text-wrap:balance}
 h1 a{text-decoration:none}
 h1 a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.lede{margin:.7rem 0 0;max-width:62ch;font-size:1.06rem;color:#dbe4f2}
-.meta-line{margin:.8rem 0 0;font-size:.92rem;color:#c6d3e8}
+.lede{margin:.7rem 0 0;max-width:62ch;font-size:1.06rem;color:#f3e1e4}
+.meta-line{margin:.8rem 0 0;font-size:.92rem;color:#e8d0d5}
 .theme-btn{font:inherit;font-weight:600;color:#f3f6fb;background:transparent;border:1.5px solid rgba(243,246,251,.55);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
 .theme-btn:hover{border-color:#f3f6fb}
 
@@ -237,7 +237,16 @@ footer p{margin:.35rem 0;max-width:72ch}
   dl.gloss dd{margin-bottom:.6rem}
 }
 @media print{.tabbar,.rail,.to-top,.theme-btn{display:none!important}.mast{background:none;color:#000}.mast::before{display:none}.mast a,.lede,.meta-line{color:#000}.layout{grid-template-columns:1fr}}
+#search{position:relative;z-index:20;margin:1rem 0 0;max-width:34rem;
+  --pagefind-ui-text:#fff;--pagefind-ui-background:#4a1520;--pagefind-ui-border:#8c4a55;--pagefind-ui-primary:#e3a83b;
+  --pagefind-ui-tag:#4a1520;--pagefind-ui-border-radius:8px;--pagefind-ui-font:inherit}
+#search .pagefind-ui__result-link{color:#fff}#search .pagefind-ui__result-excerpt{color:#f3e1e4}
+#search .pagefind-ui__result-excerpt mark{background:#e3a83b;color:#2a0d12}
+#search .pagefind-ui__drawer{background:#3d1019;border-radius:10px;padding:0 .75rem}
+.tilemap{margin:0 0 1.5rem;padding:1rem;border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
 </style>
+<link rel="stylesheet" href="map.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -263,9 +272,10 @@ footer p{margin:.35rem 0;max-width:72ch}
         <circle cx="24" cy="24" r="3.2" fill="#e3a83b"/>
       </svg>
       <div>
-        <h1><a href="#developments" id="home-link">Gulf and Middle East AI Governance and Safety Tracker</a></h1>
-        <p class="lede">A public record of how governments across the Gulf and the wider Middle East govern AI: the rules, the institutions, the computing build-out, and the incidents that tested them.</p>
+        <h1><a href="#developments" id="home-link">MENAT AI Governance and Safety Tracker</a></h1>
+        <p class="lede">A public record of how governments across the Middle East, North Africa and Türkiye (MENAT) govern AI: the rules, the institutions, the computing build-out, and the incidents that tested them.</p>
         <p class="meta-line" id="meta-line"></p>
+        <div id="search" role="search" aria-label="Search the tracker"></div>
       </div>
     </div>
   </div>
@@ -324,6 +334,8 @@ footer p{margin:.35rem 0;max-width:72ch}
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
+<script src="map.js"></script>
+<script src="pagefind/pagefind-ui.js"></script>
 <script id="tracker-data" type="application/json">{{DATA}}</script>
 <script>
 (function () {
@@ -356,6 +368,7 @@ footer p{margin:.35rem 0;max-width:72ch}
     ['compute', 'Compute', function () { return RECORDS.filter(function (r) { return r.type === 'compute' || r.themes.indexOf('compute') > -1; }); }],
     ['cases', 'Incidents', function () { return RECORDS.filter(function (r) { return r.type === 'case'; }); }],
     ['compare', 'Compare', null],
+    ['visitors', 'Visitors', null],
     ['method', 'Method', null]
   ];
   var state = { tab: 'developments', countries: new Set(), statuses: new Set(), theme: '', q: '', binding: false };
@@ -461,7 +474,33 @@ footer p{margin:.35rem 0;max-width:72ch}
         h += recHTML(r);
       });
     }
+    if (tabKey === 'developments') h = h.replace('<p class="intro">', '<div class="tilemap" id="tilemap"></div><p class="intro">');
     $('#view').innerHTML = h;
+    if (tabKey === 'developments') mountMap();
+  }
+
+  var GCC = ['AE', 'SA', 'QA', 'BH', 'KW', 'OM'];
+  var MAP_METRICS = [{ key: 'policies', label: 'Laws and policies', one: 'law or policy', many: 'laws and policies' },
+    { key: 'compute', label: 'Compute', one: 'compute record', many: 'compute records' }, { key: 'cases', label: 'Incidents', one: 'incident', many: 'incidents' }];
+  var mapMetric = 'total';
+  function mapCounts() {          // from the records themselves, never hard-coded; a record about all six Gulf states also counts on the GCC tile
+    var c = { GCC: { policies: 0, compute: 0, cases: 0, total: 0 } };
+    DATA.countries.forEach(function (x) { c[x.code] = { policies: 0, compute: 0, cases: 0, total: 0 }; });
+    RECORDS.forEach(function (r) {
+      var k = r.type === 'policy' ? 'policies' : r.type === 'compute' ? 'compute' : 'cases';
+      if (GCC.every(function (g) { return r.countries.indexOf(g) > -1; })) { c.GCC[k]++; c.GCC.total++; }
+      r.countries.forEach(function (code) { if (c[code]) { c[code][k]++; c[code].total++; } });
+    });
+    return c;
+  }
+  function mountMap() {
+    var el = document.getElementById('tilemap');
+    if (!el || typeof TileMap === 'undefined') { if (el) el.remove(); return; }
+    var sel = state.countries.size === 1 ? Array.from(state.countries)[0] : (state.countries.size === 6 && GCC.every(function (g) { return state.countries.has(g); }) ? 'GCC' : null);
+    TileMap.render(el, { region: 'me', counts: mapCounts(), metrics: MAP_METRICS, metric: mapMetric, selected: sel, totalWord: 'country entries',
+      note: 'A record about several countries counts once for each, so the totals add up to more than the number of records.',
+      onMetric: function (m) { mapMetric = m; },
+      onSelect: function (code) { state.countries.clear(); if (code === 'GCC') GCC.forEach(function (g) { state.countries.add(g); }); else if (code) state.countries.add(code); render(); } });
   }
 
   function renderCompare() {
@@ -490,7 +529,8 @@ footer p{margin:.35rem 0;max-width:72ch}
     var gl = Object.keys(GLOSS).sort(function (a, b) { return a.localeCompare(b); }).map(function (k) { return '<dt>' + esc(k) + '</dt><dd>' + esc(GLOSS[k]) + '</dd>'; }).join('');
     $('#view').innerHTML = '<div class="prose">' +
       '<div class="results-head"><h2>Method</h2></div>' +
-      '<h3>What this covers</h3><p>Ten jurisdictions: the six Gulf Cooperation Council states (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates) and four in the wider Middle East (Egypt, Israel, Jordan and Türkiye). Each record is a law, draft, strategy, guideline, new institution, computing project or export decision, or an incident with an official response.</p>' +
+      '<h3>What this covers</h3><p>Ten jurisdictions: the six Gulf Cooperation Council states (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates) and four in the wider MENAT (Egypt, Israel, Jordan and Türkiye). Each record is a law, draft, strategy, guideline, new institution, computing project or export decision, or an incident with an official response.</p>' +
+      '<p><strong>About the name:</strong> MENAT means the Middle East, North Africa and Türkiye. Some organisations use MENA and leave Türkiye out; this tracker names it, because Türkiye’s AI policy is closely watched across the region. In North Africa it covers only Egypt so far.</p>' +
       '<p><strong>Not yet covered:</strong> Iran, Iraq, Lebanon, Palestine, Syria, Yemen and North Africa beyond Egypt; military uses of AI; and court cases other than the one listed. These are gaps in the tracker, not judgements about their importance.</p>' +
       '<h3>How records are checked</h3><ul>' +
       '<li>Every record links to a source you can open. <strong>Primary</strong> means the issuing body, the official gazette, a court or a state news agency; <strong>secondary</strong> means a law firm, a reputable outlet or a public register. ' + nPrimary + ' of ' + RECORDS.length + ' records have a primary source so far; the rest are being upgraded.</li>' +
@@ -505,6 +545,83 @@ footer p{margin:.35rem 0;max-width:72ch}
       '</div>';
   }
 
+  /* Visit counting, shared with the EU and ASEAN trackers (GoatCounter: no cookies, no personal data). Nothing is sent from a local file,
+     or if the browser asks not to be tracked. */
+  var GC_CODE = (DATA.meta && DATA.meta.analytics && DATA.meta.analytics.goatcounter) || '';
+  var OPTED_OUT = navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true;
+  var GC_ON = !!GC_CODE && location.protocol !== 'file:' && !OPTED_OUT;
+  var gcQueue = [], gcFirst = true, gcLastTab = null;
+  function gcTrack(path, title, isEvent) {
+    if (!GC_ON) return;
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      var v = { event: !!isEvent }; if (path) v.path = path; if (title) v.title = title;
+      if (!gcFirst) v.referrer = '';            // send the referrer once per visit, so one visit is not counted as several
+      gcFirst = false; window.goatcounter.count(v);
+    } else gcQueue.push([path, title, isEvent]);
+  }
+  (function loadCounter() {
+    if (!GC_ON) return;
+    var s = document.createElement('script'); s.async = true; s.src = 'https://gc.zgo.at/count.js';
+    s.setAttribute('data-goatcounter', 'https://' + GC_CODE + '.goatcounter.com/count');
+    s.setAttribute('data-goatcounter-settings', JSON.stringify({ no_onload: true, allow_frame: true }));
+    s.onload = function () { while (gcQueue.length) gcTrack.apply(null, gcQueue.shift()); };
+    document.head.appendChild(s);
+  })();
+  gcTrack(null, null, false);                    // the page view
+  /* Live visitor counts, straight from GoatCounter's public counter: no key, nothing to upload. Needs "Allow adding visitor counts
+     on your website" switched on in GoatCounter's site settings. Aggregate numbers only; GoatCounter caches them for up to four hours.
+     Nothing is fetched from a local file, or for a visitor whose browser asks not to be tracked. */
+  function gcCountedPath() {
+    try { if (window.goatcounter && window.goatcounter.get_data) { var p = window.goatcounter.get_data().p; if (p) return p; } } catch (e) {}
+    var c = document.querySelector('link[rel=canonical]');
+    if (c && c.href) { try { return new URL(c.href).pathname; } catch (e) {} }
+    return location.pathname.replace(/index\.html$/, '');
+  }
+  function gcWhenReady(cb) {                       // the counted path is exact once count.js has loaded; give it a few seconds
+    var tries = 0;
+    (function wait() { if ((window.goatcounter && window.goatcounter.get_data) || tries++ > 25) cb(); else setTimeout(wait, 150); })();
+  }
+  function gcCount(code, path, start) {
+    var u = 'https://' + code + '.goatcounter.com/counter/' + encodeURIComponent(path) + '.json' + (start ? '?start=' + start : '');
+    return fetch(u, { cache: 'no-store' }).then(function (r) {
+      if (r.status === 404) return 0;              // not counted yet
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json().then(function (j) { return parseInt(String(j.count).replace(/[^0-9]/g, ''), 10) || 0; });
+    });
+  }
+  function gcCountPage(code, path, start) {        // GoatCounter stores paths without a trailing slash; try that first, then as given
+    var bare = path.replace(/\/+$/, '') || '/';
+    var u = function (p) { return 'https://' + code + '.goatcounter.com/counter/' + encodeURIComponent(p) + '.json' + (start ? '?start=' + start : ''); };
+    var get = function (p) { return fetch(u(p), { cache: 'no-store' }).then(function (r) { return r.status === 404 ? null : (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))); }); };
+    return get(bare).then(function (j) { return j || (bare !== path ? get(path) : null); })
+      .then(function (j) { return j ? (parseInt(String(j.count).replace(/[^0-9]/g, ''), 10) || 0) : 0; });
+  }
+
+  function gcLiveTable(el, code, tabs, prefix, optedOut) {
+    if (!el) return;
+    if (!code || location.protocol === 'file:') { el.innerHTML = '<p>This copy of the page does not count visits, so there are no figures to show.</p>'; return; }
+    if (optedOut) { el.innerHTML = '<p>Your browser asks sites not to track you, so this page does not contact the counting service and the figures are not shown to you.</p>'; return; }
+    el.innerHTML = '<p>Loading the latest counts\u2026</p>';
+    gcWhenReady(function () {
+      var rows = [['Visits to the tracker', gcCountedPath(), true]].concat(tabs.map(function (t) { return ['Opened the ' + t[1] + ' tab', prefix + t[0], false]; }));
+      Promise.all(rows.map(function (r) { var f = r[2] ? gcCountPage : gcCount; return Promise.all([f(code, r[1], 'month'), f(code, r[1])]); })).then(function (res) {
+        var fmtN = function (n) { return Number(n).toLocaleString('en-GB'); };
+        var head = rows.slice(0, 1).map(function (r, i) { return [r, res[i]]; });
+        var tabsSorted = rows.slice(1).map(function (r, i) { return [r, res[i + 1]]; }).sort(function (a, b) { return b[1][1] - a[1][1]; });
+        var tr = function (x) { return '<tr' + (x[0][2] ? ' class="lead"' : '') + '><th scope="row">' + esc(x[0][0]) + '</th><td class="num">' + fmtN(x[1][0]) + '</td><td class="num">' + fmtN(x[1][1]) + '</td></tr>'; };
+        el.innerHTML = '<div class="tablewrap"><table class="data live"><caption class="vh">Visits and tabs opened, last 30 days and all time</caption>' +
+          '<thead><tr><th scope="col">What</th><th scope="col" class="num">Last 30 days</th><th scope="col" class="num">All time</th></tr></thead><tbody>' +
+          head.map(tr).join('') + tabsSorted.map(tr).join('') + '</tbody></table></div>' +
+          '<p class="small muted">Live from GoatCounter, which refreshes these counts every few hours. A visit counts once; each tab opened counts separately. No cookies, and no individual is ever shown.</p>';
+      }).catch(function () { el.innerHTML = '<p>The live counts could not be loaded just now. Please try again later.</p>'; });
+    });
+  }
+  function renderVisitors() {
+    $('#view').innerHTML = '<div class="prose"><div class="results-head"><h2>Who is using this tracker</h2></div><p>Counts of visits, collected without cookies through GoatCounter, the same privacy-focused service as the ASEAN and EU trackers. They show totals, and which tabs people open, never who anyone is.</p>' +
+      '<h3>Visits so far</h3><div id="v-livetbl"></div></div>';
+    gcLiveTable(document.getElementById('v-livetbl'), GC_CODE, TABS.filter(function (t) { return t[0] !== 'visitors'; }), 'me-tab-', OPTED_OUT);
+  }
+
   function renderTabs() {
     $('#tabs').innerHTML = TABS.map(function (t) {
       var n = t[2] ? t[2]().length : null;
@@ -515,7 +632,7 @@ footer p{margin:.35rem 0;max-width:72ch}
 
   function renderFilters() {
     var base = (TABS.filter(function (t) { return t[0] === state.tab; })[0][2] || function () { return RECORDS; })();
-    var groups = { GCC: 'Gulf Cooperation Council', 'Wider Middle East': 'Wider Middle East' }, last = '';
+    var groups = { GCC: 'Gulf Cooperation Council', 'Wider MENAT': 'Wider MENAT' }, last = '';
     $('#f-countries').innerHTML = DATA.countries.map(function (c) {
       var n = base.filter(function (r) { return r.countries.indexOf(c.code) > -1; }).length, head = '';
       if (c.group !== last) { last = c.group; head = '<p class="subhead">' + groups[c.group] + '</p>'; }
@@ -537,9 +654,11 @@ footer p{margin:.35rem 0;max-width:72ch}
   function render() {
     renderTabs();
     var listTab = ['developments', 'policies', 'compute', 'cases'].indexOf(state.tab) > -1;
+    if (state.tab !== gcLastTab) { gcLastTab = state.tab; var lab = (TABS.filter(function (t) { return t[0] === state.tab; })[0] || [0, state.tab])[1]; gcTrack('me-tab-' + state.tab, 'MENAT tab: ' + lab, true); }
     $('#layout').classList.toggle('full', !listTab);
     if (listTab) { renderFilters(); renderList(state.tab); }
     else if (state.tab === 'compare') renderCompare();
+    else if (state.tab === 'visitors') renderVisitors();
     else renderMethod();
     hideTip();
   }
@@ -603,9 +722,9 @@ footer p{margin:.35rem 0;max-width:72ch}
     tip.style.left = x + 'px'; tip.style.top = y + 'px';
   }
   function hideTip() { if (tipFor) tipFor.removeAttribute('aria-describedby'); tip.hidden = true; tipFor = null; }
-  document.addEventListener('mouseover', function (e) { var a = e.target.closest('abbr.gl'); if (a) showTip(a); else if (tipFor && !e.target.closest('#tip')) hideTip(); });
+  document.addEventListener('pointerover', function (e) { if (e.pointerType !== 'mouse') return; var a = e.target.closest('abbr.gl'); if (a) showTip(a); else if (tipFor && !e.target.closest('#tip')) hideTip(); });   // a real mouse only: a tap's synthetic events must not close it
   document.addEventListener('focusin', function (e) { var a = e.target.closest('abbr.gl'); if (a) showTip(a); else hideTip(); });
-  document.addEventListener('click', function (e) { var a = e.target.closest('abbr.gl'); if (a) { tipFor === a ? hideTip() : showTip(a); } else if (!e.target.closest('#tip')) hideTip(); });
+  document.addEventListener('click', function (e) { var a = e.target.closest('abbr.gl'); if (a) { showTip(a); } else if (!e.target.closest('#tip')) hideTip(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(); });
   window.addEventListener('scroll', function () { if (tipFor) hideTip(); }, { passive: true });
 
@@ -648,10 +767,11 @@ footer p{margin:.35rem 0;max-width:72ch}
   }
   $('#repo-link').href = META.repo;
   fromHash();
+  if (window.PagefindUI) {
+    new PagefindUI({ element: '#search', showSubResults: true, showImages: false, translations: { placeholder: 'Search the tracker' },
+      processResult: function (r) { var fix = function (u) { return u.replace(/rows\.html/, ''); }; r.url = fix(r.url); (r.sub_results || []).forEach(function (x) { x.url = fix(x.url); }); return r; } });
+  }
 })();
 </script>
-<script>/* Anonymous visit counting with GoatCounter: no cookies, no personal data, and nothing at all if the browser sends Do Not Track or Global Privacy Control. */
-(function () { if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl || !/^https?:$/.test(location.protocol)) return;
-  var s = document.createElement('script'); s.async = true; s.src = 'https://gc.zgo.at/count.js'; s.setAttribute('data-goatcounter', 'https://suhaimizs.goatcounter.com/count'); document.head.appendChild(s); })();</script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Licences
 
-**Data** (`data/tracker.json`, and the records shown on the page): Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt it, including commercially, with credit to "Gulf and Middle East AI Governance and Safety Tracker, AI Benar Advisory". Full text: https://creativecommons.org/licenses/by/4.0/
+**Data** (`data/tracker.json`, and the records shown on the page): Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt it, including commercially, with credit to "MENAT AI Governance and Safety Tracker, AI Benar Advisory". Full text: https://creativecommons.org/licenses/by/4.0/
 
 **Code** (`template.html`, `build.py`, `scripts/`, workflows): MIT License.
 

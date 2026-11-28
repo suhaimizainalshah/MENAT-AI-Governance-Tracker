@@ -1,6 +1,6 @@
-# Gulf and Middle East AI Governance and Safety Tracker
+# MENAT AI Governance and Safety Tracker
 
-A public, sourced record of AI governance and AI safety across the Gulf and the wider Middle East: laws, drafts, strategies, guidance, new institutions, computing infrastructure, export decisions and incidents with official responses.
+A public, sourced record of AI governance and AI safety across the Middle East, North Africa and Türkiye (MENAT): laws, drafts, strategies, guidance, new institutions, computing infrastructure, export decisions and incidents with official responses.
 
 Live site (once GitHub Pages is on): https://suhaimizainalshah.github.io/Middle-East-AI-Governance-Tracker/
 
@@ -9,7 +9,7 @@ A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.
 ## Coverage (version 0.1, checked 27 November 2026)
 
 - **Gulf Cooperation Council:** Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, United Arab Emirates.
-- **Wider Middle East:** Egypt, Israel, Jordan, Türkiye.
+- **Wider MENAT:** Egypt, Israel, Jordan, Türkiye.
 - **56 records:** 47 laws and policies, 6 compute, 3 incidents. 21 have a primary source; the rest link to a reputable secondary source and are marked as such.
 - **Not yet covered:** Iran, Iraq, Lebanon, Palestine, Syria, Yemen, North Africa beyond Egypt, and military uses of AI.
 

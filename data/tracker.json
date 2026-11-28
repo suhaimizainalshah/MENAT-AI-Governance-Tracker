@@ -1,11 +1,14 @@
 {
  "meta": {
-  "title": "Gulf and Middle East AI Governance and Safety Tracker",
-  "short": "Gulf and Middle East AI Tracker",
+  "title": "MENAT AI Governance and Safety Tracker",
+  "short": "MENAT AI Tracker",
   "version": "0.1",
   "verified": "2026-11-27",
   "repo": "https://github.com/suhaimizainalshah/Middle-East-AI-Governance-Tracker",
-  "update_every_days": 30
+  "update_every_days": 30,
+  "analytics": {
+   "goatcounter": "suhaimizs"
+  }
  },
  "countries": [
   {
@@ -55,28 +58,28 @@
    "name": "Egypt",
    "local": "مصر",
    "lang": "ar",
-   "group": "Wider Middle East"
+   "group": "Wider MENAT"
   },
   {
    "code": "JO",
    "name": "Jordan",
    "local": "الأردن",
    "lang": "ar",
-   "group": "Wider Middle East"
+   "group": "Wider MENAT"
   },
   {
    "code": "IL",
    "name": "Israel",
    "local": "ישראל",
    "lang": "he",
-   "group": "Wider Middle East"
+   "group": "Wider MENAT"
   },
   {
    "code": "TR",
    "name": "Türkiye",
    "local": "Türkiye",
    "lang": "tr",
-   "group": "Wider Middle East"
+   "group": "Wider MENAT"
   }
  ],
  "records": [
