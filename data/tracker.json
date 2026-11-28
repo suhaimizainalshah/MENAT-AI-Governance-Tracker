@@ -4,7 +4,8 @@
   "short": "Gulf and Middle East AI Tracker",
   "version": "0.1",
   "verified": "2026-11-27",
-  "repo": "https://github.com/suhaimizainalshah/Middle-East-AI-Governance-Tracker"
+  "repo": "https://github.com/suhaimizainalshah/Middle-East-AI-Governance-Tracker",
+  "update_every_days": 7
  },
  "countries": [
   {

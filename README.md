@@ -39,6 +39,14 @@ Filters: jurisdiction, status, topic, binding rules only, and search (in English
 | `.lychee.toml` | Link-check settings. |
 | `.nojekyll` | Tells GitHub Pages to publish files as they are. |
 
+## How often it is checked, and the honest label
+The tracker is checked **weekly**: `meta.update_every_days` in `data/tracker.json` is `7`. Use `30` for monthly or `91` for quarterly.
+
+**After every check, change `meta.verified` to that day's date, even if nothing changed.** The page then says "Updated weekly. Last checked
+[date]; next check due by [date]". If a check is late (for weekly, more than 3 days past the due date), the page shows a notice at the top,
+by itself, worked out from the date on the reader's own device: "This tracker is overdue for its weekly check… some recent developments may
+be missing." Nobody needs to remember to add it, and it disappears as soon as `meta.verified` is updated and the page rebuilt.
+
 ## Adding or correcting a record
 
 1. Edit `data/tracker.json`. Each record needs: `id`, `type` (`policy`, `compute` or `case`), `countries` (codes), `date` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `title`, `summary` (in your own words), `status`, `force`, `body`, `themes` and a `source` with `publisher`, `url` (https) and `tier` (`primary` or `secondary`). Incidents also need `response`. Use `note` for caveats, and `also` for further sources.

@@ -28,6 +28,11 @@ for r in d["records"]:
 for c, row in d["compare"]["cells"].items():
     for k, v in row.items():
         if v["ref"] and v["ref"] not in ids: errors.append(f"compare {c}/{k}: no record {v['ref']}")
+m = d.get("meta", {})
+if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(m.get("verified", ""))):
+    errors.append("meta.verified must be the date of the last check, YYYY-MM-DD")
+if not isinstance(m.get("update_every_days"), int) or not (1 <= m["update_every_days"] <= 120):
+    errors.append("meta.update_every_days must be a whole number of days, 1 to 120 (7 = weekly, 30 = monthly)")
 if errors:
     print("\n".join(errors)); sys.exit(1)
 print(f"data OK: {len(d['records'])} records, {len(codes)} jurisdictions")

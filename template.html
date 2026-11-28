@@ -104,7 +104,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* Filters */
 .rail{align-self:start}
-@media (min-width:960px){.rail{position:sticky;top:4.25rem;max-height:calc(100vh - 5rem);overflow:auto;padding-right:.25rem}}
+@media (min-width:960px){.rail{position:sticky;top:4.25rem;max-height:calc(100vh - 5rem);overflow:auto;padding-right:1rem;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}}
+/* the scrollbar gets its own space, so it can never sit on top of the counts (seen 28 November 2026) */
+.rail::-webkit-scrollbar{width:8px}.rail::-webkit-scrollbar-thumb{background:var(--rule);border-radius:8px}.rail::-webkit-scrollbar-track{background:transparent}
 .rail details{border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
 .rail summary{cursor:pointer;list-style:none;padding:.8rem 1rem;font-weight:700;display:flex;justify-content:space-between;align-items:center}
 .rail summary::-webkit-details-marker{display:none}
@@ -123,7 +125,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .check input{width:1.05rem;height:1.05rem;accent-color:var(--lapis);margin:0;flex:none}
 .check .local{font-family:var(--arabic);color:var(--muted);font-size:.92rem;margin-left:auto;padding-left:.5rem}
 .check .local[lang="tr"],.check .local[lang="en"]{font-family:var(--sans)}
-.check .c{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem;min-width:1.4rem;text-align:right}
+.check .c{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem;min-width:1.6rem;text-align:right;flex:none}
+.overdue{background:var(--saffron-soft);border:2px solid var(--saffron);border-radius:12px;padding:.7rem 1rem;margin:1.25rem 0 0}
+.overdue b{color:var(--saffron)}
 .subhead{font-size:.8rem;color:var(--muted);margin:.5rem 0 .15rem .2rem;font-weight:600}
 select{width:100%;font:inherit;padding:.55rem .6rem;border:1.5px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink)}
 .clear{font:inherit;font-weight:600;color:var(--link);background:none;border:0;padding:.2rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
@@ -272,6 +276,7 @@ footer p{margin:.35rem 0;max-width:72ch}
 </div>
 
 <main id="main" class="wrap">
+  <div class="overdue" id="overdue" role="status" hidden></div>
   <div class="layout" id="layout">
     <aside class="rail" aria-label="Filters">
       <details id="filters-box">
@@ -489,7 +494,7 @@ footer p{margin:.35rem 0;max-width:72ch}
       '<li>Summaries are written in plain English, not copied from the source.</li>' +
       '<li>Where sources disagree, the record says so in a note, and the tracker records the more cautious status until an official source settles it. Bahrain’s draft AI law is the main example.</li>' +
       '<li><strong>Binding</strong> means a law or regulation that can be enforced; guidance, ethics principles and strategies are marked as such, because the difference matters to anyone relying on them.</li>' +
-      '<li>All records were last checked on ' + longDate(META.verified) + '.</li></ul>' +
+      '<li>All records were last checked on ' + longDate(META.verified) + '. The tracker is checked ' + cadence + ': if a check is late, a notice at the top of the page says so, automatically.</li></ul>' +
       '<h3>Short forms</h3><p>Underlined short forms explain themselves when you hover, tap or move to them with the keyboard.</p><dl class="gloss">' + gl + '</dl>' +
       '<h3>How to cite</h3><p class="cite">' + esc(META.title) + ', version ' + esc(META.version) + ', AI Benar Advisory, checked ' + longDate(META.verified) + '. Licensed under CC BY 4.0.</p>' +
       '<h3>Corrections</h3><p>Spotted an error, or a development that’s missing? Open an issue on the <a class="ext" href="' + esc(META.repo) + '/issues" target="_blank" rel="noopener noreferrer">tracker’s GitHub page<span class="sr"> (opens in a new tab)</span></a>, with a link to the source.</p>' +
@@ -624,7 +629,20 @@ footer p{margin:.35rem 0;max-width:72ch}
   topBtn.addEventListener('click', function () { window.scrollTo({ top: 0 }); var t = document.getElementById('tab-' + state.tab); if (t) t.focus({ preventScroll: true }); });
 
   var jurisdictions = DATA.countries.length;
-  $('#meta-line').textContent = RECORDS.length + ' records across ' + jurisdictions + ' jurisdictions, each with a source you can check. Version ' + META.version + ', last checked ' + longDate(META.verified) + '.';
+  // Honest timing: how often it is checked, when it last was, and, worked out on the reader's own device, whether a check is late.
+  var every = META.update_every_days || 7;
+  var cadence = { 7: 'weekly', 14: 'every two weeks', 30: 'monthly', 31: 'monthly', 91: 'quarterly', 92: 'quarterly' }[every] || ('every ' + every + ' days');
+  function addDays(iso, n) { var d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  var due = addDays(META.verified, every);
+  var ageDays = Math.floor((Date.now() - new Date(META.verified + 'T12:00:00Z').getTime()) / 86400000);
+  var grace = Math.max(3, Math.round(every / 2));                 // a weekly check may be up to 3 days late before the notice shows
+  $('#meta-line').textContent = RECORDS.length + ' records across ' + jurisdictions + ' jurisdictions, each with a source you can check. Updated ' + cadence +
+    '. Last checked ' + longDate(META.verified) + (ageDays <= every + grace ? '; next check due by ' + longDate(due) : '') + '. Version ' + META.version + '.';
+  if (ageDays > every + grace) {
+    var o = $('#overdue'); o.hidden = false;
+    o.innerHTML = '<b>This tracker is overdue for its ' + esc(cadence) + ' check.</b> It was last checked on ' + esc(longDate(META.verified)) + ' (' + ageDays +
+      ' days ago), so some recent developments may be missing. Check the sources for anything newer.';
+  }
   $('#repo-link').href = META.repo;
   fromHash();
 })();
