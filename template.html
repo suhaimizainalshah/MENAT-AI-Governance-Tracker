@@ -345,7 +345,10 @@ footer p{margin:.35rem 0;max-width:72ch}
   var DATA = JSON.parse(document.getElementById('tracker-data').textContent);
   var META = DATA.meta, RECORDS = DATA.records, GLOSS = DATA.glossary;
   var CBY = {}; DATA.countries.forEach(function (c) { CBY[c.code] = c; });
-  var SHORT = { AE: 'UAE', SA: 'Saudi Arabia', QA: 'Qatar', BH: 'Bahrain', KW: 'Kuwait', OM: 'Oman', EG: 'Egypt', JO: 'Jordan', IL: 'Israel', TR: 'Türkiye' };
+  var SHORT = { AE: 'UAE', SA: 'Saudi Arabia', QA: 'Qatar', BH: 'Bahrain', KW: 'Kuwait', OM: 'Oman', EG: 'Egypt', JO: 'Jordan', IL: 'Israel', TR: 'Türkiye',
+    IR: 'Iran', IQ: 'Iraq', LB: 'Lebanon', PS: 'Palestine', SY: 'Syria', YE: 'Yemen', MA: 'Morocco', DZ: 'Algeria', TN: 'Tunisia', LY: 'Libya' };
+  // any country without a short name uses its full name from the data, so a new country can never show as "undefined" (28 November 2026)
+  DATA.countries.forEach(function (c) { if (!SHORT[c.code]) SHORT[c.code] = c.name; });
   var STATUS = {
     in_force: 'In force', decided: 'Decided', draft: 'Draft', proposed: 'Proposed', drafting: 'Being drafted',
     announced: 'Announced', reported: 'Reported'
