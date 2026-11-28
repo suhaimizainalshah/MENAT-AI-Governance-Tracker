@@ -362,7 +362,7 @@ footer p{margin:.35rem 0;max-width:72ch}
     data: 'Data protection', finance: 'Financial sector', health: 'Health', security: 'Cybersecurity', institutions: 'Institutions',
     'government-ai': 'AI in government', deepfakes: 'Deepfakes and labelling', misinformation: 'Misinformation', compute: 'Compute',
     chips: 'Chips', 'export-controls': 'Export controls', 'data-centres': 'Data centres', resilience: 'Resilience', investment: 'Investment',
-    'legal-practice': 'Courts and legal practice', regional: 'Regional cooperation'
+    'legal-practice': 'Courts and legal practice', regional: 'Regional cooperation', military: 'Military uses'
   };
   var TABS = [
     ['developments', 'All developments', function () { return RECORDS; }],
@@ -531,9 +531,9 @@ footer p{margin:.35rem 0;max-width:72ch}
     var gl = Object.keys(GLOSS).sort(function (a, b) { return a.localeCompare(b); }).map(function (k) { return '<dt>' + esc(k) + '</dt><dd>' + esc(GLOSS[k]) + '</dd>'; }).join('');
     $('#view').innerHTML = '<div class="prose">' +
       '<div class="results-head"><h2>Method</h2></div>' +
-      '<h3>What this covers</h3><p>Ten jurisdictions: the six Gulf Cooperation Council states (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates) and four in the wider MENAT (Egypt, Israel, Jordan and Türkiye). Each record is a law, draft, strategy, guideline, new institution, computing project or export decision, or an incident with an official response.</p>' +
-      '<p><strong>About the name:</strong> MENAT means the Middle East, North Africa and Türkiye. Some organisations use MENA and leave Türkiye out; this tracker names it, because Türkiye’s AI policy is closely watched across the region. In North Africa it covers only Egypt so far.</p>' +
-      '<p><strong>Not yet covered:</strong> Iran, Iraq, Lebanon, Palestine, Syria, Yemen and North Africa beyond Egypt; military uses of AI; and court cases other than the one listed. These are gaps in the tracker, not judgements about their importance.</p>' +
+      '<h3>What this covers</h3><p>Twenty jurisdictions: the six Gulf Cooperation Council states (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates); nine more in the Middle East (Iran, Iraq, Israel, Jordan, Lebanon, Palestine, Syria, Türkiye and Yemen); and five in North Africa (Algeria, Egypt, Libya, Morocco and Tunisia). Each record is a law, draft, strategy, guideline, new institution, computing project or export decision, or an incident with an official response.</p>' +
+      '<p><strong>About the name:</strong> MENAT means the Middle East, North Africa and Türkiye. Some organisations use MENA and leave Türkiye out; this tracker names it, because Türkiye’s AI policy is closely watched across the region.</p>' +
+      '<p><strong>Not yet covered:</strong> Syria and Yemen are listed, but no AI policy could yet be confirmed from a source; Sudan and Mauritania, sometimes counted in the region; and most court cases. Military uses of AI are included only where there is reporting and an official response. These are gaps in the tracker, not judgements about their importance.</p>' +
       '<h3>How records are checked</h3><ul>' +
       '<li>Every record links to a source you can open. <strong>Primary</strong> means the issuing body, the official gazette, a court or a state news agency; <strong>secondary</strong> means a law firm, a reputable outlet or a public register. ' + nPrimary + ' of ' + RECORDS.length + ' records have a primary source so far; the rest are being upgraded.</li>' +
       '<li>Summaries are written in plain English, not copied from the source.</li>' +
@@ -634,7 +634,7 @@ footer p{margin:.35rem 0;max-width:72ch}
 
   function renderFilters() {
     var base = (TABS.filter(function (t) { return t[0] === state.tab; })[0][2] || function () { return RECORDS; })();
-    var groups = { GCC: 'Gulf Cooperation Council', 'Wider MENAT': 'Wider MENAT' }, last = '';
+    var groups = { GCC: 'Gulf Cooperation Council', 'Middle East': 'Middle East', 'North Africa': 'North Africa' }, last = '';
     $('#f-countries').innerHTML = DATA.countries.map(function (c) {
       var n = base.filter(function (r) { return r.countries.indexOf(c.code) > -1; }).length, head = '';
       if (c.group !== last) { last = c.group; head = '<p class="subhead">' + groups[c.group] + '</p>'; }

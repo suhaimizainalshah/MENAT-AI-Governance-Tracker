@@ -3,7 +3,7 @@
   "title": "MENAT AI Governance and Safety Tracker",
   "short": "MENAT AI Tracker",
   "version": "0.1",
-  "verified": "2026-11-27",
+  "verified": "2026-11-28",
   "repo": "https://github.com/suhaimizainalshah/MENAT-AI-Governance-Tracker",
   "update_every_days": 30,
   "analytics": {
@@ -54,32 +54,102 @@
    "group": "GCC"
   },
   {
-   "code": "EG",
-   "name": "Egypt",
-   "local": "مصر",
-   "lang": "ar",
-   "group": "Wider MENAT"
-  },
-  {
    "code": "JO",
    "name": "Jordan",
    "local": "الأردن",
    "lang": "ar",
-   "group": "Wider MENAT"
+   "group": "Middle East"
   },
   {
    "code": "IL",
    "name": "Israel",
    "local": "ישראל",
    "lang": "he",
-   "group": "Wider MENAT"
+   "group": "Middle East"
   },
   {
    "code": "TR",
    "name": "Türkiye",
    "local": "Türkiye",
    "lang": "tr",
-   "group": "Wider MENAT"
+   "group": "Middle East"
+  },
+  {
+   "code": "IR",
+   "name": "Iran",
+   "local": "ایران",
+   "lang": "fa",
+   "group": "Middle East"
+  },
+  {
+   "code": "IQ",
+   "name": "Iraq",
+   "local": "العراق",
+   "lang": "ar",
+   "group": "Middle East"
+  },
+  {
+   "code": "LB",
+   "name": "Lebanon",
+   "local": "لبنان",
+   "lang": "ar",
+   "group": "Middle East"
+  },
+  {
+   "code": "PS",
+   "name": "Palestine",
+   "local": "فلسطين",
+   "lang": "ar",
+   "group": "Middle East"
+  },
+  {
+   "code": "SY",
+   "name": "Syria",
+   "local": "سوريا",
+   "lang": "ar",
+   "group": "Middle East"
+  },
+  {
+   "code": "YE",
+   "name": "Yemen",
+   "local": "اليمن",
+   "lang": "ar",
+   "group": "Middle East"
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
+   "local": "مصر",
+   "lang": "ar",
+   "group": "North Africa"
+  },
+  {
+   "code": "MA",
+   "name": "Morocco",
+   "local": "المغرب",
+   "lang": "ar",
+   "group": "North Africa"
+  },
+  {
+   "code": "DZ",
+   "name": "Algeria",
+   "local": "الجزائر",
+   "lang": "ar",
+   "group": "North Africa"
+  },
+  {
+   "code": "TN",
+   "name": "Tunisia",
+   "local": "تونس",
+   "lang": "ar",
+   "group": "North Africa"
+  },
+  {
+   "code": "LY",
+   "name": "Libya",
+   "local": "ليبيا",
+   "lang": "ar",
+   "group": "North Africa"
   }
  ],
  "records": [
@@ -1695,6 +1765,480 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "ir-national-ai-document",
+   "type": "policy",
+   "countries": [
+    "IR"
+   ],
+   "date": "2024-06-19",
+   "title": "National Artificial Intelligence Document of the Islamic Republic of Iran",
+   "summary": "The country’s main AI policy: a high-level national strategy with 14 policies and 11 major goals, aiming to place Iran among the leading AI countries, and linking AI to governance and national security.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Supreme Council of the Cultural Revolution",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/RAI-IR-NA-NAIDIXX-2024",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Filterwatch",
+     "url": "https://filter.watch/english/2025/09/30/investigative-report-september-2025-control-over-innovation/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "Sources differ on the approving body: most say the Supreme Council of the Cultural Revolution, one says the Majlis (parliament)."
+  },
+  {
+   "id": "ir-national-ai-organization",
+   "type": "policy",
+   "countries": [
+    "IR"
+   ],
+   "date": "2024-07",
+   "title": "National Artificial Intelligence Organization",
+   "summary": "A national body under the President that centralises AI strategy, data processing and computing infrastructure.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "Office of the President",
+   "themes": [
+    "institutions",
+    "compute"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/RAI-IR-NA-SUMMARY-2026",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Mepei",
+     "url": "https://mepei.com/from-algebra-to-artificial-intelligence-irans-legacy-for-development-of-world-science-and-technology/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "iq-insain",
+   "type": "policy",
+   "countries": [
+    "IQ"
+   ],
+   "date": "2024-08",
+   "title": "Iraqi National Strategy for Artificial Intelligence (INSAIN)",
+   "summary": "Work on a first national AI strategy began in August 2024 under a supreme committee chaired by the Prime Minister. An updated draft was being revised to meet the Ministry of Planning’s requirements before going to ministries.",
+   "status": "draft",
+   "force": "policy",
+   "body": "Higher Committee for Artificial Intelligence (Prime Minister)",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Shafaq News",
+    "url": "https://shafaq.com/en/Report/Iraq-floats-an-AI-ministry-its-institutions-are-not-ready-to-use-it",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Regulations.ai",
+     "url": "https://regulations.ai/regulations/RAI-IQ-NA-INSAIXX-2024",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "One register describes the strategy as in force since late 2024; a more recent report says it is still a draft. Recorded as a draft until the government publishes it."
+  },
+  {
+   "id": "iq-ai-centre",
+   "type": "policy",
+   "countries": [
+    "IQ"
+   ],
+   "date": "2026-10",
+   "title": "National AI Centre finds most state bodies unprepared for AI",
+   "summary": "Iraq’s National Artificial Intelligence Center reported that only 19 of the 64 state institutions it assessed have clear plans to prepare for AI, as political blocs discussed creating an AI ministry.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "National Artificial Intelligence Center",
+   "themes": [
+    "institutions",
+    "government-ai"
+   ],
+   "source": {
+    "publisher": "Shafaq News",
+    "url": "https://shafaq.com/en/Report/Iraq-floats-an-AI-ministry-its-institutions-are-not-ready-to-use-it",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Date is that of the report.",
+   "also": []
+  },
+  {
+   "id": "lb-minister",
+   "type": "policy",
+   "countries": [
+    "LB"
+   ],
+   "date": "2025-02-08",
+   "title": "A Minister of State for Technology and Artificial Intelligence",
+   "summary": "Lebanon’s new government gave a minister of state responsibility for technology and AI, rather than creating a standalone ministry at first.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "Council of Ministers",
+   "themes": [
+    "institutions"
+   ],
+   "source": {
+    "publisher": "Wikipedia (with linked sources)",
+    "url": "https://en.wikipedia.org/wiki/Kamal_Shehadi",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "lb-ministry-law",
+   "type": "policy",
+   "countries": [
+    "LB"
+   ],
+   "date": "2025-09",
+   "title": "Draft law to create a Ministry of Technology and Artificial Intelligence",
+   "summary": "Approved by the Council of Ministers, it would be Lebanon’s first new ministry since 1993. It awaits parliament.",
+   "status": "proposed",
+   "force": "binding",
+   "body": "Council of Ministers and Parliament",
+   "themes": [
+    "institutions"
+   ],
+   "source": {
+    "publisher": "Levellers",
+    "url": "https://www.levellers.ai/what-is/ai-regulation-lebanon",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "lb-strategy",
+   "type": "policy",
+   "countries": [
+    "LB"
+   ],
+   "date": "2025-11-07",
+   "title": "National Digital Transformation and AI Strategy 2025–2030",
+   "summary": "Launched at the Lebanon Tech, AI and Innovation Summit under the Prime Minister’s patronage. Lebanon has no AI-specific law; the strategy is policy direction.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Minister of State for Technology and Artificial Intelligence",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Levellers",
+    "url": "https://www.levellers.ai/what-is/ai-regulation-lebanon",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "ps-strategy",
+   "type": "policy",
+   "countries": [
+    "PS"
+   ],
+   "date": "2023-06",
+   "title": "Palestinian National Artificial Intelligence Strategy",
+   "summary": "A national AI strategy approved by the Cabinet of Ministers, followed by work on AI and ethics with UNESCO and an AI in higher education policy for 2025 to 2027.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Palestinian Cabinet of Ministers",
+   "themes": [
+    "strategy",
+    "ethics"
+   ],
+   "source": {
+    "publisher": "Wikipedia (Mona Demaidi, the strategy’s lead author)",
+    "url": "https://en.wikipedia.org/wiki/Mona_Demaidi",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Secondary source only so far: an official copy of the strategy is to be added.",
+   "also": []
+  },
+  {
+   "id": "ma-digital-2030",
+   "type": "policy",
+   "countries": [
+    "MA"
+   ],
+   "date": "2024-09",
+   "title": "Morocco Digital 2030",
+   "summary": "The national digital strategy, with an AI pillar. In 2025 the ministry announced Jazari Institutes for AI training and applied research, and plans for a General Directorate for Artificial Intelligence.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Ministry of Digital Transition and Administrative Reform",
+   "themes": [
+    "strategy",
+    "institutions"
+   ],
+   "source": {
+    "publisher": "CGEM",
+    "url": "https://cgem.ma/en/actualites/official-launch-of-the-national-strategy-morocco-digital-2030/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Morocco World News",
+     "url": "https://www.moroccoworldnews.com/2025/12/271574/morocco-accelerates-ai-strategy-with-new-regulations-jazari-institutes-and-sovereign-cloud-push/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ma-ai-bill",
+   "type": "policy",
+   "countries": [
+    "MA"
+   ],
+   "date": "2025",
+   "title": "Proposed law regulating the use of AI, and a National AI Agency",
+   "summary": "A proposal from a coalition of parties in Parliament would regulate AI and create a National Agency for Artificial Intelligence, with provisions on data protection, AI-generated content and copyright. Not enacted.",
+   "status": "proposed",
+   "force": "binding",
+   "body": "Parliament",
+   "themes": [
+    "binding-ai",
+    "institutions"
+   ],
+   "source": {
+    "publisher": "CASRAI",
+    "url": "https://casrai.org/guides/middle-east-africa-ai-governance-strategies-not-laws",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Digital Policy Alert",
+     "url": "https://digitalpolicyalert.org/blog/data-protection-in-africa-roundup",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ma-data",
+   "type": "policy",
+   "countries": [
+    "MA"
+   ],
+   "date": "2009",
+   "title": "Personal data protection law (Law No. 09-08)",
+   "summary": "One of the region’s longest-established data protection laws, overseen by the National Commission for the Control of Personal Data Protection (CNDP), which also covers the data side of AI.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "CNDP",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/morocco-summary",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "dz-strategy",
+   "type": "policy",
+   "countries": [
+    "DZ"
+   ],
+   "date": "2025",
+   "title": "National AI Strategy and National AI Council",
+   "summary": "A national AI strategy adopted as policy, with a National AI Council. It proposes widening the data protection authority’s role to enforcing AI rules. No AI-specific law.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Government of Algeria",
+   "themes": [
+    "strategy",
+    "institutions"
+   ],
+   "source": {
+    "publisher": "AI Policy Tracker",
+    "url": "https://aipolicytracker.org/ai-regulation-africa",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Center for News, Technology & Innovation",
+     "url": "https://cnti.org/reports/journalisms-new-frontier-an-analysis-of-global-ai-policy-proposals-and-their-impacts-on-journalism/middle-east-and-north-africa/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "dz-data",
+   "type": "policy",
+   "countries": [
+    "DZ"
+   ],
+   "date": "2025",
+   "title": "Data protection law amended",
+   "summary": "Amendments added duties to appoint a data protection officer and stricter timelines for reporting breaches, followed by a compliance package for processing personal data.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Government of Algeria",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "Digital Policy Alert",
+    "url": "https://digitalpolicyalert.org/blog/data-protection-in-africa-roundup",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "tn-strategy",
+   "type": "policy",
+   "countries": [
+    "TN"
+   ],
+   "date": "2025",
+   "title": "National AI Strategy",
+   "summary": "A national AI strategy adopted as policy. Tunisia’s data protection law applies to AI; there is no AI-specific law.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Government of Tunisia",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "AI Policy Tracker",
+    "url": "https://aipolicytracker.org/ai-regulation-africa",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "ly-policy",
+   "type": "policy",
+   "countries": [
+    "LY"
+   ],
+   "date": "2024",
+   "title": "National AI Policy",
+   "summary": "Libya’s national AI policy requires any processing of personal data to comply with a Personal Data Protection Law once one is enacted; there is none yet.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Government of Libya",
+   "themes": [
+    "strategy",
+    "data"
+   ],
+   "source": {
+    "publisher": "Center for News, Technology & Innovation",
+    "url": "https://cnti.org/reports/journalisms-new-frontier-an-analysis-of-global-ai-policy-proposals-and-their-impacts-on-journalism/middle-east-and-north-africa/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Year not confirmed in the source.",
+   "also": []
+  },
+  {
+   "id": "arab-ai-centre",
+   "type": "policy",
+   "countries": [
+    "IQ"
+   ],
+   "date": "2025-05",
+   "title": "Proposal for an Arab Centre for Artificial Intelligence in Baghdad",
+   "summary": "At the Arab League summit in Baghdad, Iraq proposed an Arab Centre for Artificial Intelligence, as a step towards a knowledge economy for Arab states.",
+   "status": "proposed",
+   "force": "institution",
+   "body": "Government of Iraq, at the League of Arab States",
+   "themes": [
+    "regional",
+    "institutions"
+   ],
+   "source": {
+    "publisher": "Wikipedia (2025 Arab League summit)",
+    "url": "https://en.wikipedia.org/wiki/2025_Arab_League_summit",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "case-lavender-gospel",
+   "type": "case",
+   "countries": [
+    "IL",
+    "PS"
+   ],
+   "date": "2024-04-03",
+   "title": "Reported use of AI systems (“Lavender”, “The Gospel”) in targeting in Gaza",
+   "summary": "An investigation by +972 Magazine and Local Call, shared with The Guardian and based on six Israeli intelligence officers’ accounts, reported that an AI system called Lavender was used to mark suspected militants as targets, with limited human review, and an error rate of about 10%.",
+   "response": "The Israel Defense Forces said they do not use an AI system that identifies operatives or predicts whether a person is a militant. They described Lavender as a database for cross-referencing intelligence sources, and said analysts must independently verify every target against international law and Israeli guidelines.",
+   "status": "reported",
+   "force": "incident",
+   "body": "Israel Defense Forces",
+   "themes": [
+    "military",
+    "safety"
+   ],
+   "source": {
+    "publisher": "+972 Magazine",
+    "url": "https://www.972mag.com/lavender-ai-israeli-army-gaza/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "The Guardian (the IDF’s full response)",
+     "url": "https://www.theguardian.com/world/2024/apr/03/israel-defence-forces-response-to-claims-about-use-of-lavender-ai-database-in-gaza",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "TIME",
+     "url": "https://time.com/7202584/gaza-ukraine-ai-warfare/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "Recorded as reported, with the official response: the accounts and the IDF’s statement disagree about how the systems were used. The tracker takes no side."
   }
  ],
  "compare": {
@@ -2097,6 +2641,376 @@
      "level": "draft",
      "text": "Recommended, not created",
      "ref": "tr-commission"
+    }
+   },
+   "IR": {
+    "strategy": {
+     "level": "yes",
+     "text": "National AI Document, 2024",
+     "ref": "ir-national-ai-document"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "yes",
+     "text": "National AI Organization",
+     "ref": "ir-national-ai-organization"
+    }
+   },
+   "IQ": {
+    "strategy": {
+     "level": "draft",
+     "text": "INSAIN, draft",
+     "ref": "iq-insain"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "yes",
+     "text": "National AI Center",
+     "ref": "iq-ai-centre"
+    }
+   },
+   "LB": {
+    "strategy": {
+     "level": "yes",
+     "text": "2025–2030",
+     "ref": "lb-strategy"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "partial",
+     "text": "Minister of state; ministry proposed",
+     "ref": "lb-ministry-law"
+    }
+   },
+   "PS": {
+    "strategy": {
+     "level": "yes",
+     "text": "Strategy, 2023",
+     "ref": "ps-strategy"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    }
+   },
+   "SY": {
+    "strategy": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "law": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "data": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    }
+   },
+   "YE": {
+    "strategy": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "law": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "data": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    }
+   },
+   "MA": {
+    "strategy": {
+     "level": "yes",
+     "text": "Morocco Digital 2030",
+     "ref": "ma-digital-2030"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "draft",
+     "text": "Bill in Parliament",
+     "ref": "ma-ai-bill"
+    },
+    "data": {
+     "level": "yes",
+     "text": "Law 09-08",
+     "ref": "ma-data"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "draft",
+     "text": "Agency proposed",
+     "ref": "ma-ai-bill"
+    }
+   },
+   "DZ": {
+    "strategy": {
+     "level": "yes",
+     "text": "Strategy, 2025",
+     "ref": "dz-strategy"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "yes",
+     "text": "Amended 2025",
+     "ref": "dz-data"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "yes",
+     "text": "National AI Council",
+     "ref": "dz-strategy"
+    }
+   },
+   "TN": {
+    "strategy": {
+     "level": "yes",
+     "text": "Strategy, 2025",
+     "ref": "tn-strategy"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "yes",
+     "text": "Applies to AI",
+     "ref": "tn-strategy"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    }
+   },
+   "LY": {
+    "strategy": {
+     "level": "yes",
+     "text": "National AI Policy",
+     "ref": "ly-policy"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "none",
+     "text": "No law yet",
+     "ref": "ly-policy"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
     }
    }
   }

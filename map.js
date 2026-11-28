@@ -116,23 +116,29 @@
     label: 'MENAT',
     regional: { code: 'GCC', name: 'Gulf Cooperation Council (shared)' },
     places: [
-      { code: 'TR', name: 'Türkiye', row: 0, col: 1 },
-      { code: 'IL', name: 'Israel', row: 1, col: 0 },
-      { code: 'JO', name: 'Jordan', row: 1, col: 1 },
-      { code: 'KW', name: 'Kuwait', row: 1, col: 3 },
-      { code: 'EG', name: 'Egypt', row: 2, col: 0 },
-      { code: 'SA', name: 'Saudi Arabia', row: 2, col: 2 },
-      { code: 'BH', name: 'Bahrain', row: 2, col: 3 },
-      { code: 'QA', name: 'Qatar', row: 2, col: 4 },
-      { code: 'AE', name: 'UAE', row: 3, col: 4 },
-      { code: 'OM', name: 'Oman', row: 3, col: 5 }
+      { code: 'TR', name: 'Türkiye', row: 0, col: 4 },
+      { code: 'MA', name: 'Morocco', row: 1, col: 0 },
+      { code: 'DZ', name: 'Algeria', row: 1, col: 1 },
+      { code: 'TN', name: 'Tunisia', row: 1, col: 2 },
+      { code: 'LB', name: 'Lebanon', row: 1, col: 4 },
+      { code: 'SY', name: 'Syria', row: 1, col: 5 },
+      { code: 'IQ', name: 'Iraq', row: 1, col: 6 },
+      { code: 'IR', name: 'Iran', row: 1, col: 7 },
+      { code: 'LY', name: 'Libya', row: 2, col: 2 },
+      { code: 'EG', name: 'Egypt', row: 2, col: 3 },
+      { code: 'IL', name: 'Israel', row: 2, col: 4 },
+      { code: 'JO', name: 'Jordan', row: 2, col: 5 },
+      { code: 'KW', name: 'Kuwait', row: 2, col: 6 },
+      { code: 'PS', name: 'Palestine', row: 3, col: 4 },
+      { code: 'SA', name: 'Saudi Arabia', row: 3, col: 5 },
+      { code: 'BH', name: 'Bahrain', row: 3, col: 6 },
+      { code: 'QA', name: 'Qatar', row: 3, col: 7 },
+      { code: 'YE', name: 'Yemen', row: 4, col: 5 },
+      { code: 'AE', name: 'UAE', row: 4, col: 7 },
+      { code: 'OM', name: 'Oman', row: 4, col: 8 }
     ],
-    cols: 6,
-    mobile: { places: [
-      { code: 'TR', name: 'Türkiye', row: 0, col: 1 }, { code: 'IL', name: 'Israel', row: 1, col: 0 }, { code: 'JO', name: 'Jordan', row: 1, col: 1 },
-      { code: 'KW', name: 'Kuwait', row: 1, col: 2 }, { code: 'EG', name: 'Egypt', row: 2, col: 0 }, { code: 'SA', name: 'Saudi Arabia', row: 2, col: 1 },
-      { code: 'BH', name: 'Bahrain', row: 2, col: 2 }, { code: 'QA', name: 'Qatar', row: 3, col: 2 }, { code: 'AE', name: 'UAE', row: 3, col: 1 },
-      { code: 'OM', name: 'Oman', row: 4, col: 2 } ], cols: 3 }
+    cols: 9,
+    mobile: { places: [{ code: 'MA', name: 'Morocco', row: 0, col: 0 }, { code: 'DZ', name: 'Algeria', row: 0, col: 1 }, { code: 'TN', name: 'Tunisia', row: 0, col: 2 }, { code: 'LY', name: 'Libya', row: 0, col: 3 }, { code: 'EG', name: 'Egypt', row: 1, col: 0 }, { code: 'TR', name: 'Türkiye', row: 1, col: 1 }, { code: 'LB', name: 'Lebanon', row: 1, col: 2 }, { code: 'SY', name: 'Syria', row: 1, col: 3 }, { code: 'IL', name: 'Israel', row: 2, col: 0 }, { code: 'PS', name: 'Palestine', row: 2, col: 1 }, { code: 'JO', name: 'Jordan', row: 2, col: 2 }, { code: 'IQ', name: 'Iraq', row: 2, col: 3 }, { code: 'IR', name: 'Iran', row: 3, col: 0 }, { code: 'KW', name: 'Kuwait', row: 3, col: 1 }, { code: 'SA', name: 'Saudi Arabia', row: 3, col: 2 }, { code: 'BH', name: 'Bahrain', row: 3, col: 3 }, { code: 'QA', name: 'Qatar', row: 4, col: 0 }, { code: 'AE', name: 'UAE', row: 4, col: 1 }, { code: 'OM', name: 'Oman', row: 4, col: 2 }, { code: 'YE', name: 'Yemen', row: 4, col: 3 }], cols: 4 }
   };
 
   var METRICS = [
