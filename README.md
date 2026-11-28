@@ -40,11 +40,12 @@ Filters: jurisdiction, status, topic, binding rules only, and search (in English
 | `.nojekyll` | Tells GitHub Pages to publish files as they are. |
 
 ## How often it is checked, and the honest label
-The tracker is checked **weekly**: `meta.update_every_days` in `data/tracker.json` is `7`. Use `30` for monthly or `91` for quarterly.
+The tracker is checked **monthly** for now: `meta.update_every_days` in `data/tracker.json` is `30`. Use `7` for weekly, `14` for every two
+weeks or `91` for quarterly. (The ASEAN tracker is checked weekly and the EU tracker every two weeks.)
 
 **After every check, change `meta.verified` to that day's date, even if nothing changed.** The page then says "Updated weekly. Last checked
-[date]; next check due by [date]". If a check is late (for weekly, more than 3 days past the due date), the page shows a notice at the top,
-by itself, worked out from the date on the reader's own device: "This tracker is overdue for its weekly check… some recent developments may
+[date]; next check due by [date]". If a check is late (for monthly, more than 15 days past the due date), the page shows a notice at the top,
+by itself, worked out from the date on the reader's own device: "This tracker is overdue for its monthly check… some recent developments may
 be missing." Nobody needs to remember to add it, and it disappears as soon as `meta.verified` is updated and the page rebuilt.
 
 ## Adding or correcting a record
@@ -64,6 +65,11 @@ Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`. Once 
 - Upgrade secondary sources to primary ones where official texts exist, starting with the UAE strategy, the BIS rule of 10 July 2026, and Qatar's National Center for AI decision.
 - Bahrain's draft AI law: one newsletter reported royal assent in August 2026; no official source confirms it. Check the Official Gazette.
 - Add the Gulf tracker to the AI Benar home page and cross-link it from the ASEAN and EU trackers.
+
+## Visit counting
+Visits are counted anonymously with GoatCounter (the same account as the other AI Benar sites, so the dashboard shows which site and page
+a visit came to, and from where), with no cookies and no personal data. Nothing is counted if the browser sends Do Not Track or Global
+Privacy Control.
 
 ## Licence
 
