@@ -1,0 +1,2126 @@
+{
+ "meta": {
+  "title": "Gulf and Middle East AI Governance and Safety Tracker",
+  "short": "Gulf and Middle East AI Tracker",
+  "version": "0.1",
+  "verified": "2026-11-27",
+  "repo": "https://github.com/suhaimizainalshah/Middle-East-AI-Governance-Tracker"
+ },
+ "countries": [
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "local": "الإمارات العربية المتحدة",
+   "lang": "ar",
+   "group": "GCC"
+  },
+  {
+   "code": "SA",
+   "name": "Saudi Arabia",
+   "local": "المملكة العربية السعودية",
+   "lang": "ar",
+   "group": "GCC"
+  },
+  {
+   "code": "QA",
+   "name": "Qatar",
+   "local": "قطر",
+   "lang": "ar",
+   "group": "GCC"
+  },
+  {
+   "code": "BH",
+   "name": "Bahrain",
+   "local": "البحرين",
+   "lang": "ar",
+   "group": "GCC"
+  },
+  {
+   "code": "KW",
+   "name": "Kuwait",
+   "local": "الكويت",
+   "lang": "ar",
+   "group": "GCC"
+  },
+  {
+   "code": "OM",
+   "name": "Oman",
+   "local": "عُمان",
+   "lang": "ar",
+   "group": "GCC"
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
+   "local": "مصر",
+   "lang": "ar",
+   "group": "Wider Middle East"
+  },
+  {
+   "code": "JO",
+   "name": "Jordan",
+   "local": "الأردن",
+   "lang": "ar",
+   "group": "Wider Middle East"
+  },
+  {
+   "code": "IL",
+   "name": "Israel",
+   "local": "ישראל",
+   "lang": "he",
+   "group": "Wider Middle East"
+  },
+  {
+   "code": "TR",
+   "name": "Türkiye",
+   "local": "Türkiye",
+   "lang": "tr",
+   "group": "Wider Middle East"
+  }
+ ],
+ "records": [
+  {
+   "id": "ae-strategy-2031",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2017-10",
+   "title": "UAE National Strategy for Artificial Intelligence 2031",
+   "summary": "The national AI strategy that frames federal AI policy. Later instruments, from the 2024 Charter to the 2026 federal authority, build on it rather than on a single AI statute.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "UAE Government",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Directors’ Institute",
+    "url": "https://www.directors-institute.com/post/ai-data-governance-the-emerging-regulation-landscape-in-the-uae",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Launch date from public record of the strategy; the linked source confirms the strategy’s role, not the date. Primary link to be added.",
+   "also": []
+  },
+  {
+   "id": "ae-difc-reg10",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2023-09-01",
+   "title": "DIFC Data Protection Regulation 10 on autonomous and semi-autonomous systems",
+   "summary": "The first AI-specific binding rules in the region, but only inside the Dubai International Financial Centre free zone. Deployers of systems that process personal data are accountable for them, must give clear notices, and for high-risk processing need certification and a named autonomous systems officer.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "DIFC Commissioner of Data Protection",
+   "themes": [
+    "data",
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "DIFC Commissioner of Data Protection",
+    "url": "https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection/regulation-10",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "AI Law Guide",
+     "url": "https://ailawguide.org/blog/uae-artificial-intelligence-regulations-explained-2026-guide-3840828626886645338",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "Sources differ on enforcement: one register says certification for high-risk processing is under way in 2026, another says full enforcement began in January 2026."
+  },
+  {
+   "id": "ae-pdpl",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2022-01",
+   "title": "Federal Personal Data Protection Law (Federal Decree-Law No. 45 of 2021)",
+   "summary": "The national data protection law, and the main binding rule that AI systems processing personal data meet outside the free zones.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "UAE Data Office",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "UAE Legislation",
+    "url": "https://uaelegislation.gov.ae/en/legislations/1972",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "ae-charter",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2024-07",
+   "title": "UAE Charter for the Development and Use of Artificial Intelligence",
+   "summary": "Twelve principles for developing and using AI. Not binding, but cited in public procurement and supplier due diligence.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "UAE Government",
+   "themes": [
+    "ethics"
+   ],
+   "source": {
+    "publisher": "Artificial Intelligence Regulations (register)",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/united-arab-emirates.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Sources give June or July 2024 for its release.",
+   "also": []
+  },
+  {
+   "id": "ae-rio",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2025-04-14",
+   "title": "Regulatory Intelligence Office and AI-assisted lawmaking",
+   "summary": "The Cabinet approved an office that uses AI to help draft and review federal legislation, intended to speed up lawmaking.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "UAE Cabinet",
+   "themes": [
+    "institutions",
+    "government-ai"
+   ],
+   "source": {
+    "publisher": "Oxford Business Gulf",
+    "url": "https://obgulf.com/insights/uae-ai-law-business-guide",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Artificial Intelligence Regulations (register)",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/united-arab-emirates.html",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ae-national-ai-system",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-01",
+   "title": "A National AI System joins the Cabinet as an advisory member",
+   "summary": "Announced in June 2025 and in place from January 2026: an AI system advises the Cabinet, the ministerial development council and the boards of federal bodies. It has no vote.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "UAE Cabinet",
+   "themes": [
+    "institutions",
+    "government-ai"
+   ],
+   "source": {
+    "publisher": "Valu",
+    "url": "https://valu.vc/uae-ai-regulation-2026/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Artificial Intelligence Regulations (register)",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/united-arab-emirates.html",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "ae-cbuae",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-02-11",
+   "title": "Central Bank of the UAE guidance note on responsible AI",
+   "summary": "Expectations for every licensed financial institution: board accountability, an inventory of AI models with risk ratings, yearly bias testing, and considering opt-outs for high-impact automated decisions. Formally guidance, treated by firms as a supervisory expectation.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "Central Bank of the UAE",
+   "themes": [
+    "finance"
+   ],
+   "source": {
+    "publisher": "CBUAE Rulebook",
+    "url": "https://rulebook.centralbank.ae/en/rulebook/guidance-note-consumer-protection-and-responsible-adoption-and-use-artificial-intelligence",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "ae-health-law",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-05-18",
+   "title": "Cabinet approves drafting a federal law on AI in health",
+   "summary": "The Cabinet approved drafting a law on smart health applications and AI in healthcare, covering development, licensing, accreditation and operation. No text has been published.",
+   "status": "drafting",
+   "force": "binding",
+   "body": "UAE Cabinet",
+   "themes": [
+    "health"
+   ],
+   "source": {
+    "publisher": "Dubai Media Office",
+    "url": "https://mediaoffice.ae/en/news/2026/may/18-05/mohammed-bin-rashid-chairs-uae-cabinet-meeting",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "ae-ai-data-authority",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-06-14",
+   "title": "Federal Artificial Intelligence and Data Authority approved",
+   "summary": "A single national body for AI, data and digital government, reporting to the Cabinet. It merges the AI Office, the UAE Data Office and the digital government arm of TDRA, and can propose legislation.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "UAE Cabinet",
+   "themes": [
+    "institutions"
+   ],
+   "source": {
+    "publisher": "UAE Cabinet",
+    "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "sa-ethics",
+   "type": "policy",
+   "countries": [
+    "SA"
+   ],
+   "date": "2023-09",
+   "title": "SDAIA AI Ethics Principles",
+   "summary": "A national framework sorting AI systems into four risk levels across their life cycle, with some uses, such as social scoring, ruled out. Not binding in form, but used as the benchmark in audits.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "SDAIA",
+   "themes": [
+    "ethics",
+    "risk"
+   ],
+   "source": {
+    "publisher": "SDAIA",
+    "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "sa-pdpl",
+   "type": "policy",
+   "countries": [
+    "SA"
+   ],
+   "date": "2024-09",
+   "title": "Personal Data Protection Law, applied to AI",
+   "summary": "The binding data layer for AI in the Kingdom. SDAIA has enforced it since September 2024, with complaints committees and rules on transfers abroad.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "SDAIA",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "SDAIA",
+    "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "sa-ai-hub-law",
+   "type": "policy",
+   "countries": [
+    "SA"
+   ],
+   "date": "2025-04-14",
+   "title": "Draft Global AI Hub Law",
+   "summary": "A draft law on sovereign hosting of other countries’ data and AI in Saudi data centres. Public consultation ran from 14 April to 14 May 2025; no final law has been issued.",
+   "status": "draft",
+   "force": "binding",
+   "body": "Communications, Space and Technology Commission",
+   "themes": [
+    "compute",
+    "data"
+   ],
+   "source": {
+    "publisher": "Clyde & Co",
+    "url": "https://www.clydeco.com/en/insights/2025/05/ksa-release-draft-global-ai-hub-law",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Artificial Intelligence Regulations (register)",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/saudi-arabia.html",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "sa-rai-policy",
+   "type": "policy",
+   "countries": [
+    "SA"
+   ],
+   "date": "2026-04-03",
+   "title": "Draft Responsible AI Policy",
+   "summary": "Would sort AI into critical, high, limited and minimal risk; ban release of critical-risk systems; release high-risk systems only after SDAIA approves their safety reports and tests; and require yearly third-party audits. Consultation closed on 7 June 2026; not adopted as of mid-November 2026.",
+   "status": "draft",
+   "force": "binding",
+   "body": "SDAIA",
+   "themes": [
+    "risk",
+    "binding-ai",
+    "safety"
+   ],
+   "source": {
+    "publisher": "Istitlaa (Arabic)",
+    "url": "https://istitlaa.ncc.gov.sa/ar/Transportation/NDMO/ResponsibleAIPolicy",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Al Tamimi",
+     "url": "https://www.tamimi.com/law_update_articles/ksas-new-ai-adoption-framework-what-you-need-to-know/",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "Artificial Intelligence Regulations (register)",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/saudi-arabia.html",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "sa-nca-cyber",
+   "type": "policy",
+   "countries": [
+    "SA"
+   ],
+   "date": "2026-07-05",
+   "title": "Draft AI Cybersecurity Guidelines",
+   "summary": "Guidelines on governance, defence, resilience and supplier risk for AI, including generative and agent systems. Consultation ran from 5 July to 5 August 2026; no final version yet.",
+   "status": "draft",
+   "force": "guidance",
+   "body": "National Cybersecurity Authority",
+   "themes": [
+    "security",
+    "safety"
+   ],
+   "source": {
+    "publisher": "National Cybersecurity Authority",
+    "url": "https://nca.gov.sa/en/news/ai-cybersecurity-guidelines/",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "sa-rmf",
+   "type": "policy",
+   "countries": [
+    "SA"
+   ],
+   "date": "2026-07-14",
+   "title": "National AI Risk Management Framework",
+   "summary": "A common method for public and private bodies to identify, assess, treat and monitor AI risk, with a likelihood-and-impact matrix and seven risk categories. Guidance, not binding.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "SDAIA",
+   "themes": [
+    "risk",
+    "safety"
+   ],
+   "source": {
+    "publisher": "Saudi Press Agency",
+    "url": "https://www.spa.gov.sa/en/w2633781",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Gowling WLG",
+     "url": "https://gowlingwlg.com/en/insights-resources/articles/2026/what-saudi-arabias-ai-risk-management-framework-means-for-organisations",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "qa-strategy",
+   "type": "policy",
+   "countries": [
+    "QA"
+   ],
+   "date": "2019",
+   "title": "Qatar National Artificial Intelligence Strategy",
+   "summary": "The main policy document for AI, built on six pillars and tied to Qatar National Vision 2030. An inter-agency AI Committee at MCIT, created by Cabinet Decision No. 10 of 2021, coordinated it.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "MCIT",
+   "themes": [
+    "strategy",
+    "institutions"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/qatar-summary",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "qa-ncsa",
+   "type": "policy",
+   "countries": [
+    "QA"
+   ],
+   "date": "2024-02",
+   "title": "Guidelines for Secure Adoption and Usage of AI",
+   "summary": "Practical security guidance for any organisation adopting AI, from the national cyber security agency.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "National Cyber Security Agency",
+   "themes": [
+    "security"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/qatar-summary",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "qa-qcb",
+   "type": "policy",
+   "countries": [
+    "QA"
+   ],
+   "date": "2024-09-04",
+   "title": "Qatar Central Bank Artificial Intelligence Guideline",
+   "summary": "Binding for banks and other licensed firms: an AI strategy, risk classification of every system, a register of AI systems, disclosures to customers, and prior central bank approval for high-risk uses.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Qatar Central Bank",
+   "themes": [
+    "finance",
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "Qatar News Agency",
+    "url": "https://www.qna.org.qa/en/News-Area/News/2024-09/04/0048-qatar-central-bank-issues-artificial-intelligence-guideline",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Pinsent Masons",
+     "url": "https://pinsentmasons.com/out-law/news/qatar-central-bank-guidelines-ethical--ai-financial-sector",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "qa-ethics",
+   "type": "policy",
+   "countries": [
+    "QA"
+   ],
+   "date": "2025",
+   "title": "Principles and Guidelines for Ethical Development and Deployment of AI",
+   "summary": "An ethics framework for developers and for public and private bodies using AI.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "MCIT",
+   "themes": [
+    "ethics"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/qatar-summary",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "qa-govai",
+   "type": "policy",
+   "countries": [
+    "QA"
+   ],
+   "date": "2025-12-30",
+   "title": "GovAI national programme",
+   "summary": "A national programme with four objectives to put the AI strategy into practice across government, reported by the state news agency.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Qatar Government",
+   "themes": [
+    "government-ai",
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Qatar News Agency",
+    "url": "https://qna.org.qa/en/News-Area/News/2025-12/30/qatar-views-ai-as-strategic-necessity-for-future-of-economy-institutions-society",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "Date is that of the news report; the programme’s own launch date is not given.",
+   "also": []
+  },
+  {
+   "id": "qa-national-center",
+   "type": "policy",
+   "countries": [
+    "QA"
+   ],
+   "date": "2026",
+   "title": "National Center for Artificial Intelligence (Cabinet Decision No. 34 of 2026)",
+   "summary": "A new centre inside MCIT holding strategy, regulation and implementation for AI in one place.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "MCIT",
+   "themes": [
+    "institutions"
+   ],
+   "source": {
+    "publisher": "Middle East AI News",
+    "url": "https://www.middleeastainews.com/p/qatar-national-center-for-ai",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Month of the decision not confirmed; secondary source only so far.",
+   "also": []
+  },
+  {
+   "id": "bh-pdpl",
+   "type": "policy",
+   "countries": [
+    "BH"
+   ],
+   "date": "2019-08-01",
+   "title": "Personal Data Protection Law (Law No. 30 of 2018)",
+   "summary": "Lets a person ask that decisions about their work, finances, creditworthiness or conduct are not made by automated processing alone.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Personal Data Protection Authority",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "AskAjay comparison guide",
+    "url": "https://askajay.ai/thinking/global-ai-regulation-comparison-guide",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "bh-ai-law",
+   "type": "policy",
+   "countries": [
+    "BH"
+   ],
+   "date": "2024-04-28",
+   "title": "Draft AI Regulation Law (38 articles)",
+   "summary": "A members’ proposal approved unanimously by the Shura Council. It would create an AI unit with inspectors, and set fines and prison terms for misuse, including deepfakes of official statements and AI used to invade privacy or discriminate. It went to the elected chamber, where it has met resistance.",
+   "status": "proposed",
+   "force": "binding",
+   "body": "Shura Council and Council of Representatives",
+   "themes": [
+    "binding-ai",
+    "deepfakes"
+   ],
+   "source": {
+    "publisher": "News of Bahrain",
+    "url": "https://www.newsofbahrain.com/bahrain/98717.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Zawya",
+     "url": "https://www.zawya.com/en/world/middle-east/new-law-to-regulate-use-of-ai-approved-in-bahrain-djpvmm4r",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "Modulos",
+     "url": "https://www.modulos.ai/middle-east-ai-regulations/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "Contested status: one newsletter reported royal assent in August 2026, but no official source confirms it, and two guides published later still describe the law as not enacted. Recorded as pending until the Official Gazette shows otherwise."
+  },
+  {
+   "id": "bh-ai-policy",
+   "type": "policy",
+   "countries": [
+    "BH"
+   ],
+   "date": "2025-05",
+   "title": "General Policy for the Use of Artificial Intelligence",
+   "summary": "A national AI policy from the Information and eGovernment Authority, built on four pillars and adopting the GCC’s AI ethics manual. It binds government bodies only and confirms that AI use is subject to existing laws.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Information and eGovernment Authority",
+   "themes": [
+    "strategy",
+    "ethics",
+    "government-ai"
+   ],
+   "source": {
+    "publisher": "Middle East AI News",
+    "url": "https://www.middleeastainews.com/p/bahrain-launches-national-ai-policy",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "AskAjay comparison guide",
+     "url": "https://askajay.ai/thinking/global-ai-regulation-comparison-guide",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "bh-deepfake-bill",
+   "type": "policy",
+   "countries": [
+    "BH"
+   ],
+   "date": "2025-11-09",
+   "title": "Proposal to criminalise AI deepfakes that defame",
+   "summary": "Shura members proposed prison and fines of BD3,000 to BD10,000 for using AI to fake images or audio that defame people or harm families, adding to the existing cybercrime law.",
+   "status": "proposed",
+   "force": "binding",
+   "body": "Shura Council",
+   "themes": [
+    "deepfakes"
+   ],
+   "source": {
+    "publisher": "News of Bahrain",
+    "url": "https://www.newsofbahrain.com/bahrain/121617.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "gcc-ethics-manual",
+   "type": "policy",
+   "countries": [
+    "BH",
+    "AE",
+    "SA",
+    "QA",
+    "KW",
+    "OM"
+   ],
+   "date": "2024",
+   "title": "GCC Guiding Manual on the Ethics of AI Use",
+   "summary": "A shared ethics manual drafted by Bahrain and endorsed across the Gulf Cooperation Council, through its ministerial committee for e-government.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "GCC Ministerial Committee for eGovernment",
+   "themes": [
+    "ethics",
+    "regional"
+   ],
+   "source": {
+    "publisher": "Center for News, Technology & Innovation",
+    "url": "https://cnti.org/reports/journalisms-new-frontier-an-analysis-of-global-ai-policy-proposals-and-their-impacts-on-journalism/middle-east-and-north-africa/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "Year of endorsement not confirmed in the source.",
+   "also": []
+  },
+  {
+   "id": "kw-strategy",
+   "type": "policy",
+   "countries": [
+    "KW"
+   ],
+   "date": "2024",
+   "title": "Draft National AI Strategy 2025–2028",
+   "summary": "A draft strategy from CITRA with initiatives on AI literacy and accessible learning resources. Still described as a draft in November 2025.",
+   "status": "draft",
+   "force": "policy",
+   "body": "CITRA",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Library of Congress (In Custodia Legis)",
+    "url": "https://blogs.loc.gov/law/2024/12/falqs-ai-regulations-in-the-gulf-cooperation-council-member-states-part-two/",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "AskAjay comparison guide",
+     "url": "https://askajay.ai/thinking/global-ai-regulation-comparison-guide",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "kw-data",
+   "type": "policy",
+   "countries": [
+    "KW"
+   ],
+   "date": "2024",
+   "title": "CITRA data privacy regulation (Decision No. 26 of 2024)",
+   "summary": "Kuwait has no general data protection law. This regulation covers licensed telecoms and ICT providers only.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "CITRA",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "AskAjay comparison guide",
+    "url": "https://askajay.ai/thinking/global-ai-regulation-comparison-guide",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "om-programme",
+   "type": "policy",
+   "countries": [
+    "OM"
+   ],
+   "date": "2024",
+   "title": "National Programme for AI and Advanced Digital Technologies (2024–2026)",
+   "summary": "The government programme supporting AI adoption and putting the national AI policy into practice.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "MTCIT",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Modulos",
+    "url": "https://www.modulos.ai/middle-east-ai-regulations/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "om-ai-policy",
+   "type": "policy",
+   "countries": [
+    "OM"
+   ],
+   "date": "2025-04-09",
+   "title": "Public Policy for the Safe and Ethical Use of AI Systems",
+   "summary": "Oman’s national AI policy, mandatory within its scope. Among other things it asks developers to label AI-generated content or explain it, to prevent misuse.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "MTCIT",
+   "themes": [
+    "ethics",
+    "deepfakes",
+    "safety"
+   ],
+   "source": {
+    "publisher": "Modulos",
+    "url": "https://www.modulos.ai/middle-east-ai-regulations/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Center for News, Technology & Innovation",
+     "url": "https://cnti.org/reports/journalisms-new-frontier-an-analysis-of-global-ai-policy-proposals-and-their-impacts-on-journalism/middle-east-and-north-africa/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "om-special-zone",
+   "type": "compute",
+   "countries": [
+    "OM"
+   ],
+   "date": "2026-04-30",
+   "title": "AI Special Zone in Muscat (Royal Decree 50/2026)",
+   "summary": "A special zone where AI projects get the incentives, exemptions and facilities of Oman’s free zones, aimed at data centres and AI investment.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "the Sultan of Oman, by royal decree",
+   "themes": [
+    "compute",
+    "investment"
+   ],
+   "source": {
+    "publisher": "Keypoint",
+    "url": "https://keypoint.com/en/aiflash-04-2605/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "om-pdpl-2026",
+   "type": "policy",
+   "countries": [
+    "OM"
+   ],
+   "date": "2026-09-07",
+   "title": "Data protection law amended (Royal Decree 68/2026)",
+   "summary": "Adds a right to object to automated decisions and to ask for human review, in force from 7 September 2026.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "the Sultan of Oman, by royal decree",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "AskAjay comparison guide",
+    "url": "https://askajay.ai/thinking/global-ai-regulation-comparison-guide",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Modulos",
+     "url": "https://www.modulos.ai/middle-east-ai-regulations/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eg-pdpl",
+   "type": "policy",
+   "countries": [
+    "EG"
+   ],
+   "date": "2025-11",
+   "title": "Personal Data Protection Law (Law No. 151 of 2020) and its executive regulations",
+   "summary": "The executive regulations arrived in November 2025 with a one-year grace period, so full enforcement starts in November 2026.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Personal Data Protection Centre",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "Modulos",
+    "url": "https://www.modulos.ai/middle-east-ai-regulations/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "eg-charter",
+   "type": "policy",
+   "countries": [
+    "EG"
+   ],
+   "date": "2023",
+   "title": "Egyptian Charter for Responsible AI",
+   "summary": "Principles for responsible AI adapted to Egypt, with practical guidance for public and private bodies. Not binding.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "National Council for AI",
+   "themes": [
+    "ethics"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/RAI-EG-NA-SUMMARY-2026",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "eg-strategy-2",
+   "type": "policy",
+   "countries": [
+    "EG"
+   ],
+   "date": "2025-01",
+   "title": "National AI Strategy, second edition (2025–2030)",
+   "summary": "Six pillars: governance, data, infrastructure, technology, talent and the wider ecosystem. Its governance pillar commits to an AI law and a centre for responsible AI.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "MCIT and National Council for AI",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "AI Policy Tracker",
+    "url": "https://aipolicytracker.org/jurisdictions/egypt",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Legal 500",
+     "url": "https://www.legal500.com/guides/chapter/egypt-artificial-intelligence/?export-pdf=",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eg-ncai",
+   "type": "policy",
+   "countries": [
+    "EG"
+   ],
+   "date": "2026-01",
+   "title": "National Council for AI’s remit widened to quantum and emerging technologies",
+   "summary": "The council that steers the strategy now also covers quantum computing and other emerging technologies.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "National Council for AI",
+   "themes": [
+    "institutions"
+   ],
+   "source": {
+    "publisher": "AI Policy Tracker",
+    "url": "https://aipolicytracker.org/jurisdictions/egypt",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "eg-governance-framework",
+   "type": "policy",
+   "countries": [
+    "EG"
+   ],
+   "date": "2026-03",
+   "title": "National AI Governance Framework and guidelines",
+   "summary": "A guide to risk-based governance and national guidelines for trustworthy AI, adopted by the National Council. It foresees a possible AI act in a later phase.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "MCIT and National Council for AI",
+   "themes": [
+    "risk",
+    "ethics"
+   ],
+   "source": {
+    "publisher": "Walturn",
+    "url": "https://www.walturn.com/insights/the-next-ai-winners-may-not-be-the-loudest-jordan-and-egypt-are-building-the-institutional-playbook-everyone-else-will-need",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Africa Data Protection",
+     "url": "https://www.africadataprotection.org/governance-of-artificial-intelligence-in-egypt-may-2026-1.pdf",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "eg-ai-law",
+   "type": "policy",
+   "countries": [
+    "EG"
+   ],
+   "date": "2024",
+   "title": "Draft AI law",
+   "summary": "Planned legislation to give AI legal definitions, classify systems, and set compliance duties and penalties. Still a draft, with no date for parliament.",
+   "status": "drafting",
+   "force": "binding",
+   "body": "MCIT and National Council for AI",
+   "themes": [
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "Regulations.ai",
+    "url": "https://regulations.ai/regulations/RAI-EG-NA-EDAIXXX-2024",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Modulos",
+     "url": "https://www.modulos.ai/middle-east-ai-regulations/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "jo-ethics",
+   "type": "policy",
+   "countries": [
+    "JO"
+   ],
+   "date": "2022-08",
+   "title": "National Charter (Code) of Ethics for AI",
+   "summary": "Principles for ethical AI rooted in the country’s social values, approved by the government. It also called for a national strategy and regulation.",
+   "status": "in_force",
+   "force": "guidance",
+   "body": "MoDEE",
+   "themes": [
+    "ethics"
+   ],
+   "source": {
+    "publisher": "IAPP",
+    "url": "https://iapp.org/news/a/jordan-creates-national-ethics-charter-for-ai",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "MoDEE (Arabic brochure)",
+     "url": "https://modee.gov.jo/ebv4.0/root_storage/ar/eb_homepage/jaies-brochure-3.pdf",
+     "tier": "primary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "jo-strategy",
+   "type": "policy",
+   "countries": [
+    "JO"
+   ],
+   "date": "2022-10-30",
+   "title": "AI Strategy and Implementation Plan 2023–2027",
+   "summary": "A five-year plan of 68 projects, with targets such as AI in 25 public projects and training 15,000 government staff by 2027.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "MoDEE",
+   "themes": [
+    "strategy",
+    "government-ai"
+   ],
+   "source": {
+    "publisher": "MoDEE",
+    "url": "https://www.modee.gov.jo/ebv4.0/root_storage/en/eb_list_page/40435648.pdf",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "DataGuidance",
+     "url": "https://www.dataguidance.com/news/jordan-ministry-announces-draft-ai-strategy-and",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "jo-pdpl",
+   "type": "policy",
+   "countries": [
+    "JO"
+   ],
+   "date": "2024-03",
+   "title": "Personal Data Protection Law (Law No. 24 of 2023)",
+   "summary": "Jordan’s first comprehensive data protection law, including a right to object to profiling. In effect from March 2024 with a 12-month grace period.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "MoDEE",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "US International Trade Administration",
+    "url": "https://www.trade.gov/country-commercial-guides/jordan-digital-economy",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Digital Watch",
+     "url": "https://dig.watch/?p=684",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "il-policy",
+   "type": "policy",
+   "countries": [
+    "IL"
+   ],
+   "date": "2023-12",
+   "title": "National Policy on AI Regulation and Ethics",
+   "summary": "A deliberate choice against one AI law: each sector’s regulator writes its own rules under shared principles of responsible innovation.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Ministry of Innovation, Science and Technology",
+   "themes": [
+    "strategy",
+    "ethics"
+   ],
+   "source": {
+    "publisher": "gov.il (English summary)",
+    "url": "https://www.gov.il/BlobFolder/policy/ai_2023/en/Israels%20AI%20Policy%202023.pdf",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "il-ppa-guidance",
+   "type": "policy",
+   "countries": [
+    "IL"
+   ],
+   "date": "2025-04-28",
+   "title": "Draft guidance on AI under the Privacy Protection Law",
+   "summary": "Covers the legal basis for processing, impact assessments and data scraping. Still a draft in November 2026.",
+   "status": "draft",
+   "force": "guidance",
+   "body": "Privacy Protection Authority",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "Artificial Intelligence Regulations (register)",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/israel.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "il-amendment-13",
+   "type": "policy",
+   "countries": [
+    "IL"
+   ],
+   "date": "2025-08-14",
+   "title": "Privacy Protection Law, Amendment 13",
+   "summary": "Modernises privacy enforcement; the binding rule most AI systems meet first.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Privacy Protection Authority",
+   "themes": [
+    "data"
+   ],
+   "source": {
+    "publisher": "Artificial Intelligence Regulations (register)",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/israel.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Chambers",
+     "url": "https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2026/israel",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "il-programme",
+   "type": "compute",
+   "countries": [
+    "IL"
+   ],
+   "date": "2026-06-16",
+   "title": "Multi-year national AI programme",
+   "summary": "Approved by the government and run by a National AI Directorate in the Prime Minister’s Office, set up in September 2025: sovereign computing, a national AI institute and AI literacy. It creates no legal duties.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Prime Minister’s Office",
+   "themes": [
+    "compute",
+    "strategy",
+    "institutions"
+   ],
+   "source": {
+    "publisher": "Artificial Intelligence Regulations (register)",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/israel.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Legal 500",
+     "url": "https://www.legal500.com/guides/wp-content/uploads/sites/1/2026/08/Israel-AI.pdf",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "tr-bill",
+   "type": "policy",
+   "countries": [
+    "TR"
+   ],
+   "date": "2024-06-24",
+   "title": "Draft AI framework bill (2/2234)",
+   "summary": "An opposition member’s bill loosely modelled on the EU’s risk-based approach. In committee since June 2024.",
+   "status": "proposed",
+   "force": "binding",
+   "body": "Grand National Assembly",
+   "themes": [
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "Grand National Assembly (Turkish)",
+    "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/e21539a0-888a-4500-81be-01904a918c53",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "tr-cyber",
+   "type": "policy",
+   "countries": [
+    "TR"
+   ],
+   "date": "2025-03-19",
+   "title": "Cybersecurity Law (Law No. 7545)",
+   "summary": "In force since March 2025, with duties that reach AI systems in critical infrastructure.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Cybersecurity Directorate",
+   "themes": [
+    "security"
+   ],
+   "source": {
+    "publisher": "Official Gazette (Turkish)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2025/03/20250319-1.htm",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "tr-commission",
+   "type": "policy",
+   "countries": [
+    "TR"
+   ],
+   "date": "2026-03",
+   "title": "Parliamentary AI research commission report",
+   "summary": "Recommended a framework law and a national AI authority, either new or the Cybersecurity Directorate. No government bill has followed.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Grand National Assembly",
+   "themes": [
+    "institutions",
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "Artificial Intelligence Regulations (register)",
+    "url": "https://artificialintelligenceregulations.com/jurisdictions/turkey.html",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "tr-action-plan",
+   "type": "policy",
+   "countries": [
+    "TR"
+   ],
+   "date": "2026-08-18",
+   "title": "Türkiye AI Action Plan 2026–2030 (Presidential Circular 2026/9)",
+   "summary": "Replaces the 2021–2025 strategy and puts the Ministry of Industry and Technology in charge of coordination. It directs public bodies only and creates no duties for companies.",
+   "status": "in_force",
+   "force": "policy",
+   "body": "Presidency",
+   "themes": [
+    "strategy"
+   ],
+   "source": {
+    "publisher": "Official Gazette (Turkish, PDF)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260818-8.pdf",
+    "tier": "primary",
+    "title": ""
+   },
+   "note": "",
+   "also": []
+  },
+  {
+   "id": "sa-humain-nvidia",
+   "type": "compute",
+   "countries": [
+    "SA"
+   ],
+   "date": "2025-05-13",
+   "title": "HUMAIN and Nvidia announce Saudi AI factories",
+   "summary": "HUMAIN, backed by the Public Investment Fund, announced a first phase of 18,000 Nvidia GB300 chips and up to 500 MW of capacity over five years.",
+   "status": "announced",
+   "force": "commercial",
+   "body": "HUMAIN and Nvidia",
+   "themes": [
+    "compute",
+    "chips"
+   ],
+   "source": {
+    "publisher": "Vision2030.ai",
+    "url": "https://vision2030.ai/geopolitics/us-chip-export-controls-saudi-uae-divergence/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "note": "In July 2026 HUMAIN declined to say how many chips had been delivered.",
+   "also": []
+  },
+  {
+   "id": "ae-stargate",
+   "type": "compute",
+   "countries": [
+    "AE"
+   ],
+   "date": "2025-05-22",
+   "title": "Stargate UAE: a 1 GW AI computing cluster in Abu Dhabi",
+   "summary": "Built by G42’s Khazna with OpenAI, Oracle, Nvidia, Cisco and SoftBank, inside a planned 5 GW UAE–US AI campus. The first 200 MW was targeted for 2026; running service was not confirmed as of mid-October 2026.",
+   "status": "announced",
+   "force": "commercial",
+   "body": "G42, OpenAI, Oracle and partners",
+   "themes": [
+    "compute",
+    "data-centres"
+   ],
+   "source": {
+    "publisher": "The Gulf Tape",
+    "url": "https://thegulftape.com/articles/stargate-uae",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Safeguard",
+     "url": "https://safeguard.sh/resources/blog/gulf-ai-data-centres-2026-uae-saudi-arabia-qatar-compared",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "us-gulf-chip-licences",
+   "type": "compute",
+   "countries": [
+    "AE",
+    "SA"
+   ],
+   "date": "2025-11-19",
+   "title": "US authorises Nvidia chip exports to G42 and HUMAIN",
+   "summary": "Each company may buy the equivalent of up to 35,000 Nvidia Blackwell GB300 chips, on security and reporting conditions monitored by BIS. No licence numbers, full conditions or delivery schedules have been published.",
+   "status": "in_force",
+   "force": "licence",
+   "body": "US Department of Commerce (BIS)",
+   "themes": [
+    "compute",
+    "chips",
+    "export-controls"
+   ],
+   "source": {
+    "publisher": "US Department of Commerce (statement, reprinted)",
+    "url": "https://www.globalsecurity.org/military/library/news/2025/11/mil-251119-commerce01.htm",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "The National",
+     "url": "https://www.thenationalnews.com/future/technology/2025/11/20/uae-ai-nvidia-chips-us/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "us-uae-a5",
+   "type": "compute",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-07-10",
+   "title": "UAE moved into US export Country Group A:5",
+   "summary": "A BIS rule lets the UAE government and named companies, including G42 and Core42, receive advanced AI chips and servers without a licence. Saudi Arabia still works under its licence.",
+   "status": "in_force",
+   "force": "licence",
+   "body": "US Department of Commerce (BIS)",
+   "themes": [
+    "compute",
+    "chips",
+    "export-controls"
+   ],
+   "source": {
+    "publisher": "Safeguard",
+    "url": "https://safeguard.sh/resources/blog/uae-ai-strategy-chip-export-licences-g42-stargate-timeline",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "TechTimes",
+     "url": "https://www.techtimes.com/articles/320682/20260716/uae-gets-license-free-nvidia-ai-chips-congress-probes-trump-crypto-conflict.htm",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "VLSI",
+     "url": "https://www.vlsi.kr/en/stargate-uae-datacenter-en/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "One source says the approval for G42 and Core42 expires on 6 April 2027 unless renewed. Primary BIS link to be added."
+  },
+  {
+   "id": "case-aws-strikes",
+   "type": "case",
+   "countries": [
+    "AE",
+    "BH"
+   ],
+   "date": "2026-03-01",
+   "title": "Drone strikes damage AWS data centres in the UAE and Bahrain",
+   "summary": "In the opening days of the 2026 Iran war, two AWS facilities in the UAE were struck directly and a drone strike near a Bahrain facility damaged it, knocking cloud services offline, including for banks and universities. Iranian state media said the Bahrain site was targeted deliberately. It was the first time military action had disrupted a major US tech company’s data centre.",
+   "response": "AWS told customers to back up data and move workloads to other regions. In September 2026 it said it could not restore resources held only in its Bahrain region or in one UAE zone. The UAE was reported to be considering dispersing its AI data-centre plans and building some sites underground.",
+   "status": "reported",
+   "force": "incident",
+   "body": "AWS; UAE and Bahrain",
+   "themes": [
+    "compute",
+    "data-centres",
+    "resilience"
+   ],
+   "source": {
+    "publisher": "Reuters (via Investing.com)",
+    "url": "https://www.investing.com/news/stock-market-news/amazons-aws-reports-power-connectivity-issues-in-bahrain-uae-amid-iran-strikes-4533744",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "CNBC",
+     "url": "https://www.cnbc.com/2026/03/02/amazon-says-drone-strikes-damaged-3-facilities-in-uae-and-bahrain.html",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "CNBC, September",
+     "url": "https://www.cnbc.com/2026/09/15/aws-cant-restore-service-to-bahrain-uae-6-months-after-iran-strikes.html",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "DatacenterDynamics",
+     "url": "https://www.datacenterdynamics.com/en/news/aws-unable-to-restore-access-to-data-centers-hit-by-iran-strikes/",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "University World News",
+     "url": "https://www.universityworldnews.com/post.php?story=20260402063745606",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "Amazon later told DatacenterDynamics that reports it would not reopen the sites contradicted its status updates; it says it is replacing the infrastructure."
+  },
+  {
+   "id": "case-uae-ai-fakes",
+   "type": "case",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-03-14",
+   "title": "Ten arrested over AI-fabricated videos of attacks on the UAE",
+   "summary": "During the regional conflict, social media accounts shared real interception footage alongside AI-generated clips falsely showing explosions, strikes on landmarks and fires.",
+   "response": "The Attorney-General ordered the arrest of ten people of various nationalities and referred them to an expedited trial for spreading misinformation that threatened public security. Dubai Police and the UAE Cybersecurity Council warned the public not to share unverified or manipulated videos.",
+   "status": "reported",
+   "force": "incident",
+   "body": "UAE Public Prosecution",
+   "themes": [
+    "deepfakes",
+    "misinformation"
+   ],
+   "source": {
+    "publisher": "Emirates 24|7 (WAM)",
+    "url": "https://www.emirates247.com/uae/uae-attorney-general-orders-arrest-of-10-for-publishing-misleading-ai-videos-on-social-media/216",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/uae/crime/uae-arrests-10-for-posting-interception-videos-and-fake-ai-clips-targeting-national-security-1.500474029",
+     "tier": "secondary",
+     "title": ""
+    },
+    {
+     "publisher": "Expat Media",
+     "url": "https://www.expatmedia.net/10-arrested-uae-sharing-sensitive-incident-videos/2026/03/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "The arrests were under misinformation and public-security law; there is no standalone deepfake law in the UAE. Outcome of the trial not yet tracked."
+  },
+  {
+   "id": "case-il-ramat-gan",
+   "type": "case",
+   "countries": [
+    "IL"
+   ],
+   "date": "2026-03-22",
+   "title": "Municipality relied on AI-generated filings with invented case law",
+   "summary": "In a special-education case, Ramat Gan Municipality submitted material produced with AI that cited case law that does not exist and an Education Ministry circular that was never issued.",
+   "response": "The Supreme Court (Cohen v. Ramat Gan Municipality) ordered the municipality to pay exceptional costs of 30,000 shekels and called its use of AI reckless.",
+   "status": "decided",
+   "force": "incident",
+   "body": "Supreme Court of Israel",
+   "themes": [
+    "legal-practice",
+    "government-ai"
+   ],
+   "source": {
+    "publisher": "Pearl Cohen",
+    "url": "https://www.pearlcohen.com/israeli-supreme-court-punishes-municipalitys-reckless-use-of-ai/",
+    "tier": "secondary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Artificial Intelligence Regulations (register)",
+     "url": "https://artificialintelligenceregulations.com/jurisdictions/israel.html",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "compare": {
+  "rows": [
+   [
+    "strategy",
+    "National AI strategy or plan"
+   ],
+   [
+    "ethics",
+    "AI ethics principles"
+   ],
+   [
+    "binding",
+    "Binding AI-specific rules"
+   ],
+   [
+    "law",
+    "Comprehensive AI law"
+   ],
+   [
+    "data",
+    "Personal data protection law"
+   ],
+   [
+    "finance",
+    "Financial-sector AI rules"
+   ],
+   [
+    "body",
+    "Dedicated AI body"
+   ]
+  ],
+  "cells": {
+   "AE": {
+    "strategy": {
+     "level": "yes",
+     "text": "AI Strategy 2031",
+     "ref": "ae-strategy-2031"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "Charter, 2024",
+     "ref": "ae-charter"
+    },
+    "binding": {
+     "level": "partial",
+     "text": "DIFC free zone only",
+     "ref": "ae-difc-reg10"
+    },
+    "law": {
+     "level": "draft",
+     "text": "No; health AI law being drafted",
+     "ref": "ae-health-law"
+    },
+    "data": {
+     "level": "yes",
+     "text": "Decree-Law 45/2021",
+     "ref": "ae-pdpl"
+    },
+    "finance": {
+     "level": "partial",
+     "text": "Central bank guidance, 2026",
+     "ref": "ae-cbuae"
+    },
+    "body": {
+     "level": "yes",
+     "text": "AI and Data Authority, 2026",
+     "ref": "ae-ai-data-authority"
+    }
+   },
+   "SA": {
+    "strategy": {
+     "level": "yes",
+     "text": "NSDAI",
+     "ref": ""
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "SDAIA principles, 2023",
+     "ref": "sa-ethics"
+    },
+    "binding": {
+     "level": "draft",
+     "text": "Responsible AI Policy, draft",
+     "ref": "sa-rai-policy"
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "yes",
+     "text": "PDPL, enforced 2024",
+     "ref": "sa-pdpl"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "yes",
+     "text": "SDAIA",
+     "ref": "sa-ethics"
+    }
+   },
+   "QA": {
+    "strategy": {
+     "level": "yes",
+     "text": "Strategy, 2019",
+     "ref": "qa-strategy"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "MCIT principles, 2025",
+     "ref": "qa-ethics"
+    },
+    "binding": {
+     "level": "partial",
+     "text": "Finance only",
+     "ref": "qa-qcb"
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "yes",
+     "text": "Law 13 of 2016",
+     "ref": ""
+    },
+    "finance": {
+     "level": "yes",
+     "text": "Central bank guideline, 2024",
+     "ref": "qa-qcb"
+    },
+    "body": {
+     "level": "yes",
+     "text": "National Center for AI, 2026",
+     "ref": "qa-national-center"
+    }
+   },
+   "BH": {
+    "strategy": {
+     "level": "partial",
+     "text": "AI policy, government only",
+     "ref": "bh-ai-policy"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "GCC manual adopted",
+     "ref": "gcc-ethics-manual"
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "draft",
+     "text": "38-article bill in parliament",
+     "ref": "bh-ai-law"
+    },
+    "data": {
+     "level": "yes",
+     "text": "Law 30 of 2018",
+     "ref": "bh-pdpl"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "draft",
+     "text": "AI unit proposed in bill",
+     "ref": "bh-ai-law"
+    }
+   },
+   "KW": {
+    "strategy": {
+     "level": "draft",
+     "text": "Draft 2025–2028",
+     "ref": "kw-strategy"
+    },
+    "ethics": {
+     "level": "partial",
+     "text": "GCC manual",
+     "ref": "gcc-ethics-manual"
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "partial",
+     "text": "Telecoms and ICT only",
+     "ref": "kw-data"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "partial",
+     "text": "CITRA leads",
+     "ref": "kw-strategy"
+    }
+   },
+   "OM": {
+    "strategy": {
+     "level": "yes",
+     "text": "National programme, 2024–2026",
+     "ref": "om-programme"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "Safe and ethical AI policy, 2025",
+     "ref": "om-ai-policy"
+    },
+    "binding": {
+     "level": "partial",
+     "text": "Policy mandatory in scope",
+     "ref": "om-ai-policy"
+    },
+    "law": {
+     "level": "none",
+     "text": "None announced",
+     "ref": ""
+    },
+    "data": {
+     "level": "yes",
+     "text": "Amended 2026",
+     "ref": "om-pdpl-2026"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "partial",
+     "text": "MTCIT leads",
+     "ref": "om-programme"
+    }
+   },
+   "EG": {
+    "strategy": {
+     "level": "yes",
+     "text": "Second edition, 2025–2030",
+     "ref": "eg-strategy-2"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "Charter, 2023",
+     "ref": "eg-charter"
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "draft",
+     "text": "Planned",
+     "ref": "eg-ai-law"
+    },
+    "data": {
+     "level": "yes",
+     "text": "Law 151 of 2020",
+     "ref": "eg-pdpl"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "yes",
+     "text": "National Council for AI",
+     "ref": "eg-ncai"
+    }
+   },
+   "JO": {
+    "strategy": {
+     "level": "yes",
+     "text": "2023–2027",
+     "ref": "jo-strategy"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "Charter, 2022",
+     "ref": "jo-ethics"
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "data": {
+     "level": "yes",
+     "text": "Law 24 of 2023",
+     "ref": "jo-pdpl"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "partial",
+     "text": "MoDEE leads",
+     "ref": "jo-strategy"
+    }
+   },
+   "IL": {
+    "strategy": {
+     "level": "yes",
+     "text": "National programme, 2026",
+     "ref": "il-programme"
+    },
+    "ethics": {
+     "level": "yes",
+     "text": "Policy, 2023",
+     "ref": "il-policy"
+    },
+    "binding": {
+     "level": "none",
+     "text": "Sector by sector",
+     "ref": "il-policy"
+    },
+    "law": {
+     "level": "none",
+     "text": "None, by design",
+     "ref": "il-policy"
+    },
+    "data": {
+     "level": "yes",
+     "text": "Amendment 13, 2025",
+     "ref": "il-amendment-13"
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "partial",
+     "text": "Directorate, no regulatory power",
+     "ref": "il-programme"
+    }
+   },
+   "TR": {
+    "strategy": {
+     "level": "yes",
+     "text": "Action Plan 2026–2030",
+     "ref": "tr-action-plan"
+    },
+    "ethics": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "binding": {
+     "level": "none",
+     "text": "No",
+     "ref": ""
+    },
+    "law": {
+     "level": "draft",
+     "text": "Bill in committee",
+     "ref": "tr-bill"
+    },
+    "data": {
+     "level": "yes",
+     "text": "KVKK (Law 6698)",
+     "ref": ""
+    },
+    "finance": {
+     "level": "unknown",
+     "text": "Not yet tracked",
+     "ref": ""
+    },
+    "body": {
+     "level": "draft",
+     "text": "Recommended, not created",
+     "ref": "tr-commission"
+    }
+   }
+  }
+ },
+ "glossary": {
+  "AWS": "Amazon Web Services, Amazon’s cloud computing business.",
+  "BIS": "Bureau of Industry and Security, the part of the US Department of Commerce that runs export controls.",
+  "CBUAE": "Central Bank of the United Arab Emirates.",
+  "CITRA": "Communication and Information Technology Regulatory Authority, Kuwait.",
+  "DIFC": "Dubai International Financial Centre, a free zone with its own laws and courts.",
+  "GCC": "Gulf Cooperation Council: Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the UAE.",
+  "GB300": "Nvidia’s Grace Blackwell GB300, a high-end AI chip.",
+  "GW": "Gigawatt: one thousand megawatts of electrical power.",
+  "MW": "Megawatt: a measure of a data centre’s power capacity.",
+  "KVKK": "Türkiye’s Personal Data Protection Law (Law No. 6698) and the authority that enforces it.",
+  "MCIT": "Ministry of Communications and Information Technology (Qatar and Egypt each have one).",
+  "MoDEE": "Ministry of Digital Economy and Entrepreneurship, Jordan.",
+  "MTCIT": "Ministry of Transport, Communications and Information Technology, Oman.",
+  "NCA": "National Cybersecurity Authority, Saudi Arabia.",
+  "NSDAI": "National Strategy for Data and Artificial Intelligence, Saudi Arabia.",
+  "PDPL": "Personal Data Protection Law: the name of the data protection law in several countries here.",
+  "SDAIA": "Saudi Data and Artificial Intelligence Authority.",
+  "TDRA": "Telecommunications and Digital Government Regulatory Authority, UAE.",
+  "WAM": "Emirates News Agency, the UAE’s state news agency.",
+  "QNA": "Qatar News Agency, Qatar’s state news agency.",
+  "HUMAIN": "Saudi Arabia’s state-owned AI company, backed by the Public Investment Fund.",
+  "G42": "An Abu Dhabi AI and cloud group; Core42 and Khazna are part of it.",
+  "Shura": "An appointed consultative council; in Bahrain, the upper chamber of parliament.",
+  "Istitlaa": "Saudi Arabia’s government platform for public consultation on draft rules."
+ }
+}

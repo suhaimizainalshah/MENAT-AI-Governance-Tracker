@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gulf and Middle East AI Governance and Safety Tracker</title>
+<meta name="description" content="A public, sourced record of AI governance and AI safety in the Gulf and the wider Middle East: laws, strategies, institutions, computing infrastructure and incidents, across ten jurisdictions.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1f3f73">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%231f3f73'/%3E%3Cg fill='none' stroke='%23e3a83b' stroke-width='3'%3E%3Crect x='13' y='13' width='22' height='22'/%3E%3Crect x='13' y='13' width='22' height='22' transform='rotate(45 24 24)'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{
+  --pearl:#f5f7fa; --surface:#ffffff; --band:#eef2f7;
+  --ink:#142033; --muted:#4c586b; --rule:#d9dfe8;
+  --lapis:#1f3f73; --link:#1d4f96; --lapis-soft:#e4ecf8;
+  --saffron:#8a5a0b; --saffron-bright:#e3a83b; --saffron-soft:#f8eed9;
+  --force:#0d6152; --force-soft:#dff1ec;
+  --draft:#8a5a0b; --draft-soft:#f8eed9;
+  --incident:#9a2f2a; --incident-soft:#f8e3e1;
+  --announce:#3f4f69; --announce-soft:#e6eaf1;
+  --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,"URW Palladio L",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --arabic:"Noto Naskh Arabic","Geeza Pro","Segoe UI","Arial",sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --pearl:#0c1320; --surface:#121b2b; --band:#0f1828;
+    --ink:#e8edf5; --muted:#a8b3c5; --rule:#243248;
+    --lapis:#9ab9ef; --link:#9ec0f5; --lapis-soft:#1a2942;
+    --saffron:#e9bb5c; --saffron-bright:#e9bb5c; --saffron-soft:#2c2412;
+    --force:#7fd3c0; --force-soft:#12302b;
+    --draft:#e9bb5c; --draft-soft:#2c2412;
+    --incident:#f0a39d; --incident-soft:#3a1c1b;
+    --announce:#b9c5da; --announce-soft:#1f2a3d;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --pearl:#0c1320; --surface:#121b2b; --band:#0f1828;
+  --ink:#e8edf5; --muted:#a8b3c5; --rule:#243248;
+  --lapis:#9ab9ef; --link:#9ec0f5; --lapis-soft:#1a2942;
+  --saffron:#e9bb5c; --saffron-bright:#e9bb5c; --saffron-soft:#2c2412;
+  --force:#7fd3c0; --force-soft:#12302b;
+  --draft:#e9bb5c; --draft-soft:#2c2412;
+  --incident:#f0a39d; --incident-soft:#3a1c1b;
+  --announce:#b9c5da; --announce-soft:#1f2a3d;
+}
+*,*::before,*::after{box-sizing:inherit}
+.filters,.filters *,input,select,button{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4rem);height:100%}
+body{margin:0;background:var(--pearl);color:var(--ink);font:1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;min-height:100%}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--saffron-bright);outline-offset:2px;border-radius:4px}
+.wrap{max-width:76rem;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:60;background:var(--ink);color:var(--pearl);padding:.5rem .8rem;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Masthead: the one bold place. Lapis band with a faint eight-point lattice. */
+.mast{background:var(--lapis);color:#f3f6fb;position:relative;overflow:hidden}
+:root[data-theme="dark"] .mast{background:#132644}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mast{background:#132644}}
+.mast::before{content:"";position:absolute;inset:0;opacity:.11;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Cpath d='M0 28h11M45 28h11M28 0v11M28 45v11'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:56px 56px;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 55%);mask-image:linear-gradient(90deg,transparent 0%,#000 55%)}
+.mast .wrap{position:relative;padding-top:2.1rem;padding-bottom:1.6rem}
+.mast-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.25rem;font-size:.9rem}
+.mast-top nav{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
+.mast a{color:#f3f6fb}
+.mast-top a{text-decoration:none;font-weight:600;opacity:.92}
+.mast-top a:hover{text-decoration:underline;opacity:1}
+.title-row{display:flex;gap:1.1rem;align-items:flex-start;margin-top:1.6rem}
+.emblem{flex:none;width:3.6rem;height:3.6rem;display:block}
+h1{font:600 clamp(1.6rem,4.2vw,2.75rem)/1.12 var(--serif);margin:0;letter-spacing:-.01em;max-width:32ch;text-wrap:balance}
+h1 a{text-decoration:none}
+h1 a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.lede{margin:.7rem 0 0;max-width:62ch;font-size:1.06rem;color:#dbe4f2}
+.meta-line{margin:.8rem 0 0;font-size:.92rem;color:#c6d3e8}
+.theme-btn{font:inherit;font-weight:600;color:#f3f6fb;background:transparent;border:1.5px solid rgba(243,246,251,.55);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
+.theme-btn:hover{border-color:#f3f6fb}
+
+/* Tabs */
+.tabbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--pearl) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--pearl)}
+.tabs{display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;font:600 .95rem/1 var(--sans);color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:1rem .8rem .85rem;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--saffron-bright)}
+.tab .n{font-weight:500;color:var(--muted);margin-left:.3rem;font-variant-numeric:tabular-nums}
+
+/* Layout */
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem 0 4rem}
+@media (min-width:960px){.layout{grid-template-columns:17.5rem minmax(0,1fr);gap:2.5rem}}
+.layout.full{grid-template-columns:minmax(0,1fr)}
+#view{min-width:0}
+.layout.full .rail{display:none}
+
+/* Filters */
+.rail{align-self:start}
+@media (min-width:960px){.rail{position:sticky;top:4.25rem;max-height:calc(100vh - 5rem);overflow:auto;padding-right:.25rem}}
+.rail details{border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
+.rail summary{cursor:pointer;list-style:none;padding:.8rem 1rem;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.rail summary::-webkit-details-marker{display:none}
+.rail summary::after{content:"";width:.55rem;height:.55rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:.2rem;transition:transform .15s}
+.rail details[open] summary::after{transform:rotate(-135deg)}
+@media (min-width:960px){.rail details{border:0;background:none}.rail summary{display:none}}
+.filters{padding:0 1rem 1rem}
+@media (min-width:960px){.filters{padding:0}}
+.fgroup{margin:0 0 1.35rem;border:0;padding:0;min-width:0}
+.fgroup legend,.flabel{font:700 .9rem/1.3 var(--sans);margin:0 0 .55rem;padding:0;color:var(--ink)}
+.search{width:100%;font:inherit;padding:.6rem .75rem;border:1.5px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink)}
+.search:focus{border-color:var(--link);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--link) 25%,transparent)}
+.checks{display:flex;flex-direction:column;gap:.1rem}
+.check{display:flex;align-items:center;gap:.55rem;padding:.3rem .2rem;border-radius:8px;cursor:pointer;font-size:.95rem}
+.check:hover{background:var(--band)}
+.check input{width:1.05rem;height:1.05rem;accent-color:var(--lapis);margin:0;flex:none}
+.check .local{font-family:var(--arabic);color:var(--muted);font-size:.92rem;margin-left:auto;padding-left:.5rem}
+.check .local[lang="tr"],.check .local[lang="en"]{font-family:var(--sans)}
+.check .c{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem;min-width:1.4rem;text-align:right}
+.subhead{font-size:.8rem;color:var(--muted);margin:.5rem 0 .15rem .2rem;font-weight:600}
+select{width:100%;font:inherit;padding:.55rem .6rem;border:1.5px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink)}
+.clear{font:inherit;font-weight:600;color:var(--link);background:none;border:0;padding:.2rem 0;cursor:pointer;text-decoration:underline;text-underline-offset:.18em}
+
+/* Results header */
+.results-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1rem;margin:0 0 .5rem}
+.results-head h2{font:600 1.55rem/1.2 var(--serif);margin:0}
+.count{color:var(--muted);font-size:.95rem;margin:0}
+.intro{color:var(--muted);max-width:68ch;margin:.25rem 0 1.25rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}
+.chip{font:600 .85rem/1 var(--sans);display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .65rem;border-radius:999px;background:var(--lapis-soft);color:var(--ink);border:0;cursor:pointer}
+.chip span[aria-hidden]{font-size:1rem;line-height:.8}
+.year{font:600 1.05rem/1 var(--serif);color:var(--muted);margin:1.75rem 0 .2rem;padding-bottom:.45rem;border-bottom:1px solid var(--rule);font-variant-numeric:oldstyle-nums}
+.year:first-of-type{margin-top:.5rem}
+.group-h{display:flex;align-items:baseline;gap:.75rem;flex-wrap:wrap;margin:2rem 0 .2rem;padding-bottom:.45rem;border-bottom:1px solid var(--rule)}
+.group-h:first-of-type{margin-top:.5rem}
+.group-h h3{font:600 1.3rem/1.2 var(--serif);margin:0}
+.group-h .local{font-family:var(--arabic);color:var(--muted);font-size:1.05rem}
+.group-h .local[lang="tr"]{font-family:var(--serif)}
+
+/* Records: dated rows, not cards */
+.rec{display:grid;grid-template-columns:5.25rem minmax(0,1fr);gap:1rem;padding:1.15rem 0;border-bottom:1px solid var(--rule)}
+.rec:target{background:var(--saffron-soft);box-shadow:-1rem 0 0 var(--saffron-soft),1rem 0 0 var(--saffron-soft)}
+.rec-date{font-variant-numeric:tabular-nums;line-height:1.25;padding-top:.15rem}
+.rec-date .d{display:block;font-weight:700;font-size:.98rem}
+.rec-date .y{display:block;color:var(--muted);font-size:.88rem}
+.rec h3{font:600 1.17rem/1.35 var(--serif);margin:.35rem 0 .3rem;max-width:62ch}
+.rec p{margin:.3rem 0 0;max-width:72ch}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem .4rem;align-items:center;margin:0;font-size:.82rem}
+.pill{display:inline-block;padding:.14rem .55rem;border-radius:999px;font-weight:700;letter-spacing:.005em}
+.s-in_force,.s-decided{background:var(--force-soft);color:var(--force)}
+.s-draft,.s-proposed,.s-drafting{background:var(--draft-soft);color:var(--draft)}
+.s-reported{background:var(--incident-soft);color:var(--incident)}
+.s-announced{background:var(--announce-soft);color:var(--announce)}
+.force{color:var(--muted);font-weight:600}
+.ctry{font-weight:700;color:var(--ink)}
+.ctry+.ctry::before{content:", ";font-weight:400;color:var(--muted)}
+.sep{width:1px;height:.85rem;background:var(--rule)}
+.resp{border-left:3px solid var(--force);padding:.1rem 0 .1rem .8rem;margin-top:.6rem!important}
+.resp b{font-weight:700}
+.caveat{background:var(--saffron-soft);border-radius:8px;padding:.5rem .75rem;margin-top:.65rem!important;font-size:.93rem}
+.caveat b{color:var(--saffron)}
+.src{font-size:.9rem;color:var(--muted);margin-top:.6rem!important}
+.src a{font-weight:600}
+.tier{display:inline-block;font-size:.75rem;font-weight:700;padding:.02rem .4rem;border-radius:4px;border:1px solid var(--rule);color:var(--muted);margin-left:.3rem;vertical-align:.05em}
+.tier.primary{border-color:var(--force);color:var(--force)}
+.ext::after{content:" \2197";font-size:.85em}
+.empty{padding:2.5rem 0;color:var(--muted)}
+.empty p{margin:.3rem 0}
+
+/* Glossary terms */
+abbr.gl{text-decoration:underline dotted;text-decoration-color:var(--muted);text-underline-offset:.2em;cursor:help}
+#tip{position:fixed;z-index:50;max-width:min(20rem,calc(100vw - 2rem));background:var(--ink);color:var(--pearl);font-size:.88rem;line-height:1.45;padding:.55rem .7rem;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.25);pointer-events:none}
+#tip[hidden]{display:none}
+#tip b{display:block;margin-bottom:.1rem}
+
+/* Compare */
+.table-wrap{position:relative;overflow-x:auto;border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:56rem;font-size:.9rem}
+th,td{padding:.65rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+thead th{font-weight:700;background:var(--band);position:sticky;top:0}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+th[scope="row"]{position:sticky;left:0;background:var(--surface);min-width:9.5rem;font-weight:700;z-index:1}
+th[scope="row"] .local{display:block;font-family:var(--arabic);font-weight:400;color:var(--muted);font-size:.88rem}
+th[scope="row"] .local[lang="tr"]{font-family:var(--sans)}
+.cell{display:flex;gap:.45rem;align-items:flex-start}
+.mark{flex:none;width:.8rem;height:.8rem;border-radius:50%;margin-top:.3rem;border:2px solid var(--muted)}
+.l-yes .mark{background:var(--force);border-color:var(--force)}
+.l-partial .mark{background:linear-gradient(90deg,var(--force) 50%,transparent 50%);border-color:var(--force)}
+.l-draft .mark{border-color:var(--draft);border-style:dashed}
+.l-none .mark{border-color:var(--rule)}
+.l-unknown .mark{border-color:var(--rule);border-style:dotted}
+.l-unknown,.l-none{color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:0 0 1rem;font-size:.9rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+
+/* Method */
+.prose{max-width:70ch}
+.prose h3{font:600 1.25rem/1.3 var(--serif);margin:2rem 0 .4rem}
+.prose h3:first-child{margin-top:0}
+.prose p,.prose li{margin:.45rem 0}
+.prose ul{padding-left:1.2rem}
+dl.gloss{display:grid;grid-template-columns:7.5rem 1fr;gap:.45rem 1rem;margin:.75rem 0}
+dl.gloss dt{font-weight:700}
+dl.gloss dd{margin:0;color:var(--muted)}
+.cite{background:var(--band);border-radius:10px;padding:.8rem 1rem;font-size:.93rem}
+
+footer{border-top:1px solid var(--rule);padding:1.5rem 0 3rem;color:var(--muted);font-size:.9rem}
+footer p{margin:.35rem 0;max-width:72ch}
+
+.to-top{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:30;width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.to-top.on{opacity:1;visibility:visible}
+@media (prefers-reduced-motion:reduce){.to-top,.rail summary::after{transition:none}}
+
+@media (max-width:600px){
+  .wrap{padding:0 1rem}
+  .rec{grid-template-columns:1fr;gap:.15rem}
+  .rec-date{display:flex;gap:.35rem;align-items:baseline}
+  .rec-date .d,.rec-date .y{display:inline;font-size:.88rem}
+  .title-row{gap:.8rem}
+  .emblem{width:2.6rem;height:2.6rem}
+  .mast .wrap{padding-top:1.25rem;padding-bottom:1.15rem}
+  .title-row{margin-top:1.1rem}
+  .lede{font-size:.98rem;margin-top:.5rem}
+  .meta-line{font-size:.86rem;margin-top:.55rem}
+  dl.gloss{grid-template-columns:1fr;gap:.1rem}
+  dl.gloss dd{margin-bottom:.6rem}
+}
+@media print{.tabbar,.rail,.to-top,.theme-btn{display:none!important}.mast{background:none;color:#000}.mast::before{display:none}.mast a,.lede,.meta-line{color:#000}.layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-top">
+      <nav aria-label="Related sites">
+        <a href="https://suhaimizainalshah.github.io/">AI Benar home</a>
+        <a href="https://suhaimizainalshah.github.io/ASEAN-AI-Governance-Tracker/">ASEAN tracker</a>
+        <a href="https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/">EU tracker</a>
+      </nav>
+      <button class="theme-btn" id="theme" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+    <div class="title-row">
+      <svg class="emblem" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="46" height="46" rx="11" fill="none" stroke="#e3a83b" stroke-width="1.5" opacity=".55"/>
+        <g fill="none" stroke="#e3a83b" stroke-width="2.6" stroke-linejoin="round">
+          <rect x="14" y="14" width="20" height="20"/>
+          <rect x="14" y="14" width="20" height="20" transform="rotate(45 24 24)"/>
+        </g>
+        <circle cx="24" cy="24" r="3.2" fill="#e3a83b"/>
+      </svg>
+      <div>
+        <h1><a href="#developments" id="home-link">Gulf and Middle East AI Governance and Safety Tracker</a></h1>
+        <p class="lede">A public record of how governments across the Gulf and the wider Middle East govern AI: the rules, the institutions, the computing build-out, and the incidents that tested them.</p>
+        <p class="meta-line" id="meta-line"></p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tabbar">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Views" id="tabs"></div>
+  </div>
+</div>
+
+<main id="main" class="wrap">
+  <div class="layout" id="layout">
+    <aside class="rail" aria-label="Filters">
+      <details id="filters-box">
+        <summary>Filters <span class="sr">(show or hide)</span></summary>
+        <div class="filters">
+          <div class="fgroup">
+            <label class="flabel" for="q">Search</label>
+            <input class="search" id="q" type="search" placeholder="Law, body or topic" autocomplete="off">
+          </div>
+          <fieldset class="fgroup">
+            <legend>Jurisdiction</legend>
+            <div class="checks" id="f-countries"></div>
+          </fieldset>
+          <fieldset class="fgroup">
+            <legend>Status</legend>
+            <div class="checks" id="f-status"></div>
+          </fieldset>
+          <div class="fgroup">
+            <label class="flabel" for="f-theme">Topic</label>
+            <select id="f-theme"></select>
+          </div>
+          <div class="fgroup">
+            <label class="check"><input type="checkbox" id="f-binding"> Binding rules only</label>
+          </div>
+          <button type="button" class="clear" id="clear">Clear all filters</button>
+        </div>
+      </details>
+    </aside>
+    <section id="view" aria-live="polite"></section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>An independent project by AI Benar Advisory, London. Not affiliated with any government. Nothing here is legal advice: check the primary source before relying on an entry.</p>
+    <p>Data licensed under CC BY 4.0: free to reuse with credit. <a href="#method">How to cite</a>. <a id="repo-link" href="#">Corrections and source code</a>.</p>
+  </div>
+</footer>
+
+<div id="tip" role="tooltip" hidden></div>
+<button class="to-top" id="to-top" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script id="tracker-data" type="application/json">{{DATA}}</script>
+<script>
+(function () {
+  'use strict';
+  var DATA = JSON.parse(document.getElementById('tracker-data').textContent);
+  var META = DATA.meta, RECORDS = DATA.records, GLOSS = DATA.glossary;
+  var CBY = {}; DATA.countries.forEach(function (c) { CBY[c.code] = c; });
+  var SHORT = { AE: 'UAE', SA: 'Saudi Arabia', QA: 'Qatar', BH: 'Bahrain', KW: 'Kuwait', OM: 'Oman', EG: 'Egypt', JO: 'Jordan', IL: 'Israel', TR: 'Türkiye' };
+  var STATUS = {
+    in_force: 'In force', decided: 'Decided', draft: 'Draft', proposed: 'Proposed', drafting: 'Being drafted',
+    announced: 'Announced', reported: 'Reported'
+  };
+  var STATUS_GROUPS = [
+    ['active', 'In force or decided', ['in_force', 'decided']],
+    ['pending', 'Draft, proposed or being drafted', ['draft', 'proposed', 'drafting']],
+    ['announced', 'Announced', ['announced']],
+    ['reported', 'Reported incident', ['reported']]
+  ];
+  var FORCE = { binding: 'Binding', guidance: 'Guidance', policy: 'Policy', institution: 'Institution', licence: 'Export licence', commercial: 'Commercial project', incident: 'Incident' };
+  var THEMES = {
+    strategy: 'National strategies', ethics: 'Ethics principles', risk: 'Risk frameworks', safety: 'AI safety', 'binding-ai': 'AI-specific rules',
+    data: 'Data protection', finance: 'Financial sector', health: 'Health', security: 'Cybersecurity', institutions: 'Institutions',
+    'government-ai': 'AI in government', deepfakes: 'Deepfakes and labelling', misinformation: 'Misinformation', compute: 'Compute',
+    chips: 'Chips', 'export-controls': 'Export controls', 'data-centres': 'Data centres', resilience: 'Resilience', investment: 'Investment',
+    'legal-practice': 'Courts and legal practice', regional: 'Regional cooperation'
+  };
+  var TABS = [
+    ['developments', 'All developments', function () { return RECORDS; }],
+    ['policies', 'Laws and policies', function () { return RECORDS.filter(function (r) { return r.type === 'policy'; }); }],
+    ['compute', 'Compute', function () { return RECORDS.filter(function (r) { return r.type === 'compute' || r.themes.indexOf('compute') > -1; }); }],
+    ['cases', 'Incidents', function () { return RECORDS.filter(function (r) { return r.type === 'case'; }); }],
+    ['compare', 'Compare', null],
+    ['method', 'Method', null]
+  ];
+  var state = { tab: 'developments', countries: new Set(), statuses: new Set(), theme: '', q: '', binding: false };
+  var $ = function (s) { return document.querySelector(s); };
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function dateParts(d) {
+    var p = d.split('-');
+    if (p.length === 3) return { d: (+p[2]) + ' ' + MONTHS[+p[1] - 1], y: p[0], full: (+p[2]) + ' ' + MONTHS[+p[1] - 1] + ' ' + p[0] };
+    if (p.length === 2) return { d: MONTHS[+p[1] - 1], y: p[0], full: MONTHS[+p[1] - 1] + ' ' + p[0] };
+    return { d: 'Year', y: p[0], full: p[0] };
+  }
+  function longDate(iso) { var p = iso.split('-'); return (+p[2]) + ' ' + ['January','February','March','April','May','June','July','August','September','October','November','December'][+p[1] - 1] + ' ' + p[0]; }
+  function sortKey(d) { var p = d.split('-'); return (p[0] || '0000') + (p[1] || '00') + (p[2] || '00'); }
+
+  /* Glossary: underline the first use of each short form in a block, explained on hover, focus or tap */
+  var TERMS = Object.keys(GLOSS).sort(function (a, b) { return b.length - a.length; });
+  var TERM_RE = new RegExp('\\b(' + TERMS.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')\\b', 'g');
+  function gloss(text, used) {
+    return esc(text).replace(TERM_RE, function (m) {
+      if (used[m]) return m;
+      used[m] = 1;
+      return '<abbr class="gl" tabindex="0" data-term="' + m + '">' + m + '</abbr>';
+    });
+  }
+
+  function matches(r) {
+    if (state.countries.size && !r.countries.some(function (c) { return state.countries.has(c); })) return false;
+    if (state.statuses.size) {
+      var ok = STATUS_GROUPS.some(function (g) { return state.statuses.has(g[0]) && g[2].indexOf(r.status) > -1; });
+      if (!ok) return false;
+    }
+    if (state.theme && r.themes.indexOf(state.theme) < 0) return false;
+    if (state.binding && r.force !== 'binding') return false;
+    if (state.q) {
+      var hay = [r.title, r.summary, r.response || '', r.body, r.note, r.countries.map(function (c) { return CBY[c].name + ' ' + SHORT[c] + ' ' + CBY[c].local; }).join(' '),
+        r.source.publisher].concat(r.themes.map(function (t) { return THEMES[t] || t; })).join(' ').toLowerCase();
+      var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      if (!words.every(function (w) { return hay.indexOf(w) > -1; })) return false;
+    }
+    return true;
+  }
+
+  function srcLink(s, first) {
+    return '<a class="ext" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.publisher) + '<span class="sr"> (opens in a new tab)</span></a>' +
+      (first ? '<span class="tier ' + (s.tier === 'primary' ? 'primary' : '') + '">' + (s.tier === 'primary' ? 'Primary' : 'Secondary') + '</span>' : '');
+  }
+  function recHTML(r) {
+    var used = {}, dp = dateParts(r.date);
+    var tags = '<p class="tags">' + r.countries.map(function (c) { return '<span class="ctry">' + esc(SHORT[c]) + '</span>'; }).join('') +
+      '<span class="sep" aria-hidden="true"></span><span class="pill s-' + r.status + '">' + STATUS[r.status] + '</span>' +
+      '<span class="force">' + FORCE[r.force] + '</span></p>';
+    var html = '<article class="rec" id="r-' + r.id + '"><div class="rec-date"><time datetime="' + r.date + '"><span class="d">' + dp.d + '</span> <span class="y">' + dp.y + '</span></time></div><div>' +
+      tags + '<h3>' + gloss(r.title, used) + '</h3><p>' + gloss(r.summary, used) + '</p>';
+    if (r.response) html += '<p class="resp"><b>Official response.</b> ' + gloss(r.response, used) + '</p>';
+    if (r.note) html += '<p class="caveat"><b>Note.</b> ' + gloss(r.note, used) + '</p>';
+    html += '<p class="src">Source: ' + srcLink(r.source, true) + (r.also.length ? '. Also: ' + r.also.map(function (s) { return srcLink(s, false); }).join(', ') : '') +
+      '. <span>Issued by ' + gloss(r.body, used) + '.</span></p></div></article>';
+    return html;
+  }
+
+  function chipsHTML() {
+    var c = [];
+    state.countries.forEach(function (k) { c.push(['country', k, SHORT[k]]); });
+    state.statuses.forEach(function (k) { c.push(['status', k, STATUS_GROUPS.filter(function (g) { return g[0] === k; })[0][1]]); });
+    if (state.theme) c.push(['theme', state.theme, THEMES[state.theme]]);
+    if (state.binding) c.push(['binding', '1', 'Binding only']);
+    if (state.q) c.push(['q', '1', '“' + state.q + '”']);
+    if (!c.length) return '';
+    return '<div class="chips" aria-label="Active filters">' + c.map(function (x) {
+      return '<button type="button" class="chip" data-unset="' + x[0] + '" data-v="' + esc(x[1]) + '">' + esc(x[2]) + ' <span aria-hidden="true">×</span><span class="sr">Remove filter</span></button>';
+    }).join('') + '</div>';
+  }
+
+  var INTROS = {
+    developments: 'Everything in the tracker, newest first: laws, drafts, strategies, new institutions, computing deals and incidents.',
+    policies: 'Laws, drafts, strategies, guidance and new bodies, grouped by jurisdiction. Binding rules are marked, so guidance isn’t mistaken for law.',
+    compute: 'The Gulf has become a major site for AI computing. This view follows the chips, the export licences that allow them in, the data centres being built, and what happened when those data centres came under attack.',
+    cases: 'Incidents involving AI, and how officials and courts responded. This list is short so far: it grows as cases are verified, not as they are rumoured.'
+  };
+
+  function renderList(tabKey) {
+    var base = TABS.filter(function (t) { return t[0] === tabKey; })[0][2]();
+    var list = base.filter(matches).sort(function (a, b) { return sortKey(b.date).localeCompare(sortKey(a.date)); });
+    var title = TABS.filter(function (t) { return t[0] === tabKey; })[0][1];
+    var h = '<div class="results-head"><h2>' + title + '</h2><p class="count">' + (list.length === base.length ? list.length + ' records' : 'Showing ' + list.length + ' of ' + base.length) + '</p></div>' +
+      '<p class="intro">' + INTROS[tabKey] + '</p>' + chipsHTML();
+    if (!list.length) {
+      h += '<div class="empty"><p><strong>No records match these filters.</strong></p><p>Remove a filter above, or <button type="button" class="clear" data-clear-all>clear all filters</button>.</p></div>';
+    } else if (tabKey === 'policies') {
+      DATA.countries.forEach(function (c) {
+        var rows = list.filter(function (r) { return r.countries[0] === c.code; });  // shared records sit under their lead country
+        if (!rows.length) return;
+        h += '<div class="group-h"><h3>' + esc(c.name) + '</h3>' + (c.local !== c.name ? '<span class="local" lang="' + c.lang + '" dir="' + (c.lang === 'tr' ? 'ltr' : 'rtl') + '">' + esc(c.local) + '</span>' : '') + '</div>';
+        h += rows.map(recHTML).join('');
+      });
+    } else {
+      var yr = '';
+      list.forEach(function (r) {
+        var y = r.date.slice(0, 4);
+        if (y !== yr) { yr = y; h += '<h3 class="year">' + y + '</h3>'; }
+        h += recHTML(r);
+      });
+    }
+    $('#view').innerHTML = h;
+  }
+
+  function renderCompare() {
+    var C = DATA.compare, h = '<div class="results-head"><h2>Compare jurisdictions</h2><p class="count">10 jurisdictions, 7 questions</p></div>' +
+      '<p class="intro">One question per column, answered from the records. Select an answer to read the record behind it. “Not yet tracked” means the tracker hasn’t verified it, not that nothing exists.</p>' +
+      '<p class="legend"><span class="l-yes"><i class="mark" aria-hidden="true"></i>Yes</span><span class="l-partial"><i class="mark" aria-hidden="true"></i>Partly or in one sector</span><span class="l-draft"><i class="mark" aria-hidden="true"></i>Draft or proposed</span><span class="l-none"><i class="mark" aria-hidden="true"></i>No</span><span class="l-unknown"><i class="mark" aria-hidden="true"></i>Not yet tracked</span></p>' +
+      '<div class="table-wrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways"><table><caption class="sr">AI governance compared across ten jurisdictions</caption><thead><tr><th scope="col">Jurisdiction</th>' +
+      C.rows.map(function (r) { return '<th scope="col">' + r[1] + '</th>'; }).join('') + '</tr></thead><tbody>';
+    var LV = { yes: 'Yes', partial: 'Partly', draft: 'Draft', none: 'No', unknown: 'Not tracked' };
+    DATA.countries.forEach(function (c) {
+      h += '<tr><th scope="row">' + esc(c.name) + (c.local !== c.name ? '<span class="local" lang="' + c.lang + '" dir="' + (c.lang === 'tr' ? 'ltr' : 'rtl') + '">' + esc(c.local) + '</span>' : '') + '</th>';
+      C.rows.forEach(function (row) {
+        var v = C.cells[c.code][row[0]], used = {};
+        var txt = gloss(v.text, used);
+        var inner = v.ref ? '<a href="#developments" data-goto="' + v.ref + '">' + txt + '</a>' : txt;
+        h += '<td class="l-' + v.level + '"><span class="cell"><i class="mark" aria-hidden="true"></i><span><span class="sr">' + LV[v.level] + ': </span>' + inner + '</span></span></td>';
+      });
+      h += '</tr>';
+    });
+    h += '</tbody></table></div>';
+    $('#view').innerHTML = h;
+  }
+
+  function renderMethod() {
+    var nPrimary = RECORDS.filter(function (r) { return r.source.tier === 'primary'; }).length;
+    var gl = Object.keys(GLOSS).sort(function (a, b) { return a.localeCompare(b); }).map(function (k) { return '<dt>' + esc(k) + '</dt><dd>' + esc(GLOSS[k]) + '</dd>'; }).join('');
+    $('#view').innerHTML = '<div class="prose">' +
+      '<div class="results-head"><h2>Method</h2></div>' +
+      '<h3>What this covers</h3><p>Ten jurisdictions: the six Gulf Cooperation Council states (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates) and four in the wider Middle East (Egypt, Israel, Jordan and Türkiye). Each record is a law, draft, strategy, guideline, new institution, computing project or export decision, or an incident with an official response.</p>' +
+      '<p><strong>Not yet covered:</strong> Iran, Iraq, Lebanon, Palestine, Syria, Yemen and North Africa beyond Egypt; military uses of AI; and court cases other than the one listed. These are gaps in the tracker, not judgements about their importance.</p>' +
+      '<h3>How records are checked</h3><ul>' +
+      '<li>Every record links to a source you can open. <strong>Primary</strong> means the issuing body, the official gazette, a court or a state news agency; <strong>secondary</strong> means a law firm, a reputable outlet or a public register. ' + nPrimary + ' of ' + RECORDS.length + ' records have a primary source so far; the rest are being upgraded.</li>' +
+      '<li>Summaries are written in plain English, not copied from the source.</li>' +
+      '<li>Where sources disagree, the record says so in a note, and the tracker records the more cautious status until an official source settles it. Bahrain’s draft AI law is the main example.</li>' +
+      '<li><strong>Binding</strong> means a law or regulation that can be enforced; guidance, ethics principles and strategies are marked as such, because the difference matters to anyone relying on them.</li>' +
+      '<li>All records were last checked on ' + longDate(META.verified) + '.</li></ul>' +
+      '<h3>Short forms</h3><p>Underlined short forms explain themselves when you hover, tap or move to them with the keyboard.</p><dl class="gloss">' + gl + '</dl>' +
+      '<h3>How to cite</h3><p class="cite">' + esc(META.title) + ', version ' + esc(META.version) + ', AI Benar Advisory, checked ' + longDate(META.verified) + '. Licensed under CC BY 4.0.</p>' +
+      '<h3>Corrections</h3><p>Spotted an error, or a development that’s missing? Open an issue on the <a class="ext" href="' + esc(META.repo) + '/issues" target="_blank" rel="noopener noreferrer">tracker’s GitHub page<span class="sr"> (opens in a new tab)</span></a>, with a link to the source.</p>' +
+      '<h3>Independence</h3><p>An independent project, not affiliated with or funded by any government or company named here. It records what governments and companies have done and said; it does not rank countries or take sides in the region’s conflicts.</p>' +
+      '</div>';
+  }
+
+  function renderTabs() {
+    $('#tabs').innerHTML = TABS.map(function (t) {
+      var n = t[2] ? t[2]().length : null;
+      return '<button type="button" role="tab" class="tab" id="tab-' + t[0] + '" aria-selected="' + (state.tab === t[0]) + '" aria-controls="view" data-tab="' + t[0] + '">' + t[1] +
+        (n !== null ? '<span class="n">' + n + '</span>' : '') + '</button>';
+    }).join('');
+  }
+
+  function renderFilters() {
+    var base = (TABS.filter(function (t) { return t[0] === state.tab; })[0][2] || function () { return RECORDS; })();
+    var groups = { GCC: 'Gulf Cooperation Council', 'Wider Middle East': 'Wider Middle East' }, last = '';
+    $('#f-countries').innerHTML = DATA.countries.map(function (c) {
+      var n = base.filter(function (r) { return r.countries.indexOf(c.code) > -1; }).length, head = '';
+      if (c.group !== last) { last = c.group; head = '<p class="subhead">' + groups[c.group] + '</p>'; }
+      return head + '<label class="check"><input type="checkbox" value="' + c.code + '"' + (state.countries.has(c.code) ? ' checked' : '') + '><span>' + esc(SHORT[c.code]) + '</span>' +
+        (c.local !== c.name ? '<span class="local" lang="' + c.lang + '" dir="' + (c.lang === 'tr' ? 'ltr' : 'rtl') + '">' + esc(c.local) + '</span>' : '<span class="local"></span>') +
+        '<span class="c" aria-label="' + n + ' records">' + n + '</span></label>';
+    }).join('');
+    $('#f-status').innerHTML = STATUS_GROUPS.map(function (g) {
+      var n = base.filter(function (r) { return g[2].indexOf(r.status) > -1; }).length;
+      return '<label class="check"><input type="checkbox" value="' + g[0] + '"' + (state.statuses.has(g[0]) ? ' checked' : '') + '><span>' + g[1] + '</span><span class="local"></span><span class="c" aria-label="' + n + ' records">' + n + '</span></label>';
+    }).join('');
+    var used = {}; RECORDS.forEach(function (r) { r.themes.forEach(function (t) { used[t] = 1; }); });
+    $('#f-theme').innerHTML = '<option value="">All topics</option>' + Object.keys(THEMES).filter(function (k) { return used[k]; }).sort(function (a, b) { return THEMES[a].localeCompare(THEMES[b]); })
+      .map(function (k) { return '<option value="' + k + '"' + (state.theme === k ? ' selected' : '') + '>' + THEMES[k] + '</option>'; }).join('');
+    $('#f-binding').checked = state.binding;
+    if ($('#q').value !== state.q) $('#q').value = state.q;
+  }
+
+  function render() {
+    renderTabs();
+    var listTab = ['developments', 'policies', 'compute', 'cases'].indexOf(state.tab) > -1;
+    $('#layout').classList.toggle('full', !listTab);
+    if (listTab) { renderFilters(); renderList(state.tab); }
+    else if (state.tab === 'compare') renderCompare();
+    else renderMethod();
+    hideTip();
+  }
+
+  /* Routing: plain #name per view, as required for shareable links */
+  var VALID = TABS.map(function (t) { return t[0]; });
+  function fromHash() {
+    var h = (location.hash || '').replace('#', '');
+    if (h.indexOf('r-') === 0) { state.tab = 'developments'; render(); var el = document.getElementById(h); if (el) el.scrollIntoView(); return; }
+    state.tab = VALID.indexOf(h) > -1 ? h : 'developments';
+    render();
+  }
+  window.addEventListener('hashchange', fromHash);
+
+  $('#tabs').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-tab]'); if (!b) return;
+    if (location.hash === '#' + b.dataset.tab) { fromHash(); } else { location.hash = b.dataset.tab; }
+  });
+  $('#tabs').addEventListener('keydown', function (e) {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    var i = VALID.indexOf(state.tab) + (e.key === 'ArrowRight' ? 1 : -1);
+    i = (i + VALID.length) % VALID.length; location.hash = VALID[i];
+    setTimeout(function () { var t = document.getElementById('tab-' + VALID[i]); if (t) t.focus(); }, 0);
+  });
+  $('#home-link').addEventListener('click', function (e) {
+    e.preventDefault(); state.countries.clear(); state.statuses.clear(); state.theme = ''; state.q = ''; state.binding = false;
+    if (location.hash === '#developments') fromHash(); else location.hash = 'developments';
+    window.scrollTo({ top: 0 });
+  });
+
+  $('#f-countries').addEventListener('change', function (e) { var v = e.target.value; e.target.checked ? state.countries.add(v) : state.countries.delete(v); render(); });
+  $('#f-status').addEventListener('change', function (e) { var v = e.target.value; e.target.checked ? state.statuses.add(v) : state.statuses.delete(v); render(); });
+  $('#f-theme').addEventListener('change', function (e) { state.theme = e.target.value; render(); });
+  $('#f-binding').addEventListener('change', function (e) { state.binding = e.target.checked; render(); });
+  var qt; $('#q').addEventListener('input', function (e) { clearTimeout(qt); qt = setTimeout(function () { state.q = e.target.value.trim(); renderList(state.tab); renderTabs(); }, 160); });
+  function clearAll() { state.countries.clear(); state.statuses.clear(); state.theme = ''; state.q = ''; state.binding = false; $('#q').value = ''; render(); }
+  $('#clear').addEventListener('click', clearAll);
+  $('#view').addEventListener('click', function (e) {
+    var chip = e.target.closest('[data-unset]');
+    if (chip) {
+      var k = chip.dataset.unset, v = chip.dataset.v;
+      if (k === 'country') state.countries.delete(v); else if (k === 'status') state.statuses.delete(v);
+      else if (k === 'theme') state.theme = ''; else if (k === 'binding') state.binding = false; else { state.q = ''; $('#q').value = ''; }
+      render(); return;
+    }
+    if (e.target.closest('[data-clear-all]')) { clearAll(); return; }
+    var go = e.target.closest('[data-goto]');
+    if (go) {
+      e.preventDefault(); clearAll(); location.hash = 'r-' + go.dataset.goto;
+    }
+  });
+
+  /* Glossary tooltip */
+  var tip = $('#tip'), tipFor = null;
+  function showTip(el) {
+    var t = el.dataset.term; tip.innerHTML = '<b>' + esc(t) + '</b>' + esc(GLOSS[t]); tip.hidden = false; tipFor = el;
+    el.setAttribute('aria-describedby', 'tip');
+    var r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    var x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), window.innerWidth - w - 8);
+    var y = r.top - h - 8; if (y < 8) y = r.bottom + 8;
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  function hideTip() { if (tipFor) tipFor.removeAttribute('aria-describedby'); tip.hidden = true; tipFor = null; }
+  document.addEventListener('mouseover', function (e) { var a = e.target.closest('abbr.gl'); if (a) showTip(a); else if (tipFor && !e.target.closest('#tip')) hideTip(); });
+  document.addEventListener('focusin', function (e) { var a = e.target.closest('abbr.gl'); if (a) showTip(a); else hideTip(); });
+  document.addEventListener('click', function (e) { var a = e.target.closest('abbr.gl'); if (a) { tipFor === a ? hideTip() : showTip(a); } else if (!e.target.closest('#tip')) hideTip(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(); });
+  window.addEventListener('scroll', function () { if (tipFor) hideTip(); }, { passive: true });
+
+  /* Theme toggle: the viewer's choice, remembered on this device if storage allows */
+  var root = document.documentElement, themeBtn = $('#theme');
+  function isDark() { var t = root.getAttribute('data-theme'); return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches; }
+  function syncTheme() { var d = isDark(); themeBtn.textContent = d ? 'Light mode' : 'Dark mode'; themeBtn.setAttribute('aria-pressed', String(d)); }
+  try { var saved = localStorage.getItem('metrk-theme'); if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved); } catch (e) {}
+  themeBtn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark'; root.setAttribute('data-theme', next);
+    try { localStorage.setItem('metrk-theme', next); } catch (e) {}
+    syncTheme();
+  });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', syncTheme);
+  syncTheme();
+
+  /* Filters open by default on large screens */
+  var fb = $('#filters-box'); var mq = window.matchMedia('(min-width: 960px)');
+  function syncFilters() { if (mq.matches) fb.open = true; }
+  mq.addEventListener('change', syncFilters); syncFilters();
+
+  var topBtn = $('#to-top');
+  window.addEventListener('scroll', function () { topBtn.classList.toggle('on', window.scrollY > 700); }, { passive: true });
+  topBtn.addEventListener('click', function () { window.scrollTo({ top: 0 }); var t = document.getElementById('tab-' + state.tab); if (t) t.focus({ preventScroll: true }); });
+
+  var jurisdictions = DATA.countries.length;
+  $('#meta-line').textContent = RECORDS.length + ' records across ' + jurisdictions + ' jurisdictions, each with a source you can check. Version ' + META.version + ', last checked ' + longDate(META.verified) + '.';
+  $('#repo-link').href = META.repo;
+  fromHash();
+})();
+</script>
+</body>
+</html>
