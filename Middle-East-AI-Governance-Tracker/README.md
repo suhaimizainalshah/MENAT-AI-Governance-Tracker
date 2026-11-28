@@ -1,0 +1,62 @@
+# Gulf and Middle East AI Governance and Safety Tracker
+
+A public, sourced record of AI governance and AI safety across the Gulf and the wider Middle East: laws, drafts, strategies, guidance, new institutions, computing infrastructure, export decisions and incidents with official responses.
+
+Live site (once GitHub Pages is on): https://suhaimizainalshah.github.io/Middle-East-AI-Governance-Tracker/
+
+A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and the [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker), by AI Benar Advisory.
+
+## Coverage (version 0.1, checked 27 November 2026)
+
+- **Gulf Cooperation Council:** Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, United Arab Emirates.
+- **Wider Middle East:** Egypt, Israel, Jordan, Türkiye.
+- **56 records:** 47 laws and policies, 6 compute, 3 incidents. 21 have a primary source; the rest link to a reputable secondary source and are marked as such.
+- **Not yet covered:** Iran, Iraq, Lebanon, Palestine, Syria, Yemen, North Africa beyond Egypt, and military uses of AI.
+
+## Views
+
+- **All developments**, newest first, grouped by year.
+- **Laws and policies**, grouped by jurisdiction, with each country's name in Arabic, Hebrew or Turkish.
+- **Compute**: chips, export licences, data centres and their resilience.
+- **Incidents**, each with the official response.
+- **Compare**: seven questions across ten jurisdictions, each answer linking to its record.
+- **Method**: scope, source rules, glossary of short forms, citation, corrections.
+
+Filters: jurisdiction, status, topic, binding rules only, and search (in English or the local name). Short forms such as SDAIA or BIS explain themselves on hover, tap or keyboard focus. Light and dark themes. Works on phones.
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `index.html` | The published page, built from the two files below. **Don't edit by hand.** |
+| `template.html` | Layout, styles and app code. Contains `{{DATA}}` once. |
+| `data/tracker.json` | Every record, the comparison grid and the glossary. |
+| `build.py` | Checks the data, then writes `index.html`. |
+| `scripts/check_data.py` | The data checks (fields, dates, statuses, https links, apostrophes). |
+| `404.html` | Shown for addresses that don't exist. |
+| `.github/workflows/build-check.yml` | Fails a pull request if `index.html` is out of date. |
+| `.github/workflows/links.yml` | Checks every source link on pull requests and every Monday. |
+| `.lychee.toml` | Link-check settings. |
+| `.nojekyll` | Tells GitHub Pages to publish files as they are. |
+
+## Adding or correcting a record
+
+1. Edit `data/tracker.json`. Each record needs: `id`, `type` (`policy`, `compute` or `case`), `countries` (codes), `date` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `title`, `summary` (in your own words), `status`, `force`, `body`, `themes` and a `source` with `publisher`, `url` (https) and `tier` (`primary` or `secondary`). Incidents also need `response`. Use `note` for caveats, and `also` for further sources.
+2. Run `python3 build.py`. It stops with a clear message if anything is wrong.
+3. Commit both `data/tracker.json` and the rebuilt `index.html`.
+
+The build has no build date in it, so the same data always produces the same page, and the build check compares exactly.
+
+## Publishing on GitHub Pages
+
+Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`. Once `aibenar.dev` is connected to the home repository, this tracker appears at `aibenar.dev/Middle-East-AI-Governance-Tracker/` automatically.
+
+## Open items
+
+- Upgrade secondary sources to primary ones where official texts exist, starting with the UAE strategy, the BIS rule of 10 July 2026, and Qatar's National Center for AI decision.
+- Bahrain's draft AI law: one newsletter reported royal assent in August 2026; no official source confirms it. Check the Official Gazette.
+- Add the Gulf tracker to the AI Benar home page and cross-link it from the ASEAN and EU trackers.
+
+## Licence
+
+Data: CC BY 4.0. Code: MIT. See `LICENSE.md`. Not legal advice.
