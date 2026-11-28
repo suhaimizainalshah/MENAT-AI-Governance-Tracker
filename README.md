@@ -2,7 +2,7 @@
 
 A public, sourced record of AI governance and AI safety across the Middle East, North Africa and Türkiye (MENAT): laws, drafts, strategies, guidance, new institutions, computing infrastructure, export decisions and incidents with official responses.
 
-Live site (once GitHub Pages is on): https://suhaimizainalshah.github.io/Middle-East-AI-Governance-Tracker/
+Live site (once GitHub Pages is on): https://suhaimizainalshah.github.io/MENAT-AI-Governance-Tracker/
 
 A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and the [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker), by AI Benar Advisory.
 
@@ -58,7 +58,7 @@ The build has no build date in it, so the same data always produces the same pag
 
 ## Publishing on GitHub Pages
 
-Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`. Once `aibenar.dev` is connected to the home repository, this tracker appears at `aibenar.dev/Middle-East-AI-Governance-Tracker/` automatically.
+Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`. Once `aibenar.dev` is connected to the home repository, this tracker appears at `aibenar.dev/MENAT-AI-Governance-Tracker/` automatically.
 
 ## Open items
 

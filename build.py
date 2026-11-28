@@ -21,7 +21,7 @@ arts = "".join(
     f'<p class="m">Source: <a href="{_h.escape(r["source"]["url"])}">{_h.escape(r["source"]["publisher"])}</a>. Issued by {_h.escape(r["body"])}.</p></article>'
     for r in rows)
 open("rows.html", "w", encoding="utf-8").write(f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All records: {_h.escape(data["meta"]["title"])}</title><link rel="canonical" href="https://aibenar.dev/Middle-East-AI-Governance-Tracker/rows.html">
+<title>All records: {_h.escape(data["meta"]["title"])}</title><link rel="canonical" href="https://aibenar.dev/MENAT-AI-Governance-Tracker/rows.html">
 <style>body{{font:1rem/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#24151a}}.m{{color:#5f4a50;font-size:.9rem}}article{{border-bottom:1px solid #e8dadc;padding:.5rem 0}}a{{color:#8a1f33}}</style></head>
 <body><p><a href="./">Back to the tracker</a></p><main data-pagefind-body><h1>All records: {_h.escape(data["meta"]["title"])}</h1>{arts}</main></body></html>
 """)
