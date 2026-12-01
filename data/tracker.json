@@ -3,7 +3,7 @@
   "title": "MENAT AI Governance and Safety Tracker",
   "short": "MENAT AI Tracker",
   "version": "0.1",
-  "verified": "2026-11-28",
+  "verified": "2026-12-01",
   "repo": "https://github.com/suhaimizainalshah/MENAT-AI-Governance-Tracker",
   "update_every_days": 30,
   "analytics": {
@@ -782,9 +782,15 @@
      "url": "https://www.modulos.ai/middle-east-ai-regulations/",
      "tier": "secondary",
      "title": ""
+    },
+    {
+     "publisher": "EPIC",
+     "tier": "secondary",
+     "title": "",
+     "url": "https://epicuae.org/explainers/ai-regulation-uae-qatar-bahrain-oman-kuwait"
     }
    ],
-   "note": "Contested status: one newsletter reported royal assent in August 2026, but no official source confirms it, and two guides published later still describe the law as not enacted. Recorded as pending until the Official Gazette shows otherwise."
+   "note": "Contested status: one newsletter reported royal assent in August 2026, but no official source confirms it, and two guides published later still describe the law as not enacted. Recorded as pending until the Official Gazette shows otherwise. In October 2026 the government asked for the bill to be reconsidered and suggested a regulatory sandbox instead, while MPs prepared to debate it in an extraordinary session."
   },
   {
    "id": "bh-ai-policy",
@@ -1203,9 +1209,15 @@
      "url": "https://www.modulos.ai/middle-east-ai-regulations/",
      "tier": "secondary",
      "title": ""
+    },
+    {
+     "publisher": "Al-Rai",
+     "tier": "secondary",
+     "title": "",
+     "url": "https://al-ray.com/%D9%85%D8%B3%D8%A7%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A/"
     }
    ],
-   "note": ""
+   "note": "In November 2026 the Senate approved a study on using AI in managing the economy and public finance and referred it to the President, with proposals for a comprehensive AI law; the draft itself remains unenacted."
   },
   {
    "id": "jo-ethics",
@@ -2132,23 +2144,30 @@
    "countries": [
     "TN"
    ],
-   "date": "2025",
-   "title": "National AI Strategy",
-   "summary": "A national AI strategy adopted as policy. Tunisia’s data protection law applies to AI; there is no AI-specific law.",
-   "status": "in_force",
+   "date": "2026-08",
+   "title": "National AI Strategy 2026–2030",
+   "summary": "The outlines of a national AI strategy for 2026–2030 were presented by the Communication Technologies Minister to a restricted ministerial council in mid-August 2026, built on principles of human primacy, national sovereignty, data protection and respect for ethical values. No budget, timetable, performance indicators or implementing body had been made public as of November 2026.",
+   "status": "draft",
    "force": "policy",
    "body": "Government of Tunisia",
    "themes": [
     "strategy"
    ],
    "source": {
-    "publisher": "AI Policy Tracker",
-    "url": "https://aipolicytracker.org/ai-regulation-africa",
+    "publisher": "La Presse de Tunisie",
     "tier": "secondary",
-    "title": ""
+    "title": "",
+    "url": "https://www.lapresse.tn/2026/08/15/ia-la-tunisie-entre-dans-le-top-30-mondial-des-publications-scientifiques/"
    },
-   "note": "",
-   "also": []
+   "note": "Presented, not adopted: no formal adoption, decree or action plan had been found as of November 2026. The strategy has been in preparation since 2018; an earlier roadmap covered 2021–2025.",
+   "also": [
+    {
+     "publisher": "Government of Tunisia (Prime Ministry)",
+     "tier": "primary",
+     "title": "",
+     "url": "https://pm.gov.tn/fr/article/conseil-ministeriel-33"
+    }
+   ]
   },
   {
    "id": "ly-policy",
@@ -2239,6 +2258,341 @@
     }
    ],
    "note": "Recorded as reported, with the official response: the accounts and the IDF’s statement disagree about how the systems were used. The tracker takes no side."
+  },
+  {
+   "also": [
+    {
+     "publisher": "Techno Time",
+     "tier": "secondary",
+     "title": "",
+     "url": "https://www.technotime.net/18951"
+    }
+   ],
+   "body": "National Council for AI, Quantum Computing and Emerging Technologies",
+   "countries": [
+    "EG"
+   ],
+   "date": "2026-10-01",
+   "force": "guidance",
+   "id": "eg-gov-ai-policy",
+   "note": "Effective 1 October 2026; published by MCIT on 17 November 2026. Full text in Arabic only; the ministry posted a short English summary. A companion set of Egyptian Guidelines for AI Systems Procurement was published alongside it.",
+   "source": {
+    "publisher": "Ministry of Communications and Information Technology (MCIT)",
+    "tier": "primary",
+    "title": "",
+    "url": "https://mcit.gov.eg/Upcont/Documents/Publications_22112026000_ar_Policy_on_the_Responsible_Use_of_AI_in_Egyptian_Government_Entities_Arabic.pdf"
+   },
+   "status": "in_force",
+   "summary": "A 51-page policy from the National Council for AI, Quantum Computing and Emerging Technologies setting the rules for AI use across ministries, public authorities, local administration, state-owned companies and state-owned banks. It bans hosting government, personal, sensitive or classified data on cloud environments except where national rules expressly allow it, requires human review before AI output is adopted, and bars AI from acting as the sole decision maker on matters with substantial legal, financial, employment or social effect. National security bodies are outside its scope.",
+   "themes": [
+    "government-ai",
+    "data",
+    "risk"
+   ],
+   "title": "Policy on the Responsible Use of AI in Egyptian Government Entities",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Aramco and the Public Investment Fund",
+   "countries": [
+    "SA"
+   ],
+   "date": "2026-11-01",
+   "force": "commercial",
+   "id": "sa-aramco-humain",
+   "note": "Announced as a completed closing on 1 November 2026; the deal formalises an agreement first announced in October 2025. No valuation for the transferred assets was disclosed.",
+   "source": {
+    "publisher": "Aramco",
+    "tier": "primary",
+    "title": "",
+    "url": "https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth"
+   },
+   "status": "in_force",
+   "summary": "Aramco, through a wholly owned subsidiary, acquired a 49% stake in HUMAIN, the PIF-backed national AI company, with PIF retaining 51%. Aramco contributes about SAR 9.9 billion (US$2.6 billion) in cash during 2026 plus AI, compute and digital assets, and HUMAIN plans 3 GW of AI data centre capacity by 2030.",
+   "themes": [
+    "compute",
+    "investment"
+   ],
+   "title": "Aramco takes a 49% stake in HUMAIN",
+   "type": "compute"
+  },
+  {
+   "also": [],
+   "body": "National Infrastructure Fund (Infra) and HUMAIN",
+   "countries": [
+    "SA"
+   ],
+   "date": "2026-11-08",
+   "force": "commercial",
+   "id": "sa-infra-humain",
+   "note": "Signed 8 November 2026 in Riyadh and announced 9 November. The figures are ceilings for the facilities, not money already disbursed; the 1 GW figure in coverage describes capacity the power works could support, not capacity built.",
+   "source": {
+    "publisher": "National Infrastructure Fund (Infra)",
+    "tier": "primary",
+    "title": "",
+    "url": "https://infra.gov.sa/en/MediaCenter/News/News-31"
+   },
+   "status": "in_force",
+   "summary": "The National Infrastructure Fund (Infra) and HUMAIN signed two financing agreements totalling up to SAR 2.5 billion (about US$667 million): a GPU facility of up to SAR 1.1 billion for about 25 MW of IT load, and a power facility of up to SAR 1.4 billion for substations, transmission and grid connections to support HUMAIN’s AI data centres. The facilities are the first under Infra’s AI Data Center Financing Program.",
+   "themes": [
+    "compute",
+    "chips",
+    "data-centres"
+   ],
+   "title": "Infra signs up to SAR 2.5 billion of AI financing with HUMAIN",
+   "type": "compute"
+  },
+  {
+   "also": [],
+   "body": "SDAIA",
+   "countries": [
+    "SA"
+   ],
+   "date": "2026-10-06",
+   "force": "binding",
+   "id": "sa-pdpl-amendments",
+   "note": "Consultation ran 6 October to 5 November 2026 on Istitlaa, the national consultation platform. If adopted, the amendments would take effect 60 days after publication in the Official Gazette. No final text had appeared as of late November 2026.",
+   "source": {
+    "publisher": "Reed Smith",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://www.reedsmith.com/our-insights/blogs/viewpoints/102o5at/sdaia-consults-on-extensive-amendments-to-the-saudi-pdpl-implementing-regulation/"
+   },
+   "status": "draft",
+   "summary": "SDAIA published draft amendments to the Implementing Regulation of the Personal Data Protection Law for public consultation. The draft would require controllers to store personal data inside the Kingdom, while transfers abroad would remain possible under the PDPL; it would widen data protection impact assessment triggers to cover emerging technologies, remove the harm test for breach notification to SDAIA, and make registration on the National Register of Controllers mandatory for more organisations.",
+   "themes": [
+    "data"
+   ],
+   "title": "Draft amendments to the PDPL Implementing Regulation",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Israel Securities Authority",
+   "countries": [
+    "IL"
+   ],
+   "date": "2026-11-04",
+   "force": "guidance",
+   "id": "il-isa-ai-directive",
+   "note": "Published for public comment on 4 November 2026, with comments due 6 December 2026. If adopted, the directive would take effect six months after notice of adoption is published in Reshumot. Draft text in Hebrew; the ISA has not published an English version.",
+   "source": {
+    "publisher": "AI Compliance Center",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://www.aicompliancecenter.org/news/israel-isa-ai-investment-advice-rules/"
+   },
+   "status": "draft",
+   "summary": "The Israel Securities Authority published a draft directive rewriting its 2016 rules on services provided through technological means to cover AI systems used by investment advisers, marketers and portfolio managers. Licensees would assess the risk and materiality of each service, appoint a technology officer, monitor inputs and outputs, explain systems to clients, and remain liable for AI outputs; misleading claims about AI capabilities would be banned.",
+   "themes": [
+    "finance"
+   ],
+   "title": "Draft directive on AI in investment advice and portfolio management",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Central Elections Committee",
+   "countries": [
+    "IL"
+   ],
+   "date": "2026-07-26",
+   "force": "binding",
+   "id": "il-election-ai-labels",
+   "note": "Section 2A2 of the Elections (Propaganda Methods) Law, 5719-1959, in force 23 July 2026; the Committee’s disclosure rules were published in Kovetz HaTakanot 12484 on 26 July 2026. The rules set no penalty; enforcement ran through petitions to the Committee chair, including a 26 July order to delete an AI clip. Applied through the 26th Knesset election on 27 October 2026.",
+   "source": {
+    "publisher": "AI and GPP",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://aiandgpp.com/2026/10/19/israel-knesset-election-ai-label-rules-look-ahead/"
+   },
+   "status": "in_force",
+   "summary": "A temporary provision in the Elections (Propaganda Methods) Law requires campaign material made or substantially altered with AI or other advanced digital tools to be labelled where it could pass as genuinely recorded. The Central Elections Committee’s rules set the label format for images, video and audio and apply to material first published on or after 26 July 2026. The duty runs to one year after polling day.",
+   "themes": [
+    "binding-ai",
+    "misinformation"
+   ],
+   "title": "AI labelling duty for election propaganda",
+   "type": "policy"
+  },
+  {
+   "also": [
+    {
+     "publisher": "Petra (Jordan News Agency)",
+     "tier": "primary",
+     "title": "",
+     "url": "https://petra.gov.jo/en/news/mindstream-energy-launches-1-billion-ai-infrastructure-project-in-jordan"
+    }
+   ],
+   "body": "Mindstream Energy; Ministry of Digital Economy and Entrepreneurship",
+   "countries": [
+    "JO"
+   ],
+   "date": "2026-11-19",
+   "force": "commercial",
+   "id": "jo-al-risha",
+   "note": "Announced by the digital economy minister at the Jordan–EU Investment Conference on 19 November 2026; Mindstream had first disclosed the project in July 2026. The same package included a sovereign AI cloud for Jordanian universities, due to launch in 2027. No customer, lender or equity partner has been named, and the figures are the company’s own estimates.",
+   "source": {
+    "publisher": "Petra (Jordan News Agency)",
+    "tier": "primary",
+    "title": "",
+    "url": "https://petra.gov.jo/en/news/jordan-unveils-142m-fiber-optic-plant-investment-plans-for-400-mw-ai-campus"
+   },
+   "status": "announced",
+   "summary": "US developer Mindstream Energy unveiled plans for an AI data centre campus beside the Al-Risha natural gas field in Mafraq Governorate, with an initial 70 MW deployment targeted for the second quarter of 2027 and a planned total of up to 400 MW. The campus would generate its own power on site from locally produced natural gas under a supply agreement with the National Petroleum Company, with solar to follow. First-phase infrastructure investment is estimated at US$150–400 million, with cumulative investment expected to exceed US$1 billion.",
+   "themes": [
+    "compute",
+    "data-centres"
+   ],
+   "title": "Mindstream Energy plans a 400 MW AI campus at Al-Risha",
+   "type": "compute"
+  },
+  {
+   "also": [],
+   "body": "Department of Government Enablement – Abu Dhabi; OpenAI",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-11-02",
+   "force": "policy",
+   "id": "ae-openai-mrg",
+   "note": "Signed 2 November 2026 and announced the same day by the Abu Dhabi Media Office, following a meeting between Crown Prince Sheikh Khaled bin Mohamed bin Zayed Al Nahyan and OpenAI chief executive Sam Altman. A five-year Inception42–OpenAI adoption agreement and a Mubadala investment-analysis agreement complete the package. No financial terms were disclosed.",
+   "source": {
+    "publisher": "Intelligent CIO Middle East",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://www.intelligentcio.com/me/2026/11/02/abu-dhabi-and-openai-sign-four-agreements-to-accelerate-ai-adoption/"
+   },
+   "status": "in_force",
+   "summary": "Abu Dhabi entities and OpenAI signed four agreements covering government, energy, investment and enterprise AI. The government agreement launches a Machine-Readable Government initiative, led by the Department of Government Enablement, converting selected policies and regulations into machine-readable form so AI systems can assist officials with routine compliance assessments; the first pilot, on food imports, is already in production with the Abu Dhabi Agriculture and Food Safety Authority. ADNOC becomes the first energy company to deploy OpenAI’s Frontier technology, with inference inside the UAE.",
+   "themes": [
+    "government-ai",
+    "institutions"
+   ],
+   "title": "Abu Dhabi–OpenAI agreements and Machine-Readable Government",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Mubbadrah Investment consortium",
+   "countries": [
+    "OM"
+   ],
+   "date": "2026-10-24",
+   "force": "commercial",
+   "id": "om-salalah-ai-campus",
+   "note": "Announced 24 October 2026 at a London event during Sultan Haitham bin Tarik’s state visit to the UK. Crusoe’s interest is not a binding commitment; no site, construction timeline, financing structure or completion date has been published. A separate UK developer, Yamna, signed a framework with the ministry to build an AI data centre in Salalah during the same visit.",
+   "source": {
+    "publisher": "Data Center Dynamics",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://www.datacenterdynamics.com/en/news/consortium-to-develop-400mw-hyperscale-ai-data-center-in-oman/"
+   },
+   "status": "announced",
+   "summary": "A consortium led by Omani investment group Mubbadrah Investment plans a hyperscale AI data centre complex in Salalah with up to 400 MW of capacity, backed by an initial US$3 billion investment. Partners include Sustopia Capital, Vela Tech and O2 Global Energy, which would build 400 MW of solar generation with battery storage. US AI infrastructure firm Crusoe has indicated interest as a potential customer.",
+   "themes": [
+    "compute",
+    "data-centres"
+   ],
+   "title": "Mubbadrah consortium plans a 400 MW AI data centre in Salalah",
+   "type": "compute"
+  },
+  {
+   "also": [],
+   "body": "Qatar International Court and Dispute Resolution Centre",
+   "countries": [
+    "QA"
+   ],
+   "date": "2026-01-06",
+   "force": "binding",
+   "id": "qa-qicdrc-ai",
+   "note": "Issued 6 January 2026 following the judgment in Jonathan David Sheppard v Jillion LLC [2025] QIC (E) 3, where a lawyer cited fabricated authorities produced with AI. Pre-emptive declaration of AI use is not required unless the court asks for it. The direction binds the QFC Court and Regulatory Tribunal only, not Qatar’s onshore courts.",
+   "source": {
+    "publisher": "Qatar International Court and Dispute Resolution Centre (QICDRC)",
+    "tier": "primary",
+    "title": "",
+    "url": "https://www.qicdrc.gov.qa/media-center/news/qicdrc-issues-practice-direction-no-1-2026-and-practice-guidance-use-artificial"
+   },
+   "status": "in_force",
+   "summary": "The Qatar International Court and Dispute Resolution Centre issued a practice direction governing AI use before the QFC Court and the Regulatory Tribunal. Court users remain responsible for the accuracy of everything they file, must verify AI-generated material and check every citation against primary sources or a recognised database, and must not enter confidential or privileged information into public AI tools. AI-generated or enhanced visual and audio evidence must be disclosed with its source.",
+   "themes": [
+    "legal-practice"
+   ],
+   "title": "QICDRC Practice Direction No. 1 of 2026 on AI in court proceedings",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Ministry of Trade (Advertisement Board)",
+   "countries": [
+    "TR"
+   ],
+   "date": "2026-08-01",
+   "force": "binding",
+   "id": "tr-advertising-ai",
+   "note": "Published in the Official Gazette No. 33297 on 1 July 2026 and in force 1 August 2026. The first binding AI-specific rules in force in Türkiye; the scope of “materially influencing consumers’ economic behaviour” is expected to be clarified through Advertisement Board practice.",
+   "source": {
+    "publisher": "CMS Law",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://cms.law/en/tur/legal-updates/turkiye-launches-new-era-of-digital-advertising-with-amendments-to-the-commercial-advertising-and-unfair-commercial-practices-regulation"
+   },
+   "status": "in_force",
+   "summary": "Amendments to the Regulation on Commercial Advertisement and Unfair Commercial Practices require clear disclosure where AI or other software is used in an advertisement in a way that may materially influence consumers’ economic behaviour, or where the advertisement features AI-generated digital characters indistinguishable from real persons. Advertisements are banned where an AI-generated digital replica of a real person falsely suggests that person used, experienced or recommended a product or service.",
+   "themes": [
+    "binding-ai"
+   ],
+   "title": "AI disclosure rules in commercial advertising",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Grand National Assembly",
+   "countries": [
+    "TR"
+   ],
+   "date": "2025-11-07",
+   "force": "binding",
+   "id": "tr-bill-5651",
+   "note": "Submitted 7 November 2025. No committee action or text of the definition had been published as of November 2026.",
+   "source": {
+    "publisher": "Legal 500",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://www.legal500.com/guides/chapter/turkiye-artificial-intelligence"
+   },
+   "status": "proposed",
+   "summary": "A bill submitted to the Grand National Assembly would introduce a statutory definition of an “artificial intelligence system” into Internet Law No. 5651. It is separate from the broader AI framework bill (2/2234) already tracked, and, like it, awaits committee consideration.",
+   "themes": [
+    "binding-ai"
+   ],
+   "title": "Bill to define AI systems in Internet Law No. 5651 (2/3358)",
+   "type": "policy"
+  },
+  {
+   "also": [],
+   "body": "Ministry of Digital Transition and Administrative Reform",
+   "countries": [
+    "MA"
+   ],
+   "date": "2026-01-12",
+   "force": "policy",
+   "id": "ma-ia-2030",
+   "note": "Launched 12 January 2026 and presented for implementation on 8 September 2026. Adoption is ministerial; no decree or Government Council approval was found. No AI-specific budget line has been disclosed.",
+   "source": {
+    "publisher": "MEA Tech Watch",
+    "tier": "secondary",
+    "title": "",
+    "url": "https://meatechwatch.com/2026/01/13/morocco-launches-maroc-ia-2030-roadmap-to-strengthen-ai-governance-digital-sovereignty/"
+   },
+   "status": "in_force",
+   "summary": "The Ministry of Digital Transition and Administrative Reform presented the national AI roadmap “Maroc IA 2030” in Rabat, translating the July 2025 National AI Conference into an operational framework centred on digital sovereignty, citizens’ trust, skills, home-grown innovation and territorial inclusion. Targets for 2030 include MAD 100 billion of added GDP value, 50,000 jobs and 200,000 trained and certified AI talents. Implementation runs through the Jazari Institutes, a national network of AI centres of excellence, beginning with Jazari Root in Rabat.",
+   "themes": [
+    "strategy"
+   ],
+   "title": "Maroc IA 2030 roadmap (“AI Made in Morocco”)",
+   "type": "policy"
   }
  ],
  "compare": {
@@ -2581,9 +2935,9 @@
      "ref": "il-policy"
     },
     "binding": {
-     "level": "none",
-     "text": "Sector by sector",
-     "ref": "il-policy"
+     "level": "partial",
+     "ref": "il-election-ai-labels",
+     "text": "Election labelling, 2026"
     },
     "law": {
      "level": "none",
@@ -2596,9 +2950,9 @@
      "ref": "il-amendment-13"
     },
     "finance": {
-     "level": "unknown",
-     "text": "Not yet tracked",
-     "ref": ""
+     "level": "draft",
+     "ref": "il-isa-ai-directive",
+     "text": "ISA draft directive, 2026"
     },
     "body": {
      "level": "partial",
@@ -2618,9 +2972,9 @@
      "ref": ""
     },
     "binding": {
-     "level": "none",
-     "text": "No",
-     "ref": ""
+     "level": "partial",
+     "ref": "tr-advertising-ai",
+     "text": "AI advertising disclosure, 2026"
     },
     "law": {
      "level": "draft",
@@ -2868,8 +3222,8 @@
    "MA": {
     "strategy": {
      "level": "yes",
-     "text": "Morocco Digital 2030",
-     "ref": "ma-digital-2030"
+     "ref": "ma-ia-2030",
+     "text": "Maroc IA 2030, 2026"
     },
     "ethics": {
      "level": "unknown",
@@ -2941,9 +3295,9 @@
    },
    "TN": {
     "strategy": {
-     "level": "yes",
-     "text": "Strategy, 2025",
-     "ref": "tn-strategy"
+     "level": "draft",
+     "ref": "tn-strategy",
+     "text": "Strategy 2026–2030, draft"
     },
     "ethics": {
      "level": "unknown",
