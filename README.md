@@ -15,11 +15,11 @@ A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.
 
 ## Views
 
-- **All developments**, newest first, grouped by year.
+- **All developments**, newest first, grouped by year, led by an at-a-glance question, answer, stat cards and records.
 - **Laws and policies**, grouped by jurisdiction, with each country's name in Arabic, Hebrew or Turkish.
 - **Compute**: chips, export licences, data centres and their resilience.
 - **Incidents**, each with the official response.
-- **Compare**: seven questions across ten jurisdictions, each answer linking to its record.
+- **Compare**: seven questions across twenty jurisdictions, each answer linking to its record.
 - **Method**: scope, source rules, glossary of short forms, citation, corrections.
 
 Filters: jurisdiction, status, topic, binding rules only, and search (in English or the local name). Short forms such as SDAIA or BIS explain themselves on hover, tap or keyboard focus. Light and dark themes. Works on phones.

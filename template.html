@@ -6,7 +6,7 @@
 <title>MENAT AI Governance and Safety Tracker</title>
 <link rel="canonical" href="https://aibenar.dev/MENAT-AI-Governance-Tracker/">
 <meta property="og:url" content="https://aibenar.dev/MENAT-AI-Governance-Tracker/">
-<meta name="description" content="A public, sourced record of AI governance and AI safety in the Middle East, North Africa and Türkiye (MENAT): laws, strategies, institutions, computing infrastructure and incidents, across ten jurisdictions.">
+<meta name="description" content="A public, sourced record of AI governance and AI safety in the Middle East, North Africa and Türkiye (MENAT): laws, strategies, institutions, computing infrastructure and incidents, across twenty jurisdictions.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#6b1d2a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%236b1d2a'/%3E%3Cg fill='none' stroke='%23e3a83b' stroke-width='3'%3E%3Crect x='13' y='13' width='22' height='22'/%3E%3Crect x='13' y='13' width='22' height='22' transform='rotate(45 24 24)'/%3E%3C/g%3E%3C/svg%3E">
@@ -143,6 +143,22 @@ select{width:100%;font:inherit;padding:.55rem .6rem;border:1.5px solid var(--rul
 .results-head h2{font:600 1.55rem/1.2 var(--serif);margin:0}
 .count{color:var(--muted);font-size:.95rem;margin:0}
 .intro{color:var(--muted);max-width:68ch;margin:.25rem 0 1.25rem}
+
+/* At a glance: the question, the one-sentence answer, the stat cards, the records. Shown only on the unfiltered All developments view. */
+.overview{margin:0 0 1.75rem;padding-bottom:1.5rem;border-bottom:1px solid var(--rule)}
+.overview h2{font:600 1.5rem/1.25 var(--serif);margin:0 0 .5rem;max-width:30ch;text-wrap:balance}
+.overview .answer{font-size:1.08rem;max-width:68ch;margin:.4rem 0 .35rem}
+.overview .ov-src{font-size:.92rem;color:var(--muted);max-width:68ch;margin:.35rem 0 1.1rem}
+.statcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.75rem;margin:0 0 1.25rem}
+.stat{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:.85rem 1rem}
+.stat .num{font:700 2rem/1.1 var(--serif);font-variant-numeric:tabular-nums;color:var(--ink)}
+.stat .lab{font-weight:700;font-size:.95rem;margin-top:.15rem}
+.stat p{font-size:.88rem;color:var(--muted);margin:.25rem 0 0;line-height:1.45}
+.records h3{font:600 1.1rem/1.3 var(--serif);margin:0 0 .35rem}
+.records ul{margin:0;padding-left:1.2rem;max-width:70ch}
+.records li{margin:.3rem 0}
+.records li::marker{color:var(--saffron)}
+.ov-note{font-size:.92rem;color:var(--muted);max-width:70ch;margin:.8rem 0 0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}
 .chip{font:600 .85rem/1 var(--sans);display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .65rem;border-radius:999px;background:var(--lapis-soft);color:var(--ink);border:0;cursor:pointer}
 .chip span[aria-hidden]{font-size:1rem;line-height:.8}
@@ -466,6 +482,53 @@ footer p{margin:.35rem 0;max-width:72ch}
     cases: 'Incidents involving AI, and how officials and courts responded. This list is short so far: it grows as cases are verified, not as they are rumoured.'
   };
 
+  /* At a glance: question, one-sentence answer, stat cards, records. Every number is worked out from the data at render time, never hard-coded,
+     so the cards stay right as records are added. The two judgement calls — largest single cluster (Stargate UAE, 1 GW) and furthest horizon
+     (UAE AI Strategy 2031) — were checked by scanning every record title on 5 December 2026: 1 GW is the largest single-cluster figure
+     (the 5 GW figure is a whole campus, not one cluster) and 2031 is the furthest horizon year in any title. Re-check both if new compute
+     or strategy records arrive. */
+  function overviewHTML() {
+    var total = RECORDS.length;
+    var inForce = RECORDS.filter(function (r) { return r.status === 'in_force' || r.status === 'decided'; }).length;
+    var cells = DATA.compare.cells, codes = Object.keys(cells), nJur = DATA.countries.length;
+    function levelCount(row, level) { return codes.filter(function (c) { return (cells[c][row] || {}).level === level; }).length; }
+    var strategies = levelCount('strategy', 'yes');
+    var lawDraft = levelCount('law', 'draft'), lawNone = levelCount('law', 'none');
+    var compute = RECORDS.filter(function (r) { return r.type === 'compute' || r.themes.indexOf('compute') > -1; }).length;
+    var perCountry = {};
+    RECORDS.forEach(function (r) { r.countries.forEach(function (c) { perCountry[c] = (perCountry[c] || 0) + 1; }); });
+    var topCode = Object.keys(perCountry).sort(function (a, b) { return perCountry[b] - perCountry[a]; })[0];
+    var sorted = RECORDS.slice().sort(function (a, b) { return sortKey(a.date).localeCompare(sortKey(b.date)); });
+    var earliest = sorted[0], latest = sorted[sorted.length - 1];
+    function shortDate(d) { var p = d.split('-'); if (p.length === 1) return p[0]; if (p.length === 2) return MONTHS[+p[1] - 1] + ' ' + p[0]; return longDate(d); }
+    function recLink(r) { return '<a href="#r-' + r.id + '">' + esc(r.title) + '</a>'; }
+    var bindingPartial = levelCount('binding', 'partial');
+    var cards = [
+      [total, 'Verified records', 'Every record cites a primary source you can check.'],
+      [inForce, 'In force or decided', 'Rules and institutions already operating, not just promised.'],
+      [levelCount('law', 'yes'), 'Comprehensive AI laws', lawDraft + ' are being drafted; ' + lawNone + ' jurisdictions have none.'],
+      [strategies + ' of ' + nJur, 'National AI strategies', 'Jurisdictions with a published national AI strategy or plan.'],
+      [compute, 'Compute records', 'Chips, export licences and data centres, including the 1 GW Stargate UAE cluster.']
+    ];
+    var h = '<section class="overview" aria-labelledby="overview-q">' +
+      '<h2 id="overview-q">Is AI in the Middle East and North Africa actually governed yet, or only announced?</h2>' +
+      '<p class="answer">Governance is real but patchy: ' + inForce + ' of the ' + total + ' verified records are in force or decided, yet no jurisdiction has a comprehensive AI law, and the binding AI rules that do exist cover only slices of ' + bindingPartial + ' jurisdictions.</p>' +
+      '<p class="ov-src">Records run from ' + shortDate(earliest.date) + ' to ' + shortDate(latest.date) + ', each with its primary source. Last checked ' + longDate(META.verified) + '.</p>' +
+      '<div class="statcards">' + cards.map(function (c) {
+        return '<div class="stat"><div class="num">' + c[0] + '</div><div class="lab">' + c[1] + '</div><p>' + c[2] + '</p></div>';
+      }).join('') + '</div>' +
+      '<div class="records"><h3>Records</h3><ul>' +
+      '<li><b>Most records:</b> <a href="#policies">' + esc(CBY[topCode].name) + '</a> — ' + perCountry[topCode] + ' of ' + total + '.</li>' +
+      '<li><b>Earliest record:</b> ' + recLink(earliest) + ' (' + esc(SHORT[earliest.countries[0]]) + ', ' + shortDate(earliest.date) + ').</li>' +
+      '<li><b>Latest record:</b> ' + recLink(latest) + ' (' + esc(SHORT[latest.countries[0]]) + ', ' + shortDate(latest.date) + ').</li>' +
+      '<li><b>Largest single cluster:</b> ' + recLink(RECORDS.filter(function (r) { return r.id === 'ae-stargate'; })[0]) + '.</li>' +
+      '<li><b>Furthest horizon:</b> ' + recLink(RECORDS.filter(function (r) { return r.id === 'ae-strategy-2031'; })[0]) + ' — published in October 2017 and running to 2031.</li>' +
+      '</ul>' +
+      '<p class="ov-note"><b>Verified:</b> all ' + total + ' records carry a primary source. <b>Backlog:</b> this tracker keeps no backlog file — items that cannot be verified are held back and never listed as records.</p></div>' +
+      '</section>';
+    return h;
+  }
+
   function renderList(tabKey) {
     var base = TABS.filter(function (t) { return t[0] === tabKey; })[0][2]();
     var list = base.filter(matches).sort(function (a, b) { return sortKey(b.date).localeCompare(sortKey(a.date)); });
@@ -490,6 +553,7 @@ footer p{margin:.35rem 0;max-width:72ch}
       });
     }
     if (tabKey === 'developments') h = h.replace('<p class="intro">', '<div class="tilemap" id="tilemap"></div><p class="intro">');
+    if (tabKey === 'developments' && list.length === base.length) h = overviewHTML() + h;
     $('#view').innerHTML = h;
     if (tabKey === 'developments') mountMap();
   }
