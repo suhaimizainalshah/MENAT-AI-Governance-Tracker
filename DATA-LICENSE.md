@@ -1,0 +1,16 @@
+# Data licence
+
+The tracker data in `data/tracker.json` (and the records shown on the page) is licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** licence.
+
+You are free to share and adapt the data, even commercially, provided you give appropriate credit, provide a link to the licence, and indicate if changes were made.
+
+- Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+- Plain-language summary: https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution:
+
+> MENAT AI Governance and Safety Tracker, AI Benar Advisory, licensed under CC BY 4.0. Source: https://github.com/suhaimizainalshah/MENAT-AI-Governance-Tracker
+
+Individual source material linked from the data (government pages, news articles) remains under its own copyright; the summaries in this tracker are paraphrases written for this project, with a source link on every row.
+
+The code in this repository is licensed separately under the MIT Licence — see LICENSE.

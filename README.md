@@ -91,4 +91,10 @@ Privacy Control.
 
 ## Licence
 
-Data: CC BY 4.0. Code: MIT. See `LICENSE.md`. Not legal advice.
+The data in this tracker is compiled from public sources, paraphrased with sources cited, and should be verified before being relied on.
+
+Data: CC BY 4.0 (see `DATA-LICENSE.md`). Code: MIT (see `LICENSE`). Not legal advice.
+
+## Credits
+
+Search is powered by [Pagefind](https://pagefind.app/) (MIT licence), a static full-text index built from the finished page. It runs entirely in the browser and is self-hosted in `pagefind/`.
