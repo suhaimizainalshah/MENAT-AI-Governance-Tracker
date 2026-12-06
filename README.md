@@ -6,6 +6,24 @@ Live site (once GitHub Pages is on): https://suhaimizainalshah.github.io/MENAT-A
 
 A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and the [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker), by AI Benar Advisory.
 
+## Ask an AI about this tracker
+
+[Benar Tanya](https://benar-tanya.suhaimizainalshah.workers.dev/mcp) is a public MCP server over this tracker and the [ASEAN AI Governance Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker). Ask it a question in plain language and it answers from verified tracker records, with a source link for each one. If nothing matches, it says so and stays silent. Free to use, rate limited to 60 requests a minute per visitor.
+
+Add it to Claude Desktop, VS Code or Cursor with this block:
+
+```json
+{
+  "mcpServers": {
+    "benar-tanya": {
+      "url": "https://benar-tanya.suhaimizainalshah.workers.dev/mcp"
+    }
+  }
+}
+```
+
+VS Code and Cursor take the same block: add an MCP server with type `http` and the same URL.
+
 ## Coverage (version 0.1, checked 27 November 2026)
 
 - **Gulf Cooperation Council:** Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, United Arab Emirates.
