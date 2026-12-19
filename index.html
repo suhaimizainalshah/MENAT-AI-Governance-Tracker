@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- CSP: the only external script is GoatCounter (gc.zgo.at), and the only external fetches are its counting and public counter endpoints (*.goatcounter.com). Pagefind search runs on WebAssembly, so 'wasm-unsafe-eval' is allowed for script-src, as on the ASEAN and EU trackers. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.goatcounter.com; connect-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>MENAT AI Governance and Safety Tracker</title>
 <link rel="canonical" href="https://aibenar.dev/MENAT-AI-Governance-Tracker/">
 <meta property="og:url" content="https://aibenar.dev/MENAT-AI-Governance-Tracker/">
@@ -353,7 +356,7 @@ footer p{margin:.35rem 0;max-width:72ch}
 <footer>
   <div class="wrap">
     <p>An independent project by AI Benar Advisory, London. Not affiliated with any government. Nothing here is legal advice: check the primary source before relying on an entry.</p>
-    <p>This page sets no cookies. Visits are counted anonymously with GoatCounter, which records no personal data, and not at all if your browser sends Do Not Track or Global Privacy Control.</p>
+    <p>This page sets no cookies. Visits are counted anonymously with GoatCounter, which records no personal data, and not at all if your browser sends Do Not Track or Global Privacy Control. <a href="https://github.com/suhaimizainalshah/MENAT-AI-Governance-Tracker/blob/main/PRIVACY.md">Privacy notice</a>.</p>
     <p>Data licensed under CC BY 4.0: free to reuse with credit. <a href="#method">How to cite</a>. <a id="repo-link" href="#">Corrections and source code</a>.</p>
     <p><a href="https://benar-tanya.suhaimizainalshah.workers.dev/">Ask an AI about this tracker</a>: Benar Tanya answers questions from the records in this tracker, with a source for each answer.</p>
   </div>
@@ -455,7 +458,7 @@ footer p{margin:.35rem 0;max-width:72ch}
     var tags = '<p class="tags">' + r.countries.map(function (c) { return '<span class="ctry">' + esc(SHORT[c]) + '</span>'; }).join('') +
       '<span class="sep" aria-hidden="true"></span><span class="pill s-' + r.status + '">' + STATUS[r.status] + '</span>' +
       '<span class="force">' + FORCE[r.force] + '</span></p>';
-    var html = '<article class="rec" id="r-' + r.id + '"><div class="rec-date"><time datetime="' + r.date + '"><span class="d">' + dp.d + '</span> <span class="y">' + dp.y + '</span></time></div><div>' +
+    var html = '<article class="rec" id="r-' + esc(r.id) + '"><div class="rec-date"><time datetime="' + r.date + '"><span class="d">' + dp.d + '</span> <span class="y">' + dp.y + '</span></time></div><div>' +
       tags + '<h3>' + gloss(r.title, used) + '</h3><p>' + gloss(r.summary, used) + '</p>';
     if (r.response) html += '<p class="resp"><b>Official response.</b> ' + gloss(r.response, used) + '</p>';
     if (r.note) html += '<p class="caveat"><b>Note.</b> ' + gloss(r.note, used) + '</p>';
@@ -491,6 +494,7 @@ footer p{margin:.35rem 0;max-width:72ch}
      or strategy records arrive. */
   function overviewHTML() {
     var total = RECORDS.length;
+    var nPrimary = RECORDS.filter(function (r) { return r.source.tier === 'primary'; }).length;
     var inForce = RECORDS.filter(function (r) { return r.status === 'in_force' || r.status === 'decided'; }).length;
     var cells = DATA.compare.cells, codes = Object.keys(cells), nJur = DATA.countries.length;
     function levelCount(row, level) { return codes.filter(function (c) { return (cells[c][row] || {}).level === level; }).length; }
@@ -503,10 +507,10 @@ footer p{margin:.35rem 0;max-width:72ch}
     var sorted = RECORDS.slice().sort(function (a, b) { return sortKey(a.date).localeCompare(sortKey(b.date)); });
     var earliest = sorted[0], latest = sorted[sorted.length - 1];
     function shortDate(d) { var p = d.split('-'); if (p.length === 1) return p[0]; if (p.length === 2) return MONTHS[+p[1] - 1] + ' ' + p[0]; return longDate(d); }
-    function recLink(r) { return '<a href="#r-' + r.id + '">' + esc(r.title) + '</a>'; }
+    function recLink(r) { return '<a href="#r-' + esc(r.id) + '">' + esc(r.title) + '</a>'; }
     var bindingPartial = levelCount('binding', 'partial');
     var cards = [
-      [total, 'Verified records', 'Every record cites a primary source you can check.'],
+      [total, 'Verified records', nPrimary + ' of ' + total + ' records have a primary source so far; the rest cite a secondary source, each linked.'],
       [inForce, 'In force or decided', 'Rules and institutions already operating, not just promised.'],
       [levelCount('law', 'yes'), 'Comprehensive AI laws', lawDraft + ' are being drafted; ' + lawNone + ' jurisdictions have none.'],
       [strategies + ' of ' + nJur, 'National AI strategies', 'Jurisdictions with a published national AI strategy or plan.'],
@@ -515,7 +519,7 @@ footer p{margin:.35rem 0;max-width:72ch}
     var h = '<section class="overview" aria-labelledby="overview-q">' +
       '<h2 id="overview-q">Is AI in the Middle East and North Africa actually governed yet, or only announced?</h2>' +
       '<p class="answer">Governance is real but patchy: ' + inForce + ' of the ' + total + ' verified records are in force or decided, yet no jurisdiction has a comprehensive AI law, and the binding AI rules that do exist cover only slices of ' + bindingPartial + ' jurisdictions.</p>' +
-      '<p class="ov-src">Records run from ' + shortDate(earliest.date) + ' to ' + shortDate(latest.date) + ', each with its primary source. Last checked ' + longDate(META.verified) + '.</p>' +
+      '<p class="ov-src">Records run from ' + shortDate(earliest.date) + ' to ' + shortDate(latest.date) + ', each with its source linked (' + nPrimary + ' primary, ' + (total - nPrimary) + ' secondary). Last checked ' + longDate(META.verified) + '.</p>' +
       '<div class="statcards">' + cards.map(function (c) {
         return '<div class="stat"><div class="num">' + c[0] + '</div><div class="lab">' + c[1] + '</div><p>' + c[2] + '</p></div>';
       }).join('') + '</div>' +
@@ -526,7 +530,7 @@ footer p{margin:.35rem 0;max-width:72ch}
       '<li><b>Largest single cluster:</b> ' + recLink(RECORDS.filter(function (r) { return r.id === 'ae-stargate'; })[0]) + '.</li>' +
       '<li><b>Furthest horizon:</b> ' + recLink(RECORDS.filter(function (r) { return r.id === 'ae-strategy-2031'; })[0]) + ' — published in October 2017 and running to 2031.</li>' +
       '</ul>' +
-      '<p class="ov-note"><b>Verified:</b> all ' + total + ' records carry a primary source. <b>Backlog:</b> this tracker keeps no backlog file — items that cannot be verified are held back and never listed as records.</p></div>' +
+      '<p class="ov-note"><b>Verified:</b> ' + nPrimary + ' of ' + total + ' records have a primary source so far; the rest cite a secondary source (a law firm, a reputable outlet or a public register) and are being upgraded. <b>Backlog:</b> this tracker keeps no backlog file — items that cannot be verified are held back and never listed as records.</p></div>' +
       '</section>';
     return h;
   }
@@ -598,7 +602,7 @@ footer p{margin:.35rem 0;max-width:72ch}
       C.rows.forEach(function (row) {
         var v = C.cells[c.code][row[0]], used = {};
         var txt = gloss(v.text, used);
-        var inner = v.ref ? '<a href="#developments" data-goto="' + v.ref + '">' + txt + '</a>' : txt;
+        var inner = v.ref ? '<a href="#developments" data-goto="' + esc(v.ref) + '">' + txt + '</a>' : txt;
         h += '<td class="l-' + v.level + '"><span class="cell"><i class="mark" aria-hidden="true"></i><span><span class="sr">' + LV[v.level] + ': </span>' + inner + '</span></span></td>';
       });
       h += '</tr>';
