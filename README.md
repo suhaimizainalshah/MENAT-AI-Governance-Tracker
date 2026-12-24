@@ -4,7 +4,7 @@ A public, sourced record of AI governance and AI safety across the Middle East, 
 
 Live site (once GitHub Pages is on): https://suhaimizainalshah.github.io/MENAT-AI-Governance-Tracker/
 
-A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and the [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker), by AI Benar Advisory.
+A sister project to the [ASEAN AI Governance and Safety Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and the [EU AI Governance Tracker](https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker), by Suhaimi Zainal Shah (AI Benar Advisory).
 
 ## Ask an AI about this tracker
 
