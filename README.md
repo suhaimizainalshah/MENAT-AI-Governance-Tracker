@@ -24,7 +24,7 @@ Add it to Claude Desktop, VS Code or Cursor with this block:
 
 VS Code and Cursor take the same block: add an MCP server with type `http` and the same URL.
 
-## Coverage (version 0.1, checked 27 November 2026)
+## Coverage (version 0.1; records updated 24 December 2026, last full check 1 December 2026)
 
 - **Gulf Cooperation Council:** Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, United Arab Emirates.
 - **Wider MENAT:** Egypt, Israel, Jordan, Türkiye.
@@ -33,12 +33,13 @@ VS Code and Cursor take the same block: add an MCP server with type `http` and t
 
 ## Views
 
-- **All developments**, newest first, grouped by year, led by an at-a-glance question, answer, stat cards and records.
-- **Laws and policies**, grouped by jurisdiction, with each country's name in Arabic, Hebrew or Turkish.
-- **Compute**: chips, export licences, data centres and their resilience.
-- **Incidents**, each with the official response.
+- **All developments** (91), newest first, grouped by year, led by an at-a-glance question, answer, stat cards and records.
+- **Cases** (4), each with the official response.
+- **Policies** (77), grouped by jurisdiction, with each country's name in Arabic, Hebrew or Turkish.
+- **Compute** (10 primary records): chips, export licences, data centres and their resilience. The tab also lists 3 records themed "compute" that are counted under Cases (1) and Policies (2), so the list shows 13 while the tab count stays 10.
 - **Compare**: seven questions across twenty jurisdictions, each answer linking to its record.
-- **Method**: scope, source rules, glossary of short forms, citation, corrections.
+- **Visitors**: anonymous visit counts.
+- **Method**: scope, source rules, counting, glossary of short forms, citation, corrections.
 
 Filters: jurisdiction, status, topic, binding rules only, and search (in English or the local name). Short forms such as SDAIA or BIS explain themselves on hover, tap or keyboard focus. Light and dark themes. Works on phones.
 
@@ -61,15 +62,18 @@ Filters: jurisdiction, status, topic, binding rules only, and search (in English
 The tracker is checked **monthly** for now: `meta.update_every_days` in `data/tracker.json` is `30`. Use `7` for weekly, `14` for every two
 weeks or `91` for quarterly. (The ASEAN tracker is checked weekly and the EU tracker every two weeks.)
 
-**After every check, change `meta.verified` to that day's date, even if nothing changed.** The page then says "Updated weekly. Last checked
-[date]; next check due by [date]". If a check is late (for monthly, more than 15 days past the due date), the page shows a notice at the top,
-by itself, worked out from the date on the reader's own device: "This tracker is overdue for its monthly check… some recent developments may
-be missing." Nobody needs to remember to add it, and it disappears as soon as `meta.verified` is updated and the page rebuilt.
+Two dates are kept apart. `meta.updated` is the day records were last added or changed; `meta.verified` is the day of the last
+**full** check of all records. Adding records between full checks moves only `meta.updated` — the page then says "Records updated
+[date]; last full check [date]", and never claims the newer date was a full verification. **After every full check, change
+`meta.verified` to that day's date, even if nothing changed** (and `meta.updated` too, if records changed). If a full check is late
+(for monthly, more than 15 days past the due date), the page shows a notice at the top, by itself, worked out from the date on the
+reader's own device: "This tracker is overdue for its monthly full check… some recent developments may be missing." Nobody needs to
+remember to add it, and it disappears as soon as `meta.verified` is updated and the page rebuilt.
 
 ## Adding or correcting a record
 
 1. Edit `data/tracker.json`. Each record needs: `id`, `type` (`policy`, `compute` or `case`), `countries` (codes), `date` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `title`, `summary` (in your own words), `status`, `force`, `body`, `themes` and a `source` with `publisher`, `url` (https) and `tier` (`primary` or `secondary`). Incidents also need `response`. Use `note` for caveats, and `also` for further sources.
-2. Run `python3 build.py`. It stops with a clear message if anything is wrong.
+2. Set `meta.updated` to today; leave `meta.verified` alone unless this was a full check of all records. Run `python3 build.py`. It stops with a clear message if anything is wrong.
 3. Commit both `data/tracker.json` and the rebuilt `index.html`.
 
 The build has no build date in it, so the same data always produces the same page, and the build check compares exactly.

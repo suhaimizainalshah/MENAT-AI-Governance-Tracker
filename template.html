@@ -106,6 +106,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tab:hover{color:var(--ink)}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--saffron-bright)}
 .tab .n{font-weight:500;color:var(--muted);margin-left:.3rem;font-variant-numeric:tabular-nums}
+.abbr-tip{margin:0 0 .7rem;font-size:.85rem;color:var(--muted)}
+.abbr-demo{text-decoration:underline dotted;text-underline-offset:3px}
+.poc{background:var(--band);border:1px solid var(--rule);border-left:4px solid var(--muted);border-radius:6px;padding:.7rem 1rem;margin:1.25rem 0 0;font-size:.93rem}
+.browse-all{margin:.5rem 0 0;font-size:.9rem}
+.mast .browse-all a{color:#f3e1e4}
+.filters-heading{display:none;font:700 1.05rem/1.3 var(--sans);margin:0 0 1rem}
+@media (min-width:960px){.filters-heading{display:block}}
 
 /* Layout */
 .layout{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:1.5rem 0 4rem}
@@ -170,7 +177,7 @@ select{width:100%;font:inherit;padding:.55rem .6rem;border:1.5px solid var(--rul
 .records li::marker{color:var(--saffron)}
 .ov-note{font-size:.92rem;color:var(--muted);max-width:70ch;margin:.8rem 0 0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}
-.chip{font:600 .85rem/1 var(--sans);display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .65rem;border-radius:999px;background:var(--lapis-soft);color:var(--ink);border:0;cursor:pointer}
+.chip{font:600 .85rem/1 var(--sans);display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .7rem;border-radius:999px;background:var(--lapis-soft);color:var(--ink);border:1.5px solid var(--rule);cursor:pointer}
 .chip span[aria-hidden]{font-size:1rem;line-height:.8}
 .year{font:600 1.05rem/1 var(--serif);color:var(--muted);margin:1.75rem 0 .2rem;padding-bottom:.45rem;border-bottom:1px solid var(--rule);font-variant-numeric:oldstyle-nums}
 .year:first-of-type{margin-top:.5rem}
@@ -309,6 +316,7 @@ footer p{margin:.35rem 0;max-width:72ch}
         <p class="lede">A public record of how governments across the Middle East, North Africa and Türkiye (MENAT) govern AI: the rules, the institutions, the computing build-out, and the incidents that tested them.</p>
         <p class="meta-line" id="meta-line"></p>
         <div id="search" role="search" aria-label="Search the tracker"></div>
+        <p class="browse-all"><a href="rows.html">Browse all entries as text</a></p>
       </div>
     </div>
   </div>
@@ -317,16 +325,19 @@ footer p{margin:.35rem 0;max-width:72ch}
 <div class="tabbar">
   <div class="wrap">
     <div class="tabs" role="tablist" aria-label="Views" id="tabs"></div>
+    <p class="abbr-tip">Words with a <span class="abbr-demo">dotted underline</span> are short forms or organisations. Hover over one to see what it means, or tap it on a touchscreen. The <a href="#method">Method tab</a> lists them all.</p>
   </div>
 </div>
 
 <main id="main" class="wrap">
   <div class="overdue" id="overdue" role="status" hidden></div>
+  <p class="poc"><strong>Proof of concept, version <span id="poc-version">0.1</span>.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#method">Method tab</a> shows coverage.</p>
   <div class="layout" id="layout">
     <aside class="rail" aria-label="Filters">
       <details id="filters-box">
         <summary>Filters <span class="sr">(show or hide)</span></summary>
         <div class="filters">
+          <h2 class="filters-heading">Filters</h2>
           <div class="fgroup">
             <label class="flabel" for="q">Search</label>
             <input class="search" id="q" type="search" placeholder="Law, body or topic" autocomplete="off">
@@ -405,11 +416,16 @@ footer p{margin:.35rem 0;max-width:72ch}
     chips: 'Chips', 'export-controls': 'Export controls', 'data-centres': 'Data centres', resilience: 'Resilience', investment: 'Investment',
     'legal-practice': 'Courts and legal practice', regional: 'Regional cooperation', military: 'Military uses'
   };
+  /* Tab counts partition the records by primary type (Cases + Policies + Compute = All developments).
+     The Compute list also shows records from the other tabs that are themed 'compute'; its count stays
+     the primary compute count, and the Method tab explains the overlap. */
   var TABS = [
     ['developments', 'All developments', function () { return RECORDS; }],
-    ['policies', 'Laws and policies', function () { return RECORDS.filter(function (r) { return r.type === 'policy'; }); }],
-    ['compute', 'Compute', function () { return RECORDS.filter(function (r) { return r.type === 'compute' || r.themes.indexOf('compute') > -1; }); }],
-    ['cases', 'Incidents', function () { return RECORDS.filter(function (r) { return r.type === 'case'; }); }],
+    ['cases', 'Cases', function () { return RECORDS.filter(function (r) { return r.type === 'case'; }); }],
+    ['policies', 'Policies', function () { return RECORDS.filter(function (r) { return r.type === 'policy'; }); }],
+    ['compute', 'Compute',
+      function () { return RECORDS.filter(function (r) { return r.type === 'compute' || r.themes.indexOf('compute') > -1; }); },
+      function () { return RECORDS.filter(function (r) { return r.type === 'compute'; }).length; }],
     ['compare', 'Compare', null],
     ['visitors', 'Visitors', null],
     ['method', 'Method', null]
@@ -491,7 +507,7 @@ footer p{margin:.35rem 0;max-width:72ch}
     developments: 'Everything in the tracker, newest first: laws, drafts, strategies, new institutions, computing deals and incidents.',
     policies: 'Laws, drafts, strategies, guidance and new bodies, grouped by jurisdiction. Binding rules are marked, so guidance isn’t mistaken for law.',
     compute: 'The Gulf has become a major site for AI computing. This view follows the chips, the export licences that allow them in, the data centres being built, and what happened when those data centres came under attack.',
-    cases: 'Incidents involving AI, and how officials and courts responded. This list is short so far: it grows as cases are verified, not as they are rumoured.'
+    cases: 'Cases involving AI, and how officials and courts responded. This list is short so far: it grows as cases are verified, not as they are rumoured.'
   };
 
   /* At a glance: question, one-sentence answer, stat cards, records. Every number is worked out from the data at render time, never hard-coded,
@@ -507,7 +523,8 @@ footer p{margin:.35rem 0;max-width:72ch}
     function levelCount(row, level) { return codes.filter(function (c) { return (cells[c][row] || {}).level === level; }).length; }
     var strategies = levelCount('strategy', 'yes');
     var lawDraft = levelCount('law', 'draft'), lawNone = levelCount('law', 'none');
-    var compute = RECORDS.filter(function (r) { return r.type === 'compute' || r.themes.indexOf('compute') > -1; }).length;
+    var compute = RECORDS.filter(function (r) { return r.type === 'compute'; }).length;
+    var computeThemed = RECORDS.filter(function (r) { return r.type !== 'compute' && r.themes.indexOf('compute') > -1; }).length;
     var perCountry = {};
     RECORDS.forEach(function (r) { r.countries.forEach(function (c) { perCountry[c] = (perCountry[c] || 0) + 1; }); });
     var topCode = Object.keys(perCountry).sort(function (a, b) { return perCountry[b] - perCountry[a]; })[0];
@@ -521,12 +538,12 @@ footer p{margin:.35rem 0;max-width:72ch}
       [inForce, 'In force or decided', 'Rules and institutions already operating, not just promised.'],
       [levelCount('law', 'yes'), 'Comprehensive AI laws', lawDraft + ' are being drafted; ' + lawNone + ' jurisdictions have none.'],
       [strategies + ' of ' + nJur, 'National AI strategies', 'Jurisdictions with a published national AI strategy or plan.'],
-      [compute, 'Compute records', 'Chips, export licences and data centres, including the 1 GW Stargate UAE cluster.']
+      [compute, 'Compute records', 'Chips, export licences and data centres, including the 1 GW Stargate UAE cluster. The Compute tab also lists ' + computeThemed + ' themed records counted under Cases and Policies.']
     ];
     var h = '<section class="overview" aria-labelledby="overview-q">' +
       '<h2 id="overview-q">Is AI in the Middle East and North Africa actually governed yet, or only announced?</h2>' +
       '<p class="answer">Governance is real but patchy: ' + inForce + ' of the ' + total + ' verified records are in force or decided, yet no jurisdiction has a comprehensive AI law, and the binding AI rules that do exist cover only slices of ' + bindingPartial + ' jurisdictions.</p>' +
-      '<p class="ov-src">Records run from ' + shortDate(earliest.date) + ' to ' + shortDate(latest.date) + ', each with its source linked (' + nPrimary + ' primary, ' + (total - nPrimary) + ' secondary). Last checked ' + longDate(META.verified) + '.</p>' +
+      '<p class="ov-src">Records run from ' + shortDate(earliest.date) + ' to ' + shortDate(latest.date) + ', each with its source linked (' + nPrimary + ' primary, ' + (total - nPrimary) + ' secondary). Records updated ' + longDate(META.updated || META.verified) + '; last full check ' + longDate(META.verified) + '.</p>' +
       '<div class="statcards">' + cards.map(function (c) {
         return '<div class="stat"><div class="num">' + c[0] + '</div><div class="lab">' + c[1] + '</div><p>' + c[2] + '</p></div>';
       }).join('') + '</div>' +
@@ -546,7 +563,11 @@ footer p{margin:.35rem 0;max-width:72ch}
     var base = TABS.filter(function (t) { return t[0] === tabKey; })[0][2]();
     var list = base.filter(matches).sort(function (a, b) { return sortKey(b.date).localeCompare(sortKey(a.date)); });
     var title = TABS.filter(function (t) { return t[0] === tabKey; })[0][1];
-    var h = '<div class="results-head"><h2>' + title + '</h2><p class="count">' + (list.length === base.length ? list.length + ' records' : 'Showing ' + list.length + ' of ' + base.length) + '</p></div>' +
+    var primary = tabKey === 'compute' ? base.filter(function (r) { return r.type === 'compute'; }).length : base.length;
+    var countText = list.length === base.length
+      ? (tabKey === 'compute' ? primary + ' primary records, plus ' + (base.length - primary) + ' themed' : list.length + ' records')
+      : 'Showing ' + list.length + ' of ' + base.length + (tabKey === 'compute' ? ' listed records' : '');
+    var h = '<div class="results-head"><h2>' + title + '</h2><p class="count">' + countText + '</p></div>' +
       '<p class="intro">' + INTROS[tabKey] + '</p>' + chipsHTML();
     if (!list.length) {
       h += '<div class="empty"><p><strong>No records match these filters.</strong></p><p>Remove a filter above, or <button type="button" class="clear" data-clear-all>clear all filters</button>.</p></div>';
@@ -574,8 +595,8 @@ footer p{margin:.35rem 0;max-width:72ch}
   var SUBGROUPS = {};   // member lists from the data's group field — one source of truth
   DATA.countries.forEach(function (c) { (SUBGROUPS[c.group] = SUBGROUPS[c.group] || []).push(c.code); });
   var GCC = SUBGROUPS['GCC'];
-  var MAP_METRICS = [{ key: 'policies', label: 'Laws and policies', one: 'law or policy', many: 'laws and policies' },
-    { key: 'compute', label: 'Compute', one: 'compute record', many: 'compute records' }, { key: 'cases', label: 'Incidents', one: 'incident', many: 'incidents' }];
+  var MAP_METRICS = [{ key: 'policies', label: 'Policies', one: 'policy', many: 'policies' },
+    { key: 'compute', label: 'Compute', one: 'compute record', many: 'compute records' }, { key: 'cases', label: 'Cases', one: 'case', many: 'cases' }];
   var mapMetric = 'total';
   function mapCounts() {          // from the records themselves, never hard-coded; a record about all six Gulf states also counts on the GCC tile
     var c = { GCC: { policies: 0, compute: 0, cases: 0, total: 0 } };
@@ -631,9 +652,10 @@ footer p{margin:.35rem 0;max-width:72ch}
       '<li>Summaries are written in plain English, not copied from the source.</li>' +
       '<li>Where sources disagree, the record says so in a note, and the tracker records the more cautious status until an official source settles it. Bahrain’s draft AI law is the main example.</li>' +
       '<li><strong>Binding</strong> means a law or regulation that can be enforced; guidance, ethics principles and strategies are marked as such, because the difference matters to anyone relying on them.</li>' +
-      '<li>All records were last checked on ' + longDate(META.verified) + '. The tracker is checked ' + cadence + ': if a check is late, a notice at the top of the page says so, automatically.</li></ul>' +
+      '<li><strong>Counting:</strong> each record has one primary type, and the tab counts add up that way: Cases, Policies and Compute together make up All developments. The Compute tab also lists ' + RECORDS.filter(function (r) { return r.type !== 'compute' && r.themes.indexOf('compute') > -1; }).length + ' records themed “compute” that are counted under their primary tabs (' + RECORDS.filter(function (r) { return r.type === 'policy' && r.themes.indexOf('compute') > -1; }).length + ' policies and ' + RECORDS.filter(function (r) { return r.type === 'case' && r.themes.indexOf('compute') > -1; }).length + ' case), so the Compute list is longer than its tab count.</li>' +
+      '<li>Records were updated on ' + longDate(META.updated || META.verified) + '; the last full check of all records was on ' + longDate(META.verified) + '. The tracker is checked ' + cadence + ': if a full check is late, a notice at the top of the page says so, automatically.</li></ul>' +
       '<h3>Short forms</h3><p>Underlined short forms explain themselves when you hover, tap or move to them with the keyboard.</p><dl class="gloss">' + gl + '</dl>' +
-      '<h3>How to cite</h3><p class="cite">' + esc(META.title) + ', version ' + esc(META.version) + ', AI Benar Advisory, checked ' + longDate(META.verified) + '. Licensed under CC BY 4.0.</p>' +
+      '<h3>How to cite</h3><p class="cite">' + esc(META.title) + ', version ' + esc(META.version) + ', AI Benar Advisory, records updated ' + longDate(META.updated || META.verified) + '; last full check ' + longDate(META.verified) + '. Licensed under CC BY 4.0.</p>' +
       '<h3>Corrections</h3><p>Spotted an error, or a development that’s missing? Open an issue on the <a class="ext" href="' + esc(META.repo) + '/issues" target="_blank" rel="noopener noreferrer">tracker’s GitHub page<span class="sr"> (opens in a new tab)</span></a>, with a link to the source.</p>' +
       '<h3>Independence</h3><p>An independent project, not affiliated with or funded by any government or company named here. It records what governments and companies have done and said; it does not rank countries or take sides in the region’s conflicts.</p>' +
       '</div>';
@@ -718,8 +740,8 @@ footer p{margin:.35rem 0;max-width:72ch}
 
   function renderTabs() {
     $('#tabs').innerHTML = TABS.map(function (t) {
-      var n = t[2] ? t[2]().length : null;
-      return '<button type="button" role="tab" class="tab" id="tab-' + t[0] + '" aria-selected="' + (state.tab === t[0]) + '" aria-controls="view" data-tab="' + t[0] + '">' + t[1] +
+      var n = t[3] ? t[3]() : (t[2] ? t[2]().length : null);
+      return '<button type="button" role="tab" class="tab" id="tab-' + t[0] + '" aria-selected="' + (state.tab === t[0]) + '" aria-controls="view" data-tab="' + t[0] + '"' + (n !== null ? ' aria-label="' + t[1] + ', ' + n + ' records"' : '') + '>' + t[1] +
         (n !== null ? '<span class="n">' + n + '</span>' : '') + '</button>';
     }).join('');
   }
@@ -862,11 +884,12 @@ footer p{margin:.35rem 0;max-width:72ch}
   var due = addDays(META.verified, every);
   var ageDays = Math.floor((Date.now() - new Date(META.verified + 'T12:00:00Z').getTime()) / 86400000);
   var grace = Math.max(3, Math.round(every / 2));                 // a weekly check may be up to 3 days late before the notice shows
-  $('#meta-line').textContent = RECORDS.length + ' records across ' + jurisdictions + ' jurisdictions, each with a source you can check. Updated ' + cadence +
-    '. Last checked ' + longDate(META.verified) + (ageDays <= every + grace ? '; next check due by ' + longDate(due) : '') + '. Version ' + META.version + '.';
+  $('#meta-line').textContent = RECORDS.length + ' records across ' + jurisdictions + ' jurisdictions, each with a source you can check. Records updated ' + longDate(META.updated || META.verified) +
+    '; last full check ' + longDate(META.verified) + '. Checked ' + cadence + (ageDays <= every + grace ? '; next full check due by ' + longDate(due) : '') + '. Version ' + META.version + '.';
+  var pocV = document.getElementById('poc-version'); if (pocV) pocV.textContent = META.version;
   if (ageDays > every + grace) {
     var o = $('#overdue'); o.hidden = false;
-    o.innerHTML = '<b>This tracker is overdue for its ' + esc(cadence) + ' check.</b> It was last checked on ' + esc(longDate(META.verified)) + ' (' + ageDays +
+    o.innerHTML = '<b>This tracker is overdue for its ' + esc(cadence) + ' full check.</b> Records were updated on ' + esc(longDate(META.updated || META.verified)) + '; the last full check was on ' + esc(longDate(META.verified)) + ' (' + ageDays +
       ' days ago), so some recent developments may be missing. Check the sources for anything newer.';
   }
   $('#repo-link').href = META.repo;
