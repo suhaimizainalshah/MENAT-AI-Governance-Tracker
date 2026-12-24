@@ -2715,31 +2715,6 @@
    "note": "A call for expressions of interest. It creates no duties for AI providers."
   },
   {
-   "id": "sa-sdaia-layers-study",
-   "type": "policy",
-   "countries": [
-    "SA"
-   ],
-   "date": "2026-12-23",
-   "title": "SDAIA study on the layers of artificial intelligence",
-   "summary": "The Saudi Data and AI Authority published a reference study that describes AI in six layers, with governance, safety and security running across all of them.",
-   "status": "in_force",
-   "force": "guidance",
-   "body": "SDAIA",
-   "themes": [
-    "safety",
-    "ethics"
-   ],
-   "source": {
-    "publisher": "Saudi Press Agency",
-    "url": "https://www.spa.gov.sa/en/N2763334",
-    "tier": "primary",
-    "title": ""
-   },
-   "also": [],
-   "note": "A reference document, not a rule. Included because it sets out the authority’s view of governance and safety."
-  },
-  {
    "id": "waico-council-first-session",
    "type": "policy",
    "countries": [
