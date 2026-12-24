@@ -93,7 +93,7 @@ h1{font:700 clamp(1.6rem,3.4vw,2.25rem)/1.15 var(--serif);margin:0;letter-spacin
 h1 a{text-decoration:none}
 h1 a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .lede{margin:.7rem 0 0;max-width:62ch;font-size:1.06rem;color:#f3e1e4}
-.meta-line{margin:.8rem 0 0;font-size:.92rem;color:#e8d0d5}
+.meta-line{margin:.8rem 0 0;font-size:.92rem;color:#e8d0d5;line-height:1.55}.meta-line .meta-counts,.meta-line .meta-status{display:block}.meta-line .meta-counts{font-weight:600;color:#fff}
 .theme-btn{font:inherit;font-weight:600;color:#f3f6fb;background:transparent;border:1.5px solid rgba(243,246,251,.55);border-radius:999px;padding:.32rem .85rem;cursor:pointer}
 .theme-btn:hover{border-color:#f3f6fb}
 
@@ -161,7 +161,7 @@ select{width:100%;font:inherit;padding:.55rem .6rem;border:1.5px solid var(--rul
 .count{color:var(--muted);font-size:.95rem;margin:0}
 .intro{color:var(--muted);max-width:68ch;margin:.25rem 0 1.25rem}
 
-/* At a glance: the question, the one-sentence answer, the stat cards, the records. Shown only on the unfiltered All developments view. */
+/* At a glance: the question, the one-sentence answer, the stat cards, the records. Shown only on the unfiltered Overview view. */
 .overview{margin:0 0 1.75rem;padding-bottom:1.5rem;border-bottom:1px solid var(--rule)}
 .overview h2{font:600 1.5rem/1.25 var(--serif);margin:0 0 .5rem;max-width:30ch;text-wrap:balance}
 .overview .answer{font-size:1.08rem;max-width:68ch;margin:.4rem 0 .35rem}
@@ -314,7 +314,7 @@ footer p{margin:.35rem 0;max-width:72ch}
       <div>
         <h1><a href="#developments" id="home-link">MENAT AI Governance and Safety Tracker</a></h1>
         <p class="lede">A public record of how governments across the Middle East, North Africa and Türkiye (MENAT) govern AI: the rules, the institutions, the computing build-out, and the incidents that tested them.</p>
-        <p class="meta-line" id="meta-line"></p>
+        <p class="meta-line"><span class="meta-counts" id="meta-counts"></span><span class="meta-status" id="meta-status"></span></p>
         <div id="search" role="search" aria-label="Search the tracker"></div>
         <p class="browse-all"><a href="rows.html">Browse all entries as text</a></p>
       </div>
@@ -331,7 +331,7 @@ footer p{margin:.35rem 0;max-width:72ch}
 
 <main id="main" class="wrap">
   <div class="overdue" id="overdue" role="status" hidden></div>
-  <p class="poc"><strong>Proof of concept, version <span id="poc-version">0.1</span>.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#method">Method tab</a> shows coverage.</p>
+  <p class="poc"><strong>Proof of concept.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#method">Method tab</a> shows coverage.</p>
   <div class="layout" id="layout">
     <aside class="rail" aria-label="Filters">
       <details id="filters-box">
@@ -416,11 +416,11 @@ footer p{margin:.35rem 0;max-width:72ch}
     chips: 'Chips', 'export-controls': 'Export controls', 'data-centres': 'Data centres', resilience: 'Resilience', investment: 'Investment',
     'legal-practice': 'Courts and legal practice', regional: 'Regional cooperation', military: 'Military uses'
   };
-  /* Tab counts partition the records by primary type (Cases + Policies + Compute = All developments).
+  /* Tab counts partition the records by primary type (Cases + Policies + Compute = Overview).
      The Compute list also shows records from the other tabs that are themed 'compute'; its count stays
      the primary compute count, and the Method tab explains the overlap. */
   var TABS = [
-    ['developments', 'All developments', function () { return RECORDS; }],
+    ['developments', 'Overview', function () { return RECORDS; }],
     ['cases', 'Cases', function () { return RECORDS.filter(function (r) { return r.type === 'case'; }); }],
     ['policies', 'Policies', function () { return RECORDS.filter(function (r) { return r.type === 'policy'; }); }],
     ['compute', 'Compute',
@@ -652,7 +652,7 @@ footer p{margin:.35rem 0;max-width:72ch}
       '<li>Summaries are written in plain English, not copied from the source.</li>' +
       '<li>Where sources disagree, the record says so in a note, and the tracker records the more cautious status until an official source settles it. Bahrain’s draft AI law is the main example.</li>' +
       '<li><strong>Binding</strong> means a law or regulation that can be enforced; guidance, ethics principles and strategies are marked as such, because the difference matters to anyone relying on them.</li>' +
-      '<li><strong>Counting:</strong> each record has one primary type, and the tab counts add up that way: Cases, Policies and Compute together make up All developments. The Compute tab also lists ' + RECORDS.filter(function (r) { return r.type !== 'compute' && r.themes.indexOf('compute') > -1; }).length + ' records themed “compute” that are counted under their primary tabs (' + RECORDS.filter(function (r) { return r.type === 'policy' && r.themes.indexOf('compute') > -1; }).length + ' policies and ' + RECORDS.filter(function (r) { return r.type === 'case' && r.themes.indexOf('compute') > -1; }).length + ' case), so the Compute list is longer than its tab count.</li>' +
+      '<li><strong>Counting:</strong> each record has one primary type, and the tab counts add up that way: Cases, Policies and Compute together make up the Overview total. The Compute tab also lists ' + RECORDS.filter(function (r) { return r.type !== 'compute' && r.themes.indexOf('compute') > -1; }).length + ' records themed “compute” that are counted under their primary tabs (' + RECORDS.filter(function (r) { return r.type === 'policy' && r.themes.indexOf('compute') > -1; }).length + ' policies and ' + RECORDS.filter(function (r) { return r.type === 'case' && r.themes.indexOf('compute') > -1; }).length + ' case), so the Compute list is longer than its tab count.</li>' +
       '<li>Records were updated on ' + longDate(META.updated || META.verified) + '; the last full check of all records was on ' + longDate(META.verified) + '. The tracker is checked ' + cadence + ': if a full check is late, a notice at the top of the page says so, automatically.</li></ul>' +
       '<h3>Short forms</h3><p>Underlined short forms explain themselves when you hover, tap or move to them with the keyboard.</p><dl class="gloss">' + gl + '</dl>' +
       '<h3>How to cite</h3><p class="cite">' + esc(META.title) + ', version ' + esc(META.version) + ', AI Benar Advisory, records updated ' + longDate(META.updated || META.verified) + '; last full check ' + longDate(META.verified) + '. Licensed under CC BY 4.0.</p>' +
@@ -884,9 +884,9 @@ footer p{margin:.35rem 0;max-width:72ch}
   var due = addDays(META.verified, every);
   var ageDays = Math.floor((Date.now() - new Date(META.verified + 'T12:00:00Z').getTime()) / 86400000);
   var grace = Math.max(3, Math.round(every / 2));                 // a weekly check may be up to 3 days late before the notice shows
-  $('#meta-line').textContent = RECORDS.length + ' records across ' + jurisdictions + ' jurisdictions, each with a source you can check. Records updated ' + longDate(META.updated || META.verified) +
+  $('#meta-counts').textContent = RECORDS.length + ' records · ' + jurisdictions + ' jurisdictions · each with a source you can check';
+  $('#meta-status').textContent = 'Records updated ' + longDate(META.updated || META.verified) +
     '; last full check ' + longDate(META.verified) + '. Checked ' + cadence + (ageDays <= every + grace ? '; next full check due by ' + longDate(due) : '') + '. Version ' + META.version + '.';
-  var pocV = document.getElementById('poc-version'); if (pocV) pocV.textContent = META.version;
   if (ageDays > every + grace) {
     var o = $('#overdue'); o.hidden = false;
     o.innerHTML = '<b>This tracker is overdue for its ' + esc(cadence) + ' full check.</b> Records were updated on ' + esc(longDate(META.updated || META.verified)) + '; the last full check was on ' + esc(longDate(META.verified)) + ' (' + ageDays +
