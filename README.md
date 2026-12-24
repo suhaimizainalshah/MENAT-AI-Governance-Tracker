@@ -28,7 +28,7 @@ VS Code and Cursor take the same block: add an MCP server with type `http` and t
 
 - **Gulf Cooperation Council:** Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, United Arab Emirates.
 - **Wider MENAT:** Egypt, Israel, Jordan, Türkiye.
-- **56 records:** 47 laws and policies, 6 compute, 3 incidents. 21 have a primary source; the rest link to a reputable secondary source and are marked as such.
+- **91 records (24 December 2026):** 77 laws and policies, 10 compute, 4 incidents. 31 have a primary source; the rest link to a reputable secondary source and are marked as such.
 - **Not yet covered:** Iran, Iraq, Lebanon, Palestine, Syria, Yemen, North Africa beyond Egypt, and military uses of AI.
 
 ## Views

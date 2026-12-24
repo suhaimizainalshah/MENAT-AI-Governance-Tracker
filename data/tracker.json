@@ -207,7 +207,7 @@
      "title": ""
     }
    ],
-   "note": "Sources differ on enforcement: one register says certification for high-risk processing is under way in 2026, another says full enforcement began in January 2026."
+   "note": "Sources differ on enforcement: one register says certification for high-risk processing is under way in 2026, another says full enforcement began in January 2026. Amended on 22 December 2026, see ae-difc-dp-regs-2026."
   },
   {
    "id": "ae-pdpl",
@@ -2593,6 +2593,159 @@
    ],
    "title": "Maroc IA 2030 roadmap (“AI Made in Morocco”)",
    "type": "policy"
+  },
+  {
+   "id": "tr-bik-ai-content",
+   "type": "policy",
+   "countries": [
+    "TR"
+   ],
+   "date": "2026-12-19",
+   "title": "Official advertising rules bar automatic AI news content",
+   "summary": "Newspapers and internet news sites covered by Türkiye’s official advertising rules may not have their content produced automatically by any program, software, AI or similar system. Content passed on this way without professional and intellectual work does not count as original.",
+   "status": "in_force",
+   "force": "binding",
+   "body": "Press Advertising Agency (BİK)",
+   "themes": [
+    "misinformation",
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "Official Gazette No. 33465 (Turkish)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Press Advertising Agency (Turkish)",
+     "url": "https://bik.gov.tr/kurumsal-haberler/resmi-ilan-ve-reklam-yonetmeligine-iliskin-duzenlemeler-resmi-gazetede-yayimlandi/",
+     "tier": "primary",
+     "title": ""
+    }
+   ],
+   "note": "Article 24(3), in force on publication; other articles start on 1 January and 1 July 2027. The agency’s FAQ says AI-assisted content still counts when a journalist contributes to it."
+  },
+  {
+   "id": "tr-bill-content-detection",
+   "type": "policy",
+   "countries": [
+    "TR"
+   ],
+   "date": "2026-12-21",
+   "title": "Bill to create an AI and Digital Content Detection Institution (2/4182)",
+   "summary": "An opposition member’s bill would set up a public institution for AI and digital content detection. It was referred on 24 December 2026 to the Digital Media Commission and four other committees.",
+   "status": "proposed",
+   "force": "binding",
+   "body": "Grand National Assembly",
+   "themes": [
+    "institutions",
+    "deepfakes"
+   ],
+   "source": {
+    "publisher": "Grand National Assembly (Turkish)",
+    "url": "https://www.tbmm.gov.tr/Yasama/KanunTeklifi/86c97923-604b-4d80-b075-01a29905d622",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [],
+   "note": "First signatory Selçuk Özdağ. Separate from bills 2/2234 and 2/3358."
+  },
+  {
+   "id": "ae-difc-dp-regs-2026",
+   "type": "policy",
+   "countries": [
+    "AE"
+   ],
+   "date": "2026-12-22",
+   "title": "DIFC updates its data protection rules for AI systems",
+   "summary": "The Dubai International Financial Centre enacted changes to Regulation 10 and a new Regulation 11 on accreditation and certification. They separate the duties of providers, deployers and operators, and add audit and certification requirements for systems that infer information about people from personal data.",
+   "status": "decided",
+   "force": "binding",
+   "body": "DIFC Commissioner of Data Protection",
+   "themes": [
+    "data",
+    "binding-ai"
+   ],
+   "source": {
+    "publisher": "DIFC",
+    "url": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [],
+   "note": "Applies only inside the DIFC free zone. Certification for inferential processing is required from 1 January 2028. Based on the DIFC announcement; the full text and general commencement date were not checked."
+  },
+  {
+   "id": "ma-cndp-ai-harness",
+   "type": "policy",
+   "countries": [
+    "MA"
+   ],
+   "date": "2026-12-22",
+   "title": "CNDP call on safeguards for AI systems using personal data",
+   "summary": "Morocco’s data protection authority invited organisations to help study the “harness” mechanisms that AI systems, including large language models and agentic AI, should respect when they use personal data. The results may feed a formal CNDP deliberation. Submissions close on 31 January 2027.",
+   "status": "drafting",
+   "force": "guidance",
+   "body": "CNDP",
+   "themes": [
+    "data",
+    "safety"
+   ],
+   "source": {
+    "publisher": "CNDP (French)",
+    "url": "https://www.cndp.ma/avis-dappel-a-manifestation-dinteret/",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "CNDP call document (French)",
+     "url": "https://www.cndp.ma/wp-content/uploads/2026/12/AMI-CNDP-Harnais-IA.pdf",
+     "tier": "primary",
+     "title": ""
+    },
+    {
+     "publisher": "Medias24",
+     "url": "https://medias24.com/2026/12/24/la-cndp-lance-un-ami-pour-encadrer-lusage-des-donnees-personnelles-par-lia-1806965/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "A call for expressions of interest. It creates no duties for AI providers."
+  },
+  {
+   "id": "waico-council-first-session",
+   "type": "policy",
+   "countries": [
+    "OM",
+    "DZ"
+   ],
+   "date": "2026-12-19",
+   "title": "World AI Cooperation Organization holds its first Council session",
+   "summary": "The first Council session, in Shanghai, adopted rules of procedure and secretariat regulations and appointed Dr Shen Ji as the first Secretary General. Oman and Algeria took part.",
+   "status": "in_force",
+   "force": "institution",
+   "body": "World AI Cooperation Organization",
+   "themes": [
+    "institutions",
+    "regional"
+   ],
+   "source": {
+    "publisher": "Foreign Ministry of Oman",
+    "url": "https://www.fm.gov.om/en/68977/",
+    "tier": "primary",
+    "title": ""
+   },
+   "also": [
+    {
+     "publisher": "Salon de l’Algérie",
+     "url": "https://salondelalgerie.com/intelligence-artificielle-lalgerie-a-la-premiere-session-ordinaire-de-la-waico/",
+     "tier": "secondary",
+     "title": ""
+    }
+   ],
+   "note": "Oman ratified the founding agreement by Royal Decree 123/2026. Algeria’s part rests on a secondary source. Other countries in the region may also be members; this was not checked."
   }
  ],
  "compare": {
