@@ -1,0 +1,31 @@
+# Validate the tracker data on every pull request that touches it.
+# scripts/check_data.py checks fields, dates, statuses and links;
+# scripts/check_record_text.py flags instruction-like record text,
+# checks the README counts against the data, and validates the
+# backlog. Neither job commits anything; they only fail the PR.
+name: Validate data
+
+on:
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'README.md'
+      - 'scripts/check_data.py'
+      - 'scripts/check_record_text.py'
+      - '.github/workflows/validate-data.yml'
+  workflow_dispatch: {}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the data (fields, dates, statuses, links)
+        run: python3 scripts/check_data.py
+      - name: Flag instruction-like record text and stale README counts
+        run: |
+          python3 scripts/check_record_text.py --self-test
+          python3 scripts/check_record_text.py

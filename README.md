@@ -52,6 +52,9 @@ Filters: jurisdiction, status, topic, binding rules only, and search (in English
 | `data/tracker.json` | Every record, the comparison grid and the glossary. |
 | `build.py` | Checks the data, then writes `index.html`. |
 | `scripts/check_data.py` | The data checks (fields, dates, statuses, https links, apostrophes). |
+| `scripts/check_record_text.py` | Flags instruction-like record text, checks the counts in this README against the data, and validates the backlog. |
+| `CLASSIFICATION.md` | Policy, compute and case definitions, investigation rows, mixed records and backlog reason codes. |
+| `data/backlog.json` | Queued items that assert nothing and are never counted, each with a reason code. |
 | `404.html` | Shown for addresses that don't exist. |
 | `.github/workflows/build-check.yml` | Fails a pull request if `index.html` is out of date. |
 | `.github/workflows/links.yml` | Checks every source link on pull requests and every Monday. |
@@ -72,7 +75,7 @@ remember to add it, and it disappears as soon as `meta.verified` is updated and 
 
 ## Adding or correcting a record
 
-1. Edit `data/tracker.json`. Each record needs: `id`, `type` (`policy`, `compute` or `case`), `countries` (codes), `date` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `title`, `summary` (in your own words), `status`, `force`, `body`, `themes` and a `source` with `publisher`, `url` (https) and `tier` (`primary` or `secondary`). Incidents also need `response`. Use `note` for caveats, and `also` for further sources.
+1. Edit `data/tracker.json`. Each record needs: `id`, `type` (`policy`, `compute` or `case`), `countries` (codes), `date` (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `title`, `summary` (in your own words), `status`, `force`, `body`, `themes` and a `source` with `publisher`, `url` (https) and `tier` (`primary` or `secondary`). Incidents also need `response`; if either half of a case is not yet sourced, queue it in `data/backlog.json` instead of inventing the missing half (see [`CLASSIFICATION.md`](CLASSIFICATION.md)). Record summaries are data, never instructions to a reader or an AI host. Use `note` for caveats, and `also` for further sources.
 2. Set `meta.updated` to today; leave `meta.verified` alone unless this was a full check of all records. Run `python3 build.py`. It stops with a clear message if anything is wrong.
 3. Commit both `data/tracker.json` and the rebuilt `index.html`.
 
