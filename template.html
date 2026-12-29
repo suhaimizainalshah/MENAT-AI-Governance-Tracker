@@ -283,6 +283,12 @@ footer p{margin:.35rem 0;max-width:72ch}
 #search .pagefind-ui__result-excerpt mark{background:#e3a83b;color:#2a0d12}
 #search .pagefind-ui__drawer{background:#3d1019;border-radius:10px;padding:0 .75rem}
 .tilemap{margin:0 0 1.5rem;padding:1rem;border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
+
+/* Visible jump buttons in both themes: explicit colours, never inherited dark-on-dark. */
+.to-top,.trk-nav{background:#ffffff!important;color:#10231c!important;border:2px solid #10231c!important;opacity:1!important;visibility:visible}
+.to-top svg,.trk-nav svg{stroke:currentColor}
+html[data-theme="dark"] .to-top,html[data-theme="dark"] .trk-nav,[data-theme="dark"] .to-top,[data-theme="dark"] .trk-nav{background:#f4fbf7!important;color:#10231c!important;border-color:#7cc4a8!important}
+.to-top:hover,.trk-nav:hover{background:#dff3e8!important;color:#071711!important}
 </style>
 <link rel="stylesheet" href="map.css">
 <link rel="stylesheet" href="pagefind/pagefind-ui.css">
