@@ -10,6 +10,7 @@ ids = set()
 for r in d["records"]:
     rid = r.get("id", "?")
     if rid in ids: errors.append(f"{rid}: duplicate id")
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", str(rid)): errors.append(f"{rid}: id must be letters, digits, hyphens or underscores")
     ids.add(rid)
     for f in ("type","countries","date","title","summary","status","force","body","themes","source"):
         if not r.get(f): errors.append(f"{rid}: missing {f}")
@@ -21,7 +22,7 @@ for r in d["records"]:
         if c not in codes: errors.append(f"{rid}: unknown country {c}")
     if r.get("type") == "case" and not r.get("response"): errors.append(f"{rid}: incidents need an official response")
     for s in [r.get("source", {})] + r.get("also", []):
-        if not str(s.get("url","")).startswith("https://"): errors.append(f"{rid}: source links must start with https://")
+        if not str(s.get("url","")).startswith("https://") or any(c in str(s.get("url","")) for c in '"<>\\ \t\r\n'): errors.append(f"{rid}: source links must be plain https:// URLs with no spaces or quotes")
         if s.get("tier") not in ("primary","secondary"): errors.append(f"{rid}: source tier must be primary or secondary")
     for f in ("title","summary","response","note"):
         if "'" in r.get(f, "") : errors.append(f"{rid}: use a typographic apostrophe (’) in {f}")
