@@ -13,12 +13,15 @@ print("built index.html")
 # rows.html: every record as plain HTML, for full-text search (Pagefind) and for reading without JavaScript. Search results open the
 # record on the main page (#r-<id>), the same way the EU tracker's search works.
 import html as _h
+def _safe_url(u):
+    u = str(u or "").strip()
+    return u if u.startswith("https://") and not any(c in u for c in '"<>\\ \t\r\n') else "#"
 cn = {c["code"]: c["name"] for c in data["countries"]}
 rows = sorted(data["records"], key=lambda r: r["date"], reverse=True)
 arts = "".join(
-    f'<article><h2 id="r-{r["id"]}">{_h.escape(r["title"])}</h2><p class="m">{_h.escape(", ".join(cn.get(c, c) for c in r["countries"]))} · {r["date"]} · {r["status"].replace("_", " ")}</p>'
+    f'<article><h2 id="r-{_h.escape(str(r["id"]), quote=True)}">{_h.escape(r["title"])}</h2><p class="m">{_h.escape(", ".join(cn.get(c, c) for c in r["countries"]))} · {_h.escape(str(r["date"]))} · {_h.escape(str(r["status"]).replace("_", " "))}</p>'
     f'<p>{_h.escape(r["summary"])}</p>' + (f'<p>Official response: {_h.escape(r["response"])}</p>' if r.get("response") else "") +
-    f'<p class="m">Source: <a href="{_h.escape(r["source"]["url"])}">{_h.escape(r["source"]["publisher"])}</a>. Issued by {_h.escape(r["body"])}.</p></article>'
+    f'<p class="m">Source: <a href="{_h.escape(_safe_url(r["source"]["url"]), quote=True)}">{_h.escape(r["source"]["publisher"])}</a>. Issued by {_h.escape(r["body"])}.</p></article>'
     for r in rows)
 open("rows.html", "w", encoding="utf-8").write(f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All records: {_h.escape(data["meta"]["title"])}</title><meta name="description" content="Every record in the MENAT AI Governance Tracker as plain text: laws, strategies, institutions and incidents across 20 jurisdictions, with sources."><link rel="canonical" href="https://aibenar.dev/MENAT-AI-Governance-Tracker/rows.html">
